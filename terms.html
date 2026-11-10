@@ -1,0 +1,1298 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F3EEE4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14110E" media="(prefers-color-scheme: dark)">
+<meta name="description" content="‘카야 체스 - 체스 2000 고수 되기’ 앱의 이용약관입니다. 카야코인의 가격과 쓰는 곳, 청약철회와 환불, 오픈소스 소프트웨어와 소스 코드를 정합니다. Terms of Use of Kaya Chess: Road to 2000.">
+<title>카야 체스 - 체스 2000 고수 되기 · 이용약관</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='8%208%2096%2096'%3E%3Cstyle%3E.b%7Bfill:%231E1A15;stroke:%231E1A15;stroke-width:1.5%7D.w%7Bfill:%23FBF8F2;stroke:%23857A6B;stroke-width:1.5%7D.s%7Bfill:%23B23E25%7D.f%7Bfill:none;stroke:%23F3EEE4;stroke-width:1.5%7D@media%20(prefers-color-scheme:dark)%7B.b%7Bfill:%232A2622;stroke:%237A6F63;stroke-width:1.5%7D.w%7Bfill:%23EEE6D8;stroke:%23EEE6D8%7D.s%7Bfill:%23C24A30%7D.f%7Bstroke:%2314110E%7D%7D%3C/style%3E%3Crect%20class='b'%20x='16.75'%20y='72.75'%20width='22.5'%20height='22.5'%20rx='1.25'/%3E%3Crect%20class='w'%20x='44.75'%20y='44.75'%20width='22.5'%20height='22.5'%20rx='1.25'/%3E%3Crect%20class='s'%20x='70'%20y='14'%20width='28'%20height='28'%20rx='3'/%3E%3Crect%20class='f'%20x='74.75'%20y='18.75'%20width='18.5'%20height='18.5'%20rx='1'/%3E%3C/svg%3E">
+<style>
+  /* The app's own paper and ink colours, light and dark. */
+  :root {
+    color-scheme: light dark;
+    --canvas: #F3EEE4;
+    --surface: #FBF8F2;
+    --hairline: #DDD3C3;
+    --strong: #857A6B;
+    --ink: #1E1A15;
+    --ink-2: #554C42;
+    --ink-3: #6E6356;
+    --indigo: #2C4A7E;
+    --seal: #B23E25;
+    --black: #1E1A15;
+    --black-rim: #1E1A15;
+    --white: #FBF8F2;
+    --white-rim: #857A6B;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --canvas: #14110E;
+      --surface: #1D1915;
+      --hairline: #332C25;
+      --strong: #7A6F63;
+      --ink: #EEE6D8;
+      --ink-2: #BEB2A2;
+      --ink-3: #9A8F80;
+      --indigo: #A3BCEB;
+      --seal: #C24A30;
+      --black: #2A2622;
+      --black-rim: #7A6F63;
+      --white: #EEE6D8;
+      --white-rim: #EEE6D8;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+  body {
+    margin: 0;
+    background: var(--canvas);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Noto Sans CJK KR", sans-serif;
+    font-size: 1.0625rem;
+    line-height: 1.75;
+    overflow-wrap: break-word;
+  }
+  /* Korean breaks between words; Japanese and Chinese, which have no spaces, between characters. */
+  :lang(ko) { word-break: keep-all; }
+  :lang(ja), :lang(zh) { word-break: normal; }
+  :lang(ja) { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", Meiryo, "Noto Sans JP", "Noto Sans CJK JP", sans-serif; }
+  :lang(zh-Hans) { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", sans-serif; }
+  :lang(zh-Hant) { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", "Noto Sans CJK TC", sans-serif; }
+  .wrap { max-width: 42rem; margin: 0 auto; padding-inline: 1.25rem; }
+  .skip {
+    position: absolute; left: 1rem; top: -6rem; z-index: 1;
+    padding: .5rem 1rem; border-radius: .5rem;
+    background: var(--ink); color: var(--canvas);
+  }
+  .skip:focus { top: 1rem; }
+  header.site { padding-block: 2.5rem 1.75rem; border-bottom: 1px solid var(--hairline); }
+  .brand { display: flex; align-items: center; gap: 1rem; }
+  .emblem { flex: none; width: 4rem; height: 4rem; }
+  .emblem .b { fill: var(--black); stroke: var(--black-rim); stroke-width: 1.5; }
+  .emblem .w { fill: var(--white); stroke: var(--white-rim); stroke-width: 1.5; }
+  .emblem .s { fill: var(--seal); }
+  .emblem .f { fill: none; stroke: var(--canvas); stroke-width: 1.5; }
+  h1 {
+    margin: 0;
+    font-family: "Gowun Batang", "Noto Serif KR", "Noto Serif CJK KR", AppleMyungjo, "Nanum Myeongjo", Batang, serif;
+    font-size: 1.75rem; line-height: 1.3; font-weight: 700;
+  }
+  /* Each name stays whole; lines break between names. */
+  .names {
+    display: flex; flex-wrap: wrap; column-gap: .5rem;
+    margin: 1rem 0 0; padding: 0; list-style: none; color: var(--ink-2); font-size: .9375rem; line-height: 1.6;
+  }
+  .names li { margin: 0; }
+  .names li:not(:last-child)::after { content: "·"; margin-left: .5rem; color: var(--ink-3); }
+  nav.langs ul { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.25rem 0 0; padding: 0; list-style: none; }
+  nav.langs a {
+    display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 1rem;
+    border: 1px solid var(--strong); border-radius: 999px;
+    background: var(--surface); color: var(--ink); text-decoration: none; font-size: .9375rem;
+  }
+  nav.langs a:hover { border-color: var(--ink); }
+  main { padding-bottom: 2.5rem; }
+  section.lang { padding-top: 2.5rem; scroll-margin-top: 1rem; }
+  section.lang + section.lang { margin-top: 2.5rem; border-top: 1px solid var(--hairline); }
+  h2 { margin: 0 0 1.25rem; font-size: 1.5rem; line-height: 1.35; }
+  h3 { margin: 2rem 0 .5rem; font-size: 1.125rem; line-height: 1.45; }
+  h3[id] { scroll-margin-top: 1rem; }
+  p, ul, ol { margin: 0 0 1rem; }
+  ul { padding-left: 1.25em; }
+  ol { padding-left: 1.5em; }
+  li { margin-bottom: .5rem; }
+  li > ul, li > .table { margin: .5rem 0 0; }
+  li::marker { color: var(--ink-3); }
+  a { color: var(--indigo); text-decoration-thickness: 1px; text-underline-offset: .2em; }
+  a:focus-visible { outline: 3px solid var(--indigo); outline-offset: 2px; border-radius: 4px; }
+  .note, .meta { color: var(--ink-2); font-size: .9375rem; }
+  .summary {
+    margin: 1.5rem 0 2rem; padding: 1rem 1.25rem .25rem;
+    background: var(--surface); border: 1px solid var(--hairline); border-left: 3px solid var(--indigo); border-radius: 12px;
+  }
+  .summary h3 { margin-top: 0; }
+  /* Prices and coins: the figures line up, and on a narrow screen the table scrolls, not the page. */
+  .table { margin: 0 0 1rem; overflow-x: auto; }
+  table { border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  th, td { padding: .375rem 0 .375rem 2.5rem; border-bottom: 1px solid var(--hairline); text-align: right; white-space: nowrap; }
+  th:first-child, td:first-child { padding-left: 0; }
+  th { border-bottom-color: var(--strong); color: var(--ink-2); font-size: .9375rem; font-weight: 600; }
+  .top { margin-top: 1.75rem; font-size: .9375rem; }
+  footer { padding-block: 1.5rem 3rem; border-top: 1px solid var(--hairline); color: var(--ink-2); font-size: .9375rem; }
+  footer p { margin: 0 0 .25rem; }
+  @media print {
+    .skip, nav.langs, .top { display: none; }
+    section.lang { break-before: page; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header class="site" id="top">
+  <div class="wrap">
+    <div class="brand">
+      <svg class="emblem" viewBox="8 8 96 96" aria-hidden="true" focusable="false">
+        <rect class="b" x="16.75" y="72.75" width="22.5" height="22.5" rx="1.25"/>
+        <rect class="w" x="44.75" y="44.75" width="22.5" height="22.5" rx="1.25"/>
+        <rect class="s" x="70" y="14" width="28" height="28" rx="3"/>
+        <rect class="f" x="74.75" y="18.75" width="18.5" height="18.5" rx="1"/>
+      </svg>
+      <h1>카야 체스 - 체스 2000 고수 되기</h1>
+    </div>
+    <ul class="names" aria-label="다른 언어의 앱 이름">
+      <li lang="en">Kaya Chess: Road to 2000</li>
+      <li lang="ja">カヤチェス - めざせチェス2000</li>
+      <li lang="zh-Hans">卡雅国际象棋 - 成为2000分高手</li>
+      <li lang="zh-Hant">卡雅國際象棋 - 成為2000分高手</li>
+    </ul>
+    <nav class="langs" aria-label="언어 · Language">
+      <ul>
+        <li><a href="#ko" hreflang="ko">한국어</a></li>
+        <li><a href="#en" hreflang="en" lang="en">English</a></li>
+        <li><a href="#ja" hreflang="ja" lang="ja">日本語</a></li>
+        <li><a href="#zh-hans" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li>
+        <li><a href="#zh-hant" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+
+<section class="lang" id="ko" lang="ko" aria-labelledby="ko-title">
+  <h2 id="ko-title">이용약관</h2>
+  <p class="meta">시행일: 2026년 11월 10일</p>
+
+  <div class="summary">
+    <h3>한눈에 보기</h3>
+    <ul>
+      <li>대국은 무료입니다. 대국이 끝나면 승률 그래프, 승부처, 장면 보기, 전체 수순 다시 보기를 언제나 무료로 볼 수 있고, 처음 세 판은 자세한 분석과 내 차례 평가 보기도 무료입니다.</li>
+      <li>앱 안의 구매는 카야코인 묶음뿐이며, 구독이나 자동 결제는 없습니다. 자세한 분석은 한 판에 50코인, 내 차례 평가 보기는 한 번에 10코인이며, 내 차례 평가 보기에 코인을 내는 것은 한 대국에서 3번까지입니다. 카야 옷도 코인으로 삽니다.</li>
+      <li>카야코인은 유효기간이 없습니다. 이 기기에 저장되고 스토어에서는 복원되지 않으므로, 기기를 바꿀 때는 백업 파일로 옮깁니다.</li>
+      <li>산 날부터 7일 안에는 쓰지 않은 코인을 청약철회할 수 있습니다. 자세한 분석, 내 차례 평가 보기, 카야 옷에 이미 쓴 코인은 철회할 수 없습니다. 처음 세 판에서 두 기능을 무료로 먼저 써 볼 수 있고, 옷은 사기 전에 카야 옷장에서 무료로 입어 볼 수 있기 때문입니다.</li>
+      <li>카야의 수와 분석을 계산하는 체스 엔진 Stockfish는 GPL-3.0에 따른 오픈소스 소프트웨어이며, 개발자는 스토어로 배포하는 버전마다 앱의 소스 코드를 GitHub에 공개합니다(<a href="#ko-opensource">제2조의2</a>).</li>
+      <li>판매자 정보와 연락처는 <a href="#ko-seller">제17조</a>에 있습니다.</li>
+    </ul>
+    <p class="note">이 요약은 이해를 돕기 위한 것이며, 자세한 내용은 아래 조항을 따릅니다.</p>
+  </div>
+
+  <h3 id="ko-purpose">제1조 (목적)</h3>
+  <p>이 약관은 개발자가 제공하는 앱 ‘카야 체스 - 체스 2000 고수 되기’와 앱 안에서 파는 카야코인을 이용하는 조건, 그리고 개발자와 이용자의 권리와 의무를 정합니다.</p>
+
+  <h3 id="ko-service">제2조 (서비스와 제공자)</h3>
+  <ol>
+    <li>앱은 이용자가 체스 코치 ‘카야’와 대국하고, 대국이 끝나면 카야와 함께 승부처를 짚어 보며 연습하는 1인용 체스 앱입니다. 앱이 목표로 삼는 레이팅 2000과 앱이 보여 주는 이용자의 추정 레이팅은 Lichess의 레이팅을 기준으로 합니다. 카야의 수와 분석은 오픈소스 체스 엔진 Stockfish를 바탕으로 이용자의 기기 안에서 계산합니다(<a href="#ko-opensource">제2조의2</a>). 이 앱은 Stockfish의 개발자나 Lichess와 제휴하거나 그 보증을 받은 앱이 아닙니다.</li>
+    <li>앱은 회원 가입이나 로그인 없이 씁니다. 대국, 분석, 카야코인 쓰기는 인터넷 없이 되며, 앱은 새 버전 확인, 카야코인 구매, 그리고 미국에서 주 법에 따라 스토어에 이용자의 연령대를 묻는 데에만 인터넷을 씁니다.</li>
+    <li>앱은 개발자가 만들어 App Store와 Google Play를 통해 제공하고 판매합니다. 판매자 정보와 연락처는 <a href="#ko-seller">제17조</a>에 있습니다.</li>
+  </ol>
+
+  <h3 id="ko-opensource">제2조의2 (오픈소스 소프트웨어와 소스 코드)</h3>
+  <ol>
+    <li>앱에는 체스 엔진 Stockfish를 비롯한 오픈소스 소프트웨어가 들어 있습니다. Stockfish는 GNU 일반 공중 사용 허가서 제3판(GNU General Public License version 3, 이하 ‘GPL-3.0’)에 따라 이용이 허락된 소프트웨어이며, 개발자는 Stockfish가 든 앱의 프로그램을 GPL-3.0에 따라 배포합니다. 앱에 든 그 밖의 오픈소스 소프트웨어는 각각의 라이선스를 따릅니다.</li>
+    <li>앱에 든 오픈소스 소프트웨어의 목록과 각 라이선스의 전문은 앱의 설정 › 정보 › 오픈소스 라이선스에서 볼 수 있습니다.</li>
+    <li>개발자는 스토어로 배포하는 앱의 버전마다, 그 버전을 만드는 데 필요한 소스 코드 전부(개발자가 Stockfish에 더한 변경과 빌드에 쓰는 스크립트를 포함합니다)를 GitHub 저장소 <a href="https://github.com/hobby-pf/chess">github.com/hobby-pf/chess</a>에 무료로 공개합니다. 이용자는 GPL-3.0이 정한 조건에 따라 앱의 프로그램을 복제하고, 고치고, 배포할 수 있습니다.</li>
+    <li>Stockfish를 비롯해 앱에 든 오픈소스 소프트웨어는 그 저작권자가 각 라이선스에 따라 아무런 보증 없이 제공하는 것이며, 그 저작권자는 그 소프트웨어에 대해 책임을 지지 않습니다(GPL-3.0 제15조와 제16조 등). 이 항은 개발자가 이 약관에 따라 이용자에게 지는 책임(<a href="#ko-liability">제14조</a>)과 법이 이용자에게 보장하는 권리를 줄이지 않습니다.</li>
+    <li>카야의 그림과 목소리, 그리고 앱과 카야의 이름과 로고는 GPL-3.0이나 다른 오픈소스 라이선스로 이용을 허락하지 않습니다(<a href="#ko-conduct">제12조</a>).</li>
+    <li>이 약관은 이용자가 오픈소스 라이선스로 받은 권리를 제한하지 않습니다. 오픈소스 소프트웨어에 대해서는 이 약관과 그 라이선스가 다르면 그 라이선스를 따릅니다.</li>
+  </ol>
+
+  <h3 id="ko-definitions">제3조 (용어)</h3>
+  <p>이 약관에서 쓰는 말의 뜻은 다음과 같습니다.</p>
+  <ol>
+    <li>‘앱’: iPhone·iPad와 Android용 ‘카야 체스 - 체스 2000 고수 되기’와 그 업데이트</li>
+    <li>‘개발자’: 앱을 만들고 판매하는 사람(<a href="#ko-seller">제17조</a>)</li>
+    <li>‘이용자’: 앱을 내려받아 쓰는 사람</li>
+    <li>‘스토어’: Apple의 App Store와 Google의 Google Play</li>
+    <li>‘카야코인’ 또는 ‘코인’: 앱 안에서 자세한 분석, 내 차례 평가 보기, 카야 옷에 쓰는 유료 디지털 콘텐츠</li>
+    <li>‘묶음’: 스토어에서 한 번에 사는 카야코인의 단위(소모성 앱 내 구입 상품)</li>
+    <li>‘자세한 분석’: 대국이 끝난 뒤 승부처마다 왜 그렇게 됐는지, 카야라면 둘 수와 그 까닭, 다시 풀어 볼 문제를 보여 주는 기능</li>
+    <li>‘내 차례 평가 보기’: 대국 중 이용자의 차례에, 지금 국면에서 어느 쪽이 얼마나 유리한지를 보여 주는 카야의 추정</li>
+    <li>‘내역’: 앱의 설정 › 카야코인에 나오는, 코인을 사고 쓰고 환불한 기록</li>
+    <li>‘카야 옷’: 카야 옷장에서 코인으로 사서 앱 안의 카야에게 입히는 디지털 콘텐츠</li>
+  </ol>
+
+  <h3 id="ko-effect">제4조 (약관의 게시와 효력)</h3>
+  <ol>
+    <li>개발자는 이 약관을 이 웹사이트에 게시하고, 앱의 설정 › 정보와 코인 상점에서도 볼 수 있게 합니다. 이용자는 언제든 이 페이지에서 약관을 보고 저장하거나 인쇄할 수 있습니다.</li>
+    <li>이 약관은 이용자가 앱을 쓰거나 카야코인을 살 때 적용됩니다.</li>
+    <li>앱을 내려받고 카야코인을 결제하는 일에는 스토어의 약관(iPhone·iPad에서는 Apple의 표준 사용권 계약 포함)도 함께 적용됩니다. 이 약관은 이용자와 개발자 사이에 적용되며, Apple과 Google은 이 약관의 당사자가 아닙니다. Apple의 표준 사용권 계약과 이 약관이 다르면 이용자와 개발자 사이에서는 이 약관을 따르며, 개발자는 그 계약의 책임 제한, 보증 부인, 준거법과 관할에 관한 조항을 이용자에게 내세우지 않습니다. 또 개발자는 스토어의 약관에 있는 복제, 수정, 배포 등의 제한을 내세워, 이용자가 <a href="#ko-opensource">제2조의2</a>에 따라 오픈소스 라이선스로 받은 권리를 제한하지 않습니다.</li>
+    <li>개인정보의 처리는 <a href="privacy.html#ko">개인정보 처리방침</a>을 따릅니다.</li>
+    <li>이 약관에 정하지 않은 사항은 전자상거래 등에서의 소비자보호에 관한 법률(이하 ‘전자상거래법’), 약관의 규제에 관한 법률, 콘텐츠산업 진흥법 등 관계 법령과 일반적인 상관례를 따릅니다.</li>
+  </ol>
+
+  <h3 id="ko-free">제5조 (무료로 쓰는 것)</h3>
+  <ol>
+    <li>대국은 무료입니다.</li>
+    <li>모든 대국에서, 대국이 끝나면 다음을 언제나 무료로 볼 수 있습니다: 승률 그래프(대국 동안 이용자의 승률이 어떻게 바뀌었는지), 승부처가 어디였는지(몇 수째에서 승률을 얼마나 잃었는지), 승부처의 장면 보기, 전체 수순 다시 보기.</li>
+    <li>처음 세 판에서는 자세한 분석과 내 차례 평가 보기도 무료입니다. 두 기능을 미리 써 보는 무료 체험이며, 따로 신청하지 않아도 됩니다.</li>
+  </ol>
+
+  <h3 id="ko-coins">제6조 (카야코인)</h3>
+  <ol>
+    <li>카야코인은 스토어에서 묶음을 사는 것으로만 생기며, 앱이 보상이나 선물로 코인을 주는 일은 없습니다. 한국 스토어의 묶음과 가격(부가가치세 포함)은 아래와 같습니다. 한국 밖의 스토어에서는 그 스토어가 그 나라에 정한 가격으로 팔며, 가격은 코인 상점에 나옵니다.
+      <div class="table">
+        <table>
+          <thead><tr><th scope="col">가격</th><th scope="col">카야코인</th></tr></thead>
+          <tbody>
+            <tr><td>500원</td><td>50</td></tr>
+            <tr><td>1,000원</td><td>110</td></tr>
+            <tr><td>5,000원</td><td>600</td></tr>
+            <tr><td>10,000원</td><td>1,500</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </li>
+    <li>코인으로는 다음을 합니다.
+      <ul>
+        <li>자세한 분석: 대국 한 판에 50코인입니다. 한 번 연 대국의 자세한 분석은 인터넷 없이 언제든 다시 볼 수 있습니다.</li>
+        <li>내 차례 평가 보기: 대국 중 한 번에 10코인입니다. 한 대국에서 코인을 내는 내 차례 평가 보기는 3번까지이며, 그 대국에서 그 뒤의 내 차례 평가 보기는 무료입니다. 이미 본 국면은 무료로 본 것을 포함해 어느 대국에서든 다시 볼 때 무료입니다.</li>
+        <li>카야 옷: 옷마다 정한 코인으로 삽니다(계절 옷 한 벌 400코인, 사계절 묶음 1,100코인 등, 값은 카야 옷장에 나옵니다). 사기 전에 옷장에서 무료로 입어 볼 수 있고, 산 옷은 그 기기에서 계속 입을 수 있습니다.</li>
+      </ul>
+    </li>
+    <li>앱은 코인을 쓰기 전에 무엇을 하는지, 코인이 얼마 드는지, 쓰기 전과 뒤의 잔액을 보여 주고, 이용자가 확인할 때에만 코인을 씁니다. 내 차례 평가 보기의 코인은 결과가 화면에 나타날 때 빠지며, 그 전에 수를 두거나 대국을 나가거나 계산이 멈추면 빠지지 않습니다.</li>
+    <li>코인은 유효기간이 없으며, 오래 쓰지 않아도 없어지지 않습니다. 구독이나 자동으로 되풀이되는 결제는 없습니다.</li>
+    <li>코인은 먼저 산 묶음의 코인부터 씁니다. 내역에서 묶음마다 ‘사용 안 함’, ‘일부 사용’(남은 코인 수), ‘모두 사용’을 볼 수 있습니다.</li>
+    <li>코인은 이 앱 안에서만 쓰며, 현금으로 바꾸거나 다른 사람에게 팔 수 없습니다. 이 약관과 법이 정한 경우에는 환불합니다.</li>
+    <li>대국을 지우면 그 대국의 자세한 분석도 지워지고, 그 분석에 쓴 코인은 돌아오지 않습니다. 앱은 지우기 전에 이를 알립니다.</li>
+  </ol>
+
+  <h3 id="ko-storage">제7조 (코인의 보관과 기기 변경)</h3>
+  <ol>
+    <li>코인과 내역, 산 카야 옷은 이용자의 기기에 저장됩니다. 개발자에게는 서버가 없어서, 이용자의 코인을 따로 보관하거나 되살릴 수 없습니다.</li>
+    <li><strong>묶음은 소모성 상품이라 스토어가 복원하지 않습니다. 앱을 지우거나 기기를 바꾸거나 초기화하면, 백업이 없는 한 기기 안의 코인과 내역도 사라질 수 있습니다.</strong></li>
+    <li>백업 파일(설정 › 데이터 › 백업·복원)에는 대국과 함께 코인과 내역이 들어 있으며, 새 기기에서 이 파일로 복원하면 코인이 옮겨집니다. 백업 파일은 이용자가 만들고 보관합니다.</li>
+    <li>iPhone·iPad에서는 같은 기기에 앱을 다시 설치하면 키체인에 남은 사본으로 코인이 돌아올 수 있습니다. 기기의 백업(iPhone·iPad는 iCloud 백업, Android는 Google 백업)에도 앱의 데이터가 들어갈 수 있어, 앱을 다시 설치하거나 새 기기로 옮길 때 코인이 돌아올 수 있습니다. 두 가지 모두 운영체제의 동작에 따른 것이어서, 늘 그렇게 된다고 약속하지는 않습니다.</li>
+    <li>앱의 결함으로 코인이나 내역이 사라졌다면 개발자가 <a href="#ko-liability">제14조</a>에 따라 책임을 집니다.</li>
+  </ol>
+
+  <h3 id="ko-purchase">제8조 (구매와 결제)</h3>
+  <ol>
+    <li>코인은 앱의 코인 상점에서 스토어의 결제로 삽니다. 결제는 Apple과 Google이 처리하며, 개발자는 카드 번호 같은 결제 정보를 받지 않습니다.</li>
+    <li>결제 금액은 스토어의 결제 화면에 나오는 금액입니다. 구매는 스토어가 결제가 끝났다고 알릴 때 이루어지며, 그때 코인이 들어옵니다. 보호자의 승인을 기다리는 결제나 보류된 결제는 결제가 끝난 뒤에 코인이 들어옵니다.</li>
+    <li>결제가 끝났는데 코인이 들어오지 않았다면, 인터넷에 연결한 채로 앱을 다시 열면 앱이 끝나지 않은 결제를 찾아 코인을 넣습니다. 그래도 들어오지 않으면 개발자에게 알려 주십시오.</li>
+    <li>구매 내역과 영수증은 각 스토어의 계정에서 볼 수 있습니다.</li>
+  </ol>
+
+  <h3 id="ko-withdrawal">제9조 (청약철회)</h3>
+  <ol>
+    <li>이용자는 묶음을 산 날부터 7일 안에, 그 묶음에서 쓰지 않은 코인에 대해 청약철회를 할 수 있습니다. 산 날은 세지 않으므로, 예를 들어 11월 1일에 산 묶음은 11월 8일까지 철회할 수 있습니다. 쓰지 않은 묶음은 전부를, 일부를 쓴 묶음은 쓰지 않은 코인만큼을 철회할 수 있습니다. 전자상거래법 제17조 제1항이 이보다 긴 기간을 정하는 경우에는 그 기간에 따릅니다.</li>
+    <li>환불 금액은 ‘돌려받는 코인 수 × 그 묶음에 실제로 낸 금액 ÷ 그 묶음의 코인 수’로 계산하며, 계산한 금액의 1원(다른 통화는 그 통화의 가장 작은 단위) 미만은 올립니다. 예를 들어 1,000원에 산 110코인 가운데 50코인을 썼다면, 남은 60코인의 값으로 546원을 환불합니다(60 × 1,000 ÷ 110 = 545.45…원, 1원 미만을 올림). 제5항 단서나 제6항에 따라 쓴 코인을 철회할 때도, 그 코인을 낸 묶음을 기준으로 같은 방법으로 계산합니다.</li>
+    <li>신청은 다음 가운데 한 가지로 합니다. 앱의 ‘청약철회 신청’은 설정 › 카야코인의 내역에서 그 구매를 고르면 나오며, 산 날 다음 날부터 세어 7일째 되는 날이 끝날 때까지 보입니다(내역에 마감일이 나옵니다).
+      <ul>
+        <li><strong>Android</strong>: ‘청약철회 신청’을 누르면 앱이 그 묶음의 쓰지 않은 코인을 먼저 거둬들이고, 신청 내용(Google Play 주문 번호, 거둬들인 코인, 환불 금액, 확인 코드)을 보여 줍니다. 앱에는 서버가 없어 신청이 개발자에게 저절로 가지 않으므로, 이 내용을 ‘메일로 보내기’로 개발자의 이메일(<a href="#ko-seller">제17조</a>)에 보내 주십시오. 개발자는 Google Play를 통해 결제한 수단으로 환불하며, 그 결제 수단이 Google Play의 부분 환불을 지원하지 않으면 직접(계좌 이체 등) 환불합니다.</li>
+        <li><strong>iPhone·iPad</strong>: ‘청약철회 신청’에서 두 가지 가운데 고릅니다. ‘App Store에 요청’을 고르면 Apple의 환불 요청 화면이 열립니다(<a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>에서도 신청할 수 있습니다). 이때 환불 여부는 Apple이 정하며, Apple은 구매 전체를 환불하므로 일부를 쓴 묶음은 잔액이 0보다 적어질 수 있습니다(<a href="#ko-refunds">제10조</a>). ‘판매자에게 신청’을 고르면 Android와 같이 앱이 쓰지 않은 코인을 먼저 거둬들이고 신청 내용을 보여 주며, 이 내용을 이메일로 보내면 개발자가 직접(계좌 이체 등) 환불합니다. 개발자는 환불하기 전에 Apple이 같은 구매를 이미 환불하지 않았는지 확인합니다.</li>
+        <li><strong>이메일</strong>: 어느 기기에서든 개발자의 이메일로 신청할 수 있습니다. 주문 번호(App Store 영수증의 주문 번호 또는 Google Play 주문 번호), 산 날, 묶음을 적어 주시고, 카드 번호 같은 결제 정보는 보내지 마십시오. 개발자는 확인에 필요한 것을 안내하고, 확인한 뒤 위와 같이 환불합니다. 앱의 ‘청약철회 신청’이 보이지 않게 된 뒤에도 제1항의 기간 안이라면 이메일로 신청할 수 있습니다.</li>
+      </ul>
+    </li>
+    <li>제3항에 따라 개발자에게 하는 신청은 메일을 보낸 날에 한 것으로 봅니다. 다만 앱에서 제1항의 기간 안에 신청했다면 메일을 그 기간이 지난 뒤에 보내도 기간 안에 신청한 것으로 보며, 기간 안에 App Store에 요청했는데 Apple이 환불하지 않은 경우에도 같습니다. 개발자는 메일을 보낸 날부터 3영업일 안에 환불합니다.</li>
+    <li><strong>자세한 분석, 내 차례 평가 보기, 카야 옷에 이미 쓴 코인은 청약철회를 할 수 없습니다.</strong> 코인을 쓰면 그 디지털 콘텐츠의 제공이 시작되며, 개발자는 처음 세 판에서 두 기능을 무료로 먼저 써 볼 수 있게 하고 카야 옷은 사기 전에 옷장에서 무료로 입어 볼 수 있게 하며, 쓴 코인은 청약철회를 할 수 없다는 것을 이 약관에(한국 스토어에서는 코인 상점에도) 미리 알리기 때문입니다(전자상거래법 제17조 제2항 제5호, 같은 조 제6항과 같은 법 시행령 제21조의2). 다만 한국 스토어(묶음 값이 원화인 App Store나 Google Play)에서 산 묶음은, 코인 상점에 이 안내가 나오지 않은 상태에서 샀다면 그 묶음에서 쓴 코인도 제1항의 기간 안에 청약철회를 할 수 있습니다.</li>
+    <li>제5항에도 불구하고, 코인으로 받은 기능이 앱에 표시·광고된 내용과 다르거나 계약 내용과 다르게 제공되었다면, 그 기능을 받은 날부터 3개월 안에, 그 사실을 안 날이나 알 수 있었던 날부터 30일 안에 쓴 코인도 청약철회를 할 수 있습니다(전자상거래법 제17조 제3항).</li>
+    <li>개발자가 환불을 늦추면 전자상거래법이 정한 지연배상금을 더해 지급합니다.</li>
+  </ol>
+
+  <h3 id="ko-refunds">제10조 (환불과 0보다 적은 잔액)</h3>
+  <ol>
+    <li>앱은 다음과 같이 코인을 거둬들입니다. Apple이 구매를 환불하면 그 구매의 코인을 모두, 앱에서 청약철회를 신청하면(<a href="#ko-withdrawal">제9조</a>) 그 묶음에서 쓰지 않은 코인을, 앱에서 미성년자 결제 취소를 신청하면(<a href="#ko-minors">제11조</a>) 그 구매의 코인을 모두 거둬들입니다. <strong>구매의 코인을 모두 거둬들일 때 그 사이 그 코인을 썼다면, 잔액이 0보다 적어질 수 있습니다.</strong></li>
+    <li>앱에는 서버가 없어서, Google Play가 직접 처리한 환불은 앱이 알 수 없습니다. Android에서 청약철회나 미성년자 결제 취소를 하려면 앱의 신청을 써 주십시오(<a href="#ko-withdrawal">제9조</a>, <a href="#ko-minors">제11조</a>).</li>
+    <li>코인으로 이미 연 자세한 분석, 이미 본 내 차례 평가 보기 기록, 산 카야 옷은 환불 뒤에도 그대로 남습니다.</li>
+    <li>잔액이 0보다 적은 동안에는 코인을 새로 쓰는 것만 막힙니다. 대국, 무료 기능, 이미 연 분석은 그대로 쓸 수 있습니다. 새로 산 코인은 모자란 코인을 먼저 채우며, 앱은 코인 상점과 내역에서 이를 알립니다.</li>
+  </ol>
+
+  <h3 id="ko-minors">제11조 (미성년자의 구매)</h3>
+  <ol>
+    <li>미성년자가 법정대리인(부모 등)의 동의 없이 코인을 샀다면, 미성년자 본인이나 법정대리인이 그 구매를 취소할 수 있습니다. 이 취소는 <a href="#ko-withdrawal">제9조</a>의 7일이 지나도 할 수 있습니다.</li>
+    <li>취소는 설정 › 카야코인의 구매 내역에서 ‘미성년자 결제 취소’로 개발자에게 신청하거나(앱이 그 구매의 코인을 모두 거둬들이고 신청 내용을 보여 주면, 이를 개발자의 이메일로 보내 주십시오), 개발자의 이메일이나 스토어의 환불 요청으로 신청합니다. 개발자는 확인에 꼭 필요한 자료만 요청합니다: 구매 내역, 미성년자의 생년월일이 나온 서류의 사본, 법정대리인이 신청할 때는 그 관계를 보여 주는 서류(예: 가족관계증명서)의 사본. 사본의 주민등록번호는 뒷자리를 가려 주십시오. 개발자는 확인을 마치면 사본을 바로 지웁니다. 취소되면 낸 금액 전부를 환불하며, 그 구매의 코인은 <a href="#ko-refunds">제10조</a>에 따라 거둬들입니다.</li>
+    <li>보호자는 Apple의 ‘구입 요청’이나 Google Play의 구매 승인 기능으로, 자녀가 구매하기 전에 보호자의 승인을 받도록 할 수 있습니다.</li>
+  </ol>
+
+  <h3 id="ko-conduct">제12조 (하지 말아야 할 일)</h3>
+  <ol>
+    <li>이용자는 다음 행위를 해서는 안 됩니다.
+      <ul>
+        <li>코인, 내역, 대국의 분석 열림 상태, 백업 파일을 고치거나 꾸며 내는 일</li>
+        <li>가짜 결제 정보나 영수증을 앱에 넣는 등, 결제하지 않고 결제한 것처럼 꾸미는 일</li>
+        <li>한 백업 파일이나 기기 이전으로 같은 코인을 여러 기기에서 겹쳐 쓰는 일</li>
+        <li>다른 사람의 결제 수단이나 스토어 계정을 허락 없이 쓰는 일</li>
+        <li>카야의 그림과 목소리, 앱과 카야의 이름과 로고를 개발자의 허락 없이 복제해 배포하거나 파는 일, 그리고 고친 앱을 개발자가 배포한 앱인 것처럼 내놓는 일</li>
+      </ul>
+    </li>
+    <li>앱이 확인할 수 없는 코인 내역(고쳐진 백업 파일의 내역, 고친 앱이나 변조된 기기에서 생긴 내역 등)은 앱이 받아들이거나 복원하지 않을 수 있습니다. 이때도 대국 기록은 복원합니다. 고치지 않은 백업인데 코인이 복원되지 않았다면 개발자에게 알려 주십시오. 개발자가 확인해 앱의 결함 때문이었다면 <a href="#ko-liability">제14조</a>에 따라 책임을 집니다.</li>
+    <li>이 조는 이용자가 <a href="#ko-opensource">제2조의2</a>에 따라 GPL-3.0 등 오픈소스 라이선스로 받은 권리(앱의 프로그램을 복제하고 고칠 권리, 고친 앱을 만들어 쓰거나 배포할 권리 등)를 제한하지 않습니다.</li>
+  </ol>
+
+  <h3 id="ko-changes">제13조 (서비스의 제공과 변경)</h3>
+  <ol>
+    <li>앱은 이용자의 기기 안에서 돌아가며, 대국과 분석의 속도와 깊이는 기기의 성능에 따라 다를 수 있습니다. 앱을 쓸 수 있는 기기와 운영체제 버전은 스토어의 앱 페이지에 나옵니다.</li>
+    <li>카야의 분석과 내 차례 평가 보기는 체스 엔진의 계산에 따른 추정이고, 추정 레이팅은 앱 안의 대국을 바탕으로 어림한 값입니다. 이들은 실력 향상이나 특정한 결과(Lichess 레이팅 2000 등)를 보장하지 않으며, 추정 레이팅은 Lichess나 다른 단체의 공식 레이팅이 아닙니다.</li>
+    <li>개발자는 업데이트로 앱의 기능을 고치거나 더하거나 바꿀 수 있습니다. 업데이트 뒤에도 코인과 내역, 코인으로 연 자세한 분석은 그대로 남습니다.</li>
+    <li>코인으로 사는 기능의 코인 수를 올리는 것처럼 이용자에게 불리한 변경은 적용일 30일 전부터 <a href="#ko-amendments">제15조</a> 제2항의 방법으로 알리며, 그 기기에는 제15조 제3항의 기간이 끝난 뒤에 적용합니다. 그 변경에 동의하지 않으면 쓰지 않은 코인의 환불을 요청할 수 있습니다(제8항).</li>
+    <li>기록이 망가지거나 결제가 잘못되는 문제처럼 꼭 필요한 경우에는, 오래된 버전을 업데이트한 뒤에 쓰도록 할 수 있습니다. 업데이트해도 대국 기록과 코인은 그대로 남습니다. 다만 그 기기에서 받을 수 있는 업데이트가 없으면(예: 새 버전이 그 기기의 운영체제를 지원하지 않으면) 막지 않으며, 그래도 막아야 한다면 쓰지 않은 코인을 환불합니다(제8항).</li>
+    <li>스토어의 점검이나 장애, 인터넷 연결 문제로 코인을 사지 못하는 동안에도 대국, 가진 코인, 연 분석은 쓸 수 있습니다.</li>
+    <li>개발자가 앱의 판매를 끝내려면 끝내는 날의 30일 전까지 이 웹사이트와 스토어의 앱 설명에 알립니다. 판매가 끝나도 이미 설치된 앱과 코인, 연 분석은 그 기기에서 계속 쓸 수 있습니다. 판매가 끝날 때 쓰지 않은 코인이 있으면, 판매가 끝난 날부터 1년 안에 그 값의 환불을 요청할 수 있습니다(제8항).</li>
+    <li>제4항, 제5항, 제7항과 <a href="#ko-amendments">제15조</a> 제4항에 따른 환불은 설정 › 카야코인에서 신청합니다. 앱은 쓰지 않은 코인을 먼저 거둬들이고, 묶음마다 <a href="#ko-withdrawal">제9조</a> 제2항의 방법으로 계산한 환불 금액과 확인 코드가 든 신청 내용을 보여 줍니다. 이 내용을 개발자의 이메일로 보내면, 개발자는 메일을 보낸 날부터 3영업일 안에 Google Play를 통하거나 직접(계좌 이체 등) 환불합니다.</li>
+  </ol>
+
+  <h3 id="ko-liability">제14조 (책임)</h3>
+  <ol>
+    <li>개발자는 고의나 과실로 이용자에게 손해를 입히면 법에 따라 배상합니다.</li>
+    <li>다음의 경우에는 개발자에게 고의나 과실이 없는 한 책임을 지지 않습니다.
+      <ul>
+        <li>천재지변이나 이에 준하는 불가항력으로 앱을 쓸 수 없는 경우</li>
+        <li>이용자가 백업 없이 앱을 지우거나 기기를 잃어버리거나 초기화해서 기기 안의 대국과 코인이 사라진 경우</li>
+        <li>이용자가 <a href="#ko-conduct">제12조</a>를 어겨 생긴 손해</li>
+        <li>이용자가 소스 코드로 직접 만들거나 고친 앱, 또는 개발자가 아닌 사람이 배포한 앱을 써서 생긴 손해</li>
+        <li>Apple이나 Google이 처리하는 결제나 환불에서 생긴 문제. 이 경우에도 법이 정한 청약철회와 환불에 대한 개발자의 책임은 그대로입니다.</li>
+      </ul>
+    </li>
+    <li>이 약관의 어떤 내용도 법이 이용자에게 보장하는 권리를 줄이지 않습니다.</li>
+  </ol>
+
+  <h3 id="ko-amendments">제15조 (약관의 변경)</h3>
+  <ol>
+    <li>개발자는 관계 법령을 어기지 않는 범위에서 이 약관을 바꿀 수 있습니다.</li>
+    <li>약관을 바꿀 때는 바뀐 약관, 적용일, 바꾸는 까닭을 적용일 7일 전부터 이 웹사이트에 알립니다. 이용자에게 불리하거나 중요한 내용을 바꿀 때는 30일 전부터 알립니다. 앱에서는 바뀐 약관이 든 업데이트를 설치한 뒤 바뀐 내용을 따로 보여 줍니다.</li>
+    <li><strong>앱에서 바뀐 내용을 보여 주며, 정한 기간 안에 거부하지 않으면 동의한 것으로 본다는 뜻을 분명히 따로 알렸는데도 이용자가 그 기간 안에 거부하지 않고 그 뒤에도 앱을 쓰면, 바뀐 약관에 동의한 것으로 봅니다. 이 기간은 앱이 그 기기에서 바뀐 내용을 처음 보여 준 날부터 7일(이용자에게 불리하거나 중요한 변경은 30일)이며, 적용일보다 먼저 끝나지 않습니다.</strong> 이 기간이 끝날 때까지 그 기기에는 이전 약관을 적용합니다.</li>
+    <li>바뀐 약관에 동의하지 않으면, 그 기간 안에 개발자의 이메일로 거부한다고 알리거나 앱 쓰기를 멈출 수 있습니다. 바뀐 내용이 이용자에게 불리하다면 쓰지 않은 코인의 환불을 요청할 수 있습니다(<a href="#ko-changes">제13조</a> 제8항).</li>
+    <li>이전 약관은 이 웹사이트의 GitHub 저장소(<a href="https://github.com/hobby-pf/kaya-chess/commits/main/terms.html">hobby-pf/kaya-chess</a>) 기록에서 볼 수 있습니다.</li>
+  </ol>
+
+  <h3 id="ko-disputes">제16조 (분쟁 해결, 준거법과 관할)</h3>
+  <ol>
+    <li>개발자는 이용자의 문의와 불만을 이메일로 받아 지체 없이 처리하며, 시간이 걸리면 그 까닭과 처리 일정을 알립니다.</li>
+    <li>이용자는 1372 소비자상담센터(국번 없이 1372, <a href="https://www.1372.go.kr">www.1372.go.kr</a>)나 콘텐츠분쟁조정위원회(<a href="https://www.kcdrc.kr">www.kcdrc.kr</a>)에 상담이나 분쟁 조정을 신청할 수 있습니다.</li>
+    <li>이 약관과 앱의 이용에는 대한민국 법을 적용합니다. 다만 이용자가 사는 나라의 법이 보장하는 소비자 보호는 그대로 적용됩니다.</li>
+    <li>개발자와 이용자 사이의 소송은 소를 제기할 때 이용자의 주소를, 주소가 없으면 거소를 관할하는 지방법원의 전속관할로 합니다. 이용자의 주소나 거소가 분명하지 않거나 국외에 있으면, 관할 법원은 민사소송법 등 관계 법령에 따라 정합니다.</li>
+  </ol>
+
+  <h3 id="ko-seller">제17조 (판매자 정보와 연락처)</h3>
+  <ul>
+    <li>판매자: 이 앱의 개발자(App Store와 Google Play의 앱 페이지에 개발자로 표시된 이름)</li>
+    <li>이메일: <a href="mailto:fine0305@gmail.com">fine0305@gmail.com</a></li>
+    <li>웹사이트: <a href="index.html#ko">hobby-pf.github.io/kaya-chess</a></li>
+  </ul>
+  <p>앱 사용, 카야코인, 청약철회와 환불, 개인정보에 관한 문의는 모두 이 이메일로 받습니다(<a href="index.html#ko">도움말과 문의</a>).</p>
+
+  <h3 id="ko-addenda">부칙</h3>
+  <p>이 약관은 2026년 11월 10일부터 시행합니다.</p>
+  <p>이 약관은 한국어, 영어, 일본어, 중국어(간체·번체)로 제공하며, 내용이 서로 다르면 한국어를 따릅니다.</p>
+  <p class="meta">변경 이력: 2026년 11월 10일, 처음 시행했습니다.</p>
+
+  <p class="top"><a href="#top">맨 위로</a></p>
+</section>
+
+<section class="lang" id="en" lang="en" aria-labelledby="en-title">
+  <h2 id="en-title">Terms of Use</h2>
+  <p class="meta">Effective date: November 10, 2026</p>
+  <p class="note">This is a translation of the Korean terms. If the two differ, the Korean text applies.</p>
+
+  <div class="summary">
+    <h3>At a glance</h3>
+    <ul>
+      <li>Playing is free. After every game, its win-chance graph, the turning points, the scene views and the replay are always free, and your first three games include the detailed analysis and the evaluation on your turn for free.</li>
+      <li>The only purchases in the app are packs of Kaya Coins; there are no subscriptions or automatic payments. The detailed analysis costs 50 coins a game, and an evaluation on your turn 10 coins, paid for at most 3 times a game. Kaya's outfits are bought with coins too.</li>
+      <li>Kaya Coins never expire. They are stored on your device and the stores do not restore them, so when you change devices you move them with a backup file.</li>
+      <li>Within 7 days of buying a pack, you can cancel the purchase of the coins you have not used and get their value back (withdrawal). Coins already spent on the detailed analysis, the evaluation on your turn or Kaya's outfits cannot be withdrawn, because the first three games let you try both features for free first, and you can try on any outfit for free in Kaya's wardrobe before you buy it.</li>
+      <li>Stockfish, the chess engine that computes Kaya's moves and analysis, is open-source software under the GPL-3.0, and the developer publishes the app's source code on GitHub for each version distributed through the stores (<a href="#en-opensource">Article 2-2</a>).</li>
+      <li>The seller's details and contact are in <a href="#en-seller">Article 17</a>.</li>
+    </ul>
+    <p class="note">This summary is only a guide; the articles below govern.</p>
+  </div>
+
+  <h3 id="en-purpose">Article 1 (Purpose)</h3>
+  <p>These terms set out the conditions for using the app “Kaya Chess: Road to 2000” (in Korean, <span lang="ko">카야 체스 - 체스 2000 고수 되기</span>), provided by the developer, and the Kaya Coins sold in it, together with the rights and duties of the developer and the user.</p>
+
+  <h3 id="en-service">Article 2 (The service and who provides it)</h3>
+  <ol>
+    <li>The app is a single-player chess app: you play a game with Kaya, a chess coach, and afterwards go over its turning points with her and practise. The rating of 2000 the app aims at, and the estimated rating it shows you, are on the Lichess rating scale. Kaya's moves and analysis are computed on your device, based on Stockfish, the open-source chess engine (<a href="#en-opensource">Article 2-2</a>). The app is not affiliated with or endorsed by the developers of Stockfish or by Lichess.</li>
+    <li>The app needs no sign-up or sign-in. Playing, analysis and spending Kaya Coins work without an internet connection; the app goes online only to check for a new version, to buy Kaya Coins and, in the US, to ask the store for your age range as state law requires.</li>
+    <li>The developer makes the app and provides and sells it through the App Store and Google Play. The seller's details and contact are in <a href="#en-seller">Article 17</a>.</li>
+  </ol>
+
+  <h3 id="en-opensource">Article 2-2 (Open-source software and source code)</h3>
+  <ol>
+    <li>The app contains open-source software, including the chess engine Stockfish. Stockfish is licensed under the GNU General Public License version 3 (the “GPL-3.0”), and the developer distributes the app's program, which contains Stockfish, under the GPL-3.0. The other open-source software in the app follows its own licence.</li>
+    <li>The list of the open-source software in the app, and the full text of each licence, can be seen in the app under Settings › About › Open-source licenses.</li>
+    <li>For each version of the app distributed through the stores, the developer publishes all the source code needed to build that version (including the developer's changes to Stockfish and the scripts used for the build), free of charge, in the GitHub repository <a href="https://github.com/hobby-pf/chess">github.com/hobby-pf/chess</a>. You may copy, modify and distribute the app's program under the conditions of the GPL-3.0.</li>
+    <li>The open-source software in the app, Stockfish included, is provided by its copyright holders without any warranty, as its licence says, and they accept no liability for it (Sections 15 and 16 of the GPL-3.0, among others). This paragraph does not reduce the developer's responsibility to you under these terms (<a href="#en-liability">Article 14</a>) or the rights the law gives you.</li>
+    <li>Kaya's illustrations and voice, and the names and logos of the app and of Kaya, are not licensed under the GPL-3.0 or any other open-source licence (<a href="#en-conduct">Article 12</a>).</li>
+    <li>These terms do not restrict the rights you have under open-source licences. For open-source software, where these terms and its licence differ, the licence governs.</li>
+  </ol>
+
+  <h3 id="en-definitions">Article 3 (Definitions)</h3>
+  <p>In these terms:</p>
+  <ol>
+    <li>“The app” means “Kaya Chess: Road to 2000” for iPhone, iPad and Android, and its updates.</li>
+    <li>“The developer” means the person who makes and sells the app (<a href="#en-seller">Article 17</a>).</li>
+    <li>“You” or “the user” means a person who downloads and uses the app.</li>
+    <li>“The stores” means Apple's App Store and Google's Google Play.</li>
+    <li>“Kaya Coins” or “coins” means the paid digital content used in the app for the detailed analysis, the evaluation on your turn and Kaya's outfits.</li>
+    <li>“A pack” means the unit in which Kaya Coins are bought from a store at one time (a consumable in-app purchase).</li>
+    <li>“The detailed analysis” means the feature that shows, after a game, why each turning point happened, the move Kaya would play there and why, and a problem to try again.</li>
+    <li>“The evaluation on your turn” means Kaya's estimate, shown during a game on your turn, of which side is better in the current position and by how much.</li>
+    <li>“The history” means the record of coins bought, spent and refunded, shown in the app under Settings › Kaya Coins.</li>
+    <li>“Kaya's outfits” means the digital content bought with coins in Kaya's wardrobe and worn by Kaya in the app.</li>
+  </ol>
+
+  <h3 id="en-effect">Article 4 (Posting and effect of these terms)</h3>
+  <ol>
+    <li>The developer posts these terms on this website and makes them available in the app under Settings › About and in the coin shop. You can read, save or print them from this page at any time.</li>
+    <li>These terms apply when you use the app or buy Kaya Coins.</li>
+    <li>Downloading the app and paying for Kaya Coins are also subject to the store's terms (on iPhone and iPad, including Apple's standard licence agreement). These terms apply between you and the developer; Apple and Google are not parties to them. Where Apple's standard licence agreement and these terms differ, these terms govern between you and the developer, and the developer will not invoke that agreement's provisions on limitation of liability, disclaimer of warranties, governing law or jurisdiction against you. Nor will the developer invoke the restrictions on copying, modifying, distributing and the like in a store's terms to restrict the rights you have under open-source licences under <a href="#en-opensource">Article 2-2</a>.</li>
+    <li>Personal data is handled as set out in the <a href="privacy.html#en">privacy policy</a>.</li>
+    <li>Matters these terms do not cover follow the relevant Korean laws, such as the Act on the Consumer Protection in Electronic Commerce (the “E-Commerce Act”), the Act on the Regulation of Terms and Conditions and the Content Industry Promotion Act, and general commercial practice.</li>
+  </ol>
+
+  <h3 id="en-free">Article 5 (What is free)</h3>
+  <ol>
+    <li>Playing is free.</li>
+    <li>After every game, the following are always free: the win-chance graph (how your chance of winning changed through the game), where the turning points were (the move, and how much of your chance of winning was lost), the scene view of each turning point, and the replay of the whole game.</li>
+    <li>In your first three games, the detailed analysis and the evaluation on your turn are free too. This is a free trial of both features, and there is nothing to sign up for.</li>
+  </ol>
+
+  <h3 id="en-coins">Article 6 (Kaya Coins)</h3>
+  <ol>
+    <li>Kaya Coins come only from buying packs in a store; the app never gives coins as a reward or a gift. The packs and prices in the Korean store (VAT included) are below. Stores outside Korea sell the packs at the price that store sets for its country, which the coin shop shows.
+      <div class="table">
+        <table>
+          <thead><tr><th scope="col">Price</th><th scope="col">Kaya Coins</th></tr></thead>
+          <tbody>
+            <tr><td>₩500</td><td>50</td></tr>
+            <tr><td>₩1,000</td><td>110</td></tr>
+            <tr><td>₩5,000</td><td>600</td></tr>
+            <tr><td>₩10,000</td><td>1,500</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </li>
+    <li>Coins pay for the following:
+      <ul>
+        <li>The detailed analysis: 50 coins per game. Once opened, a game's detailed analysis can be viewed again at any time, without an internet connection.</li>
+        <li>The evaluation on your turn: 10 coins each time, during a game. You pay coins for at most 3 evaluations on your turn in a game; any after that in the same game are free. A position you have already seen, including one seen for free, is free to view again in any game.</li>
+        <li>Kaya's outfits: each costs the coins set for it (400 coins for one season's outfit, 1,100 coins for the Four seasons set, and so on; the prices are shown in Kaya's wardrobe). You can try on an outfit for free in the wardrobe before you buy it, and an outfit you have bought can be worn on that device for good.</li>
+      </ul>
+    </li>
+    <li>Before any coins are spent, the app shows what the spend does, how many coins it costs and your balance before and after, and it spends coins only when you confirm. The coins for an evaluation on your turn are taken when it appears on the screen; if you make a move, leave the game or the calculation stops before then, nothing is taken.</li>
+    <li>Kaya Coins never expire, however long they go unused. There are no subscriptions or recurring payments.</li>
+    <li>Coins are spent from the oldest pack first. The history shows each pack as Unused, Partly used (with the coins left) or Used up.</li>
+    <li>Coins can be used only in this app, and cannot be exchanged for cash or sold to others. They are refunded where these terms or the law provide.</li>
+    <li>Deleting a game also deletes its detailed analysis, and the coins spent on it do not come back. The app tells you so before deleting.</li>
+  </ol>
+
+  <h3 id="en-storage">Article 7 (Where coins are kept, and changing devices)</h3>
+  <ol>
+    <li>Coins, their history and the outfits you have bought for Kaya are stored on your device. The developer has no server, and so cannot keep a separate copy of your coins or bring them back.</li>
+    <li><strong>Packs are consumables, so the stores do not restore them. If you delete the app, change devices or reset your device, the coins and history on it may be lost unless you have a backup.</strong></li>
+    <li>A backup file (Settings › Data › Backup and restore) holds your coins and their history together with your games; restoring it on a new device moves your coins there. You make and keep backup files yourself.</li>
+    <li>On iPhone and iPad, reinstalling the app on the same device may bring your coins back from a copy kept in the keychain. Device backups (iCloud Backup on iPhone and iPad, Google backup on Android) may include the app's data as well, which can bring your coins back after a reinstall or onto a new device. Both depend on how the operating system behaves, so the developer does not promise that they always will.</li>
+    <li>If coins or their history are lost because of a defect in the app, the developer is responsible under <a href="#en-liability">Article 14</a>.</li>
+  </ol>
+
+  <h3 id="en-purchase">Article 8 (Buying and payment)</h3>
+  <ol>
+    <li>Coins are bought in the app's coin shop through the store's payment. Apple and Google process payments, and the developer never receives payment details such as card numbers.</li>
+    <li>The amount you pay is the amount shown on the store's payment sheet. A purchase is made when the store reports that the payment is complete, and the coins arrive then. For a payment waiting for a parent's approval, or otherwise pending, the coins arrive once the payment is complete.</li>
+    <li>If a payment went through but the coins did not arrive, open the app again while connected to the internet, and the app will find the unfinished payment and add the coins. If they still do not arrive, please tell the developer.</li>
+    <li>Your purchase history and receipts can be seen in your store account.</li>
+  </ol>
+
+  <h3 id="en-withdrawal">Article 9 (Withdrawal)</h3>
+  <ol>
+    <li>Within 7 days of buying a pack, you can withdraw from the purchase of that pack's unused coins. The day of purchase is not counted, so a pack bought on November 1 can be withdrawn until the end of November 8. You can withdraw the whole pack if none of it is used, or the unused coins of a partly used pack. Where Article 17(1) of the E-Commerce Act provides a longer period, that period applies.</li>
+    <li>The refund is calculated as “the number of coins returned × the amount actually paid for the pack ÷ the number of coins in the pack”, and any fraction of ₩1 (or of the smallest unit of another currency) in the result is rounded up. For example, if you used 50 of the 110 coins you bought for ₩1,000, the remaining 60 coins are refunded as ₩546 (60 × 1,000 ÷ 110 = ₩545.45…, rounded up). When spent coins are withdrawn under the proviso of paragraph 5 or under paragraph 6, the refund is calculated in the same way, from the pack that paid for those coins.</li>
+    <li>You can ask in any one of these ways. Request withdrawal appears when you choose the purchase in the history under Settings › Kaya Coins, until the end of the 7th day after the day of purchase (the history shows the last day).
+      <ul>
+        <li><strong>Android</strong>: tap Request withdrawal. The app first takes back the pack's unused coins, then shows the request: the Google Play order number, the coins taken back, the refund amount and a check code. The app has no server, so the request does not reach the developer by itself: please send it with Send by email to the developer's address (<a href="#en-seller">Article 17</a>). The developer refunds the amount through Google Play, to the payment method you used; if that payment method does not support partial refunds on Google Play, the developer refunds you directly (by bank transfer, for example).</li>
+        <li><strong>iPhone and iPad</strong>: Request withdrawal offers two choices. Ask the App Store opens Apple's refund request (you can also ask at <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>). Apple then decides whether to refund, and Apple refunds whole purchases, so for a partly used pack your balance can go below zero (<a href="#en-refunds">Article 10</a>). Ask the seller works as on Android: the app first takes back the unused coins and shows the request, and once you email it, the developer refunds you directly (by bank transfer, for example). Before refunding, the developer checks that Apple has not already refunded the same purchase.</li>
+        <li><strong>Email</strong>: from any device, you can ask by email to the developer. Please include the order number (from your App Store receipt, or the Google Play order number), the date of purchase and the pack, and do not send card numbers or other payment details. The developer tells you what is needed to check the request and, once it is checked, refunds you as above. Even after Request withdrawal is no longer shown, you can ask by email while the period of paragraph 1 lasts.</li>
+      </ul>
+    </li>
+    <li>A request made to the developer under paragraph 3 is made on the day the email is sent. However, if you asked in the app within the period of paragraph 1, it counts as made within the period even if the email is sent after the period ends; the same applies if you asked the App Store within the period and Apple did not refund you. The developer refunds you within 3 business days of the day the email is sent.</li>
+    <li><strong>Coins already spent on the detailed analysis, the evaluation on your turn or Kaya's outfits cannot be withdrawn.</strong> Spending coins starts the supply of that digital content, and the developer lets you try both features for free in your first three games and try on Kaya's outfits for free in the wardrobe before you buy them, and states beforehand in these terms (and, in a Korean store, in the coin shop too) that spent coins cannot be withdrawn (E-Commerce Act, Article 17(2) item 5 and Article 17(6), and Article 21-2 of its Enforcement Decree). However, for a pack bought in a Korean store (the App Store or Google Play where the packs are priced in won), if the coin shop did not show this notice when you bought it, the coins spent from that pack can also be withdrawn within the period of paragraph 1.</li>
+    <li>Notwithstanding paragraph 5, if a feature you received for coins differs from what the app displayed or advertised, or was provided otherwise than agreed, you can also withdraw from the purchase of the coins spent on it, within the periods of E-Commerce Act Article 17(3): 3 months from the day you received it; 30 days from the day you learned or could have learned of the problem.</li>
+    <li>If the developer is late with a refund, the developer also pays the delay compensation set by the E-Commerce Act.</li>
+  </ol>
+
+  <h3 id="en-refunds">Article 10 (Refunds, and a balance below zero)</h3>
+  <ol>
+    <li>The app takes coins back as follows: when Apple refunds a purchase, all of that purchase's coins; when you ask in the app for a withdrawal (<a href="#en-withdrawal">Article 9</a>), the unused coins of that pack; when you ask in the app to cancel a minor's purchase (<a href="#en-minors">Article 11</a>), all of that purchase's coins. <strong>When all of a purchase's coins are taken back and you spent them in the meantime, your balance can go below zero.</strong></li>
+    <li>The app has no server, so it cannot learn of a refund that Google Play processes directly. On Android, please use the app's requests to withdraw or to cancel a minor's purchase (<a href="#en-withdrawal">Article 9</a>, <a href="#en-minors">Article 11</a>).</li>
+    <li>Detailed analyses already opened with coins, evaluations on your turn already seen, and the outfits you have bought for Kaya stay after a refund.</li>
+    <li>While your balance is below zero, only new spending is blocked; playing, the free features and analyses already opened keep working. Coins you buy next pay off the shortfall first, and the app says so in the coin shop and in the history.</li>
+  </ol>
+
+  <h3 id="en-minors">Article 11 (Purchases by minors)</h3>
+  <ol>
+    <li>If a minor bought coins without the consent of a legal guardian (such as a parent), the minor or the guardian can cancel the purchase. This cancellation is possible even after the 7 days of <a href="#en-withdrawal">Article 9</a>.</li>
+    <li>To cancel, ask the developer with Cancel a minor's purchase in the purchase's details under Settings › Kaya Coins (the app takes back all of that purchase's coins and shows the request; please email it to the developer), or email the developer, or use the store's refund request. The developer asks only for what is needed to confirm it: the purchase, a copy of a document showing the minor's date of birth and, when the guardian asks, a copy of a document showing the relationship (for example, a family relationship certificate or a birth certificate). Please cover national identification numbers on the copies (for a Korean resident registration number, the last seven digits). The developer deletes the copies as soon as the check is done. Once it is cancelled, the whole amount paid is refunded, and that purchase's coins are taken back under <a href="#en-refunds">Article 10</a>.</li>
+    <li>Parents can have their children's purchases approved first, with Apple's Ask to Buy or Google Play's purchase approvals.</li>
+  </ol>
+
+  <h3 id="en-conduct">Article 12 (What you must not do)</h3>
+  <ol>
+    <li>You must not:
+      <ul>
+        <li>alter or fabricate coins, the history, which games' analyses are open, or backup files;</li>
+        <li>make it appear that you paid when you did not, for example by feeding the app false payment details or receipts;</li>
+        <li>use the same coins on several devices by restoring one backup file, or one device transfer, to each of them;</li>
+        <li>use another person's payment method or store account without permission;</li>
+        <li>copy, distribute or sell Kaya's illustrations or voice, or the names or logos of the app and of Kaya, without the developer's permission, or present a modified app as the app the developer distributes.</li>
+      </ul>
+    </li>
+    <li>Coin records the app cannot verify (records from an altered backup file, or made on a modified app or device, for example) may be refused or left unrestored. Your games are restored even then. If coins from a backup you did not alter were not restored, please tell the developer; if the developer finds that a defect in the app was the cause, the developer is responsible under <a href="#en-liability">Article 14</a>.</li>
+    <li>This article does not restrict the rights you have under the GPL-3.0 and other open-source licences under <a href="#en-opensource">Article 2-2</a>, such as the rights to copy and modify the app's program, and to make, use and distribute modified versions.</li>
+  </ol>
+
+  <h3 id="en-changes">Article 13 (Providing and changing the service)</h3>
+  <ol>
+    <li>The app runs on your device, and the speed and depth of play and analysis depend on the device. The devices and operating system versions the app runs on are listed on its store pages.</li>
+    <li>Kaya's analysis and her evaluations on your turn are estimates computed by a chess engine, and the estimated rating is an approximation from your games in the app. They do not guarantee that you will improve or reach any particular result (such as a Lichess rating of 2000). The estimated rating is not an official rating of Lichess or of any other organisation.</li>
+    <li>The developer may fix, add or change the app's features in updates. Your coins, their history and the detailed analyses opened with coins stay after an update.</li>
+    <li>Changes that disadvantage users, such as raising the number of coins a feature costs, are announced at least 30 days before they apply, in the ways set out in <a href="#en-amendments">Article 15</a>(2), and apply on a device only after the period of Article 15(3) has ended there. If you do not accept such a change, you can ask for a refund of your unused coins (paragraph 8).</li>
+    <li>Where it is really necessary, as with a problem that damages records or causes wrong payments, the developer may require an old version to be updated before it is used. Your games and coins stay as they are after updating. However, a device that cannot get an update (for example, because the new version does not support its operating system) is not held back; if it must be, your unused coins are refunded (paragraph 8).</li>
+    <li>While store maintenance or outages, or connection problems, keep you from buying coins, you can still play, use the coins you have and view the analyses you have opened.</li>
+    <li>To stop selling the app, the developer announces it on this website and in the app's store descriptions at least 30 days before. After sales end, installed apps, with their coins and opened analyses, keep working on that device. If you have unused coins when sales end, you can ask for a refund of their value within 1 year of the end of sales (paragraph 8).</li>
+    <li>Refunds under paragraphs 4, 5 and 7 and <a href="#en-amendments">Article 15</a>(4) are requested under Settings › Kaya Coins. The app first takes back the unused coins and shows a request with the refund for each pack, calculated as in <a href="#en-withdrawal">Article 9</a>(2), and a check code. Once you email it to the developer, the developer refunds you within 3 business days of the day the email is sent, through Google Play or directly (by bank transfer, for example).</li>
+  </ol>
+
+  <h3 id="en-liability">Article 14 (Liability)</h3>
+  <ol>
+    <li>The developer compensates you, as the law provides, for damage the developer causes intentionally or negligently.</li>
+    <li>Unless the developer acted intentionally or negligently, the developer is not responsible for:
+      <ul>
+        <li>being unable to use the app because of a natural disaster or similar force majeure;</li>
+        <li>games and coins lost from your device because you deleted the app, or lost or reset the device, without a backup;</li>
+        <li>damage caused by your breach of <a href="#en-conduct">Article 12</a>;</li>
+        <li>damage caused by using an app that you built or modified from the source code, or that someone other than the developer distributed;</li>
+        <li>problems arising in payments or refunds that Apple or Google handle. Even then, the developer's responsibility under the law for withdrawals and refunds stays as it is.</li>
+      </ul>
+    </li>
+    <li>Nothing in these terms reduces the rights the law gives you.</li>
+  </ol>
+
+  <h3 id="en-amendments">Article 15 (Changes to these terms)</h3>
+  <ol>
+    <li>The developer may change these terms within the limits of the law.</li>
+    <li>Changes are announced on this website, with the new terms, the date they apply and the reason, at least 7 days before they apply, or at least 30 days before for changes that disadvantage users or are important. In the app, the changes are shown separately once you install the update that contains them.</li>
+    <li><strong>If the developer, when showing the changes in the app, clearly and separately told you that not refusing them within a set period counts as accepting them, and you do not refuse within that period and keep using the app after it, you are taken to have accepted the new terms. The period is 7 days (30 days for changes that disadvantage users or are important) from the day the app first shows the changes on that device, and it does not end before the date the changes apply.</strong> Until the period ends, the earlier terms apply on that device.</li>
+    <li>If you do not accept the new terms, you can tell the developer by email within that period that you refuse them, or stop using the app. If the change disadvantages you, you can ask for a refund of your unused coins (<a href="#en-changes">Article 13</a>(8)).</li>
+    <li>Earlier versions can be found in the history of this website's repository on GitHub (<a href="https://github.com/hobby-pf/kaya-chess/commits/main/terms.html">hobby-pf/kaya-chess</a>).</li>
+  </ol>
+
+  <h3 id="en-disputes">Article 16 (Disputes, governing law and courts)</h3>
+  <ol>
+    <li>The developer takes questions and complaints by email and handles them without delay; if it takes longer, the developer tells you why and when to expect it.</li>
+    <li>You can ask the 1372 Consumer Counseling Center in Korea (1372 from a Korean phone, <a href="https://www.1372.go.kr">www.1372.go.kr</a>) or the Korea Content Dispute Resolution Committee (<a href="https://www.kcdrc.kr">www.kcdrc.kr</a>) for advice or mediation.</li>
+    <li>These terms and your use of the app are governed by the law of the Republic of Korea. This does not take away the consumer protection that the law of the country where you live gives you.</li>
+    <li>A lawsuit between the developer and you falls under the exclusive jurisdiction of the district court for your address at the time it is filed, or for your residence if you have no address. If your address or residence is unclear, or outside Korea, the court is determined under the Civil Procedure Act and other relevant laws.</li>
+  </ol>
+
+  <h3 id="en-seller">Article 17 (Seller details and contact)</h3>
+  <ul>
+    <li>Seller: the developer of the app (the name shown as the developer on the app's App Store and Google Play pages)</li>
+    <li>Email: <a href="mailto:fine0305@gmail.com">fine0305@gmail.com</a></li>
+    <li>Website: <a href="index.html#en">hobby-pf.github.io/kaya-chess</a></li>
+  </ul>
+  <p>Questions about using the app, Kaya Coins, withdrawals and refunds, and personal data all go to this email address (<a href="index.html#en">Help and support</a>).</p>
+
+  <h3 id="en-addenda">Supplementary provision</h3>
+  <p>These terms take effect on November 10, 2026.</p>
+  <p>These terms are provided in Korean, English, Japanese and Chinese (Simplified and Traditional). If the versions differ, the Korean text applies.</p>
+  <p class="meta">History: November 10, 2026, first version.</p>
+
+  <p class="top"><a href="#top">Back to top</a></p>
+</section>
+
+<section class="lang" id="ja" lang="ja" aria-labelledby="ja-title">
+  <h2 id="ja-title">利用規約</h2>
+  <p class="meta">施行日：2026年11月10日</p>
+  <p class="note">この規約は韓国語の原文を翻訳したものです。内容に違いがある場合は、韓国語の原文が優先されます。</p>
+
+  <div class="summary">
+    <h3>概要</h3>
+    <ul>
+      <li>対局は無料です。どの対局でも、対局が終わったら、勝率グラフ、勝負所、場面の表示、全手順の再生をいつでも無料で見られ、最初の3局は詳しい分析と局面の評価も無料です。</li>
+      <li>アプリ内の購入はカヤコインのパックだけで、サブスクリプションや自動の支払いはありません。詳しい分析は1局50コイン、局面の評価は1回10コインで、局面の評価にコインを払うのは1局で3回までです。カヤの服もコインで購入します。</li>
+      <li>カヤコインに有効期限はありません。この端末に保存され、ストアでは復元されないため、端末を替えるときはバックアップファイルで移します。</li>
+      <li>購入した日から7日以内なら、使っていないコインについて申込みを撤回できます。詳しい分析、局面の評価、カヤの服にすでに使ったコインは撤回できません。最初の3局で両方の機能を無料で先に試せ、服は購入する前にカヤのクローゼットで無料で試着できるためです。</li>
+      <li>カヤの手と分析を計算するチェスエンジンStockfishはGPL-3.0のオープンソースソフトウェアで、開発者はストアで配布するバージョンごとに本アプリのソースコードをGitHubで公開します（<a href="#ja-opensource">第2条の2</a>）。</li>
+      <li>販売者の情報と連絡先は<a href="#ja-seller">第17条</a>にあります。</li>
+    </ul>
+    <p class="note">この概要は理解を助けるためのもので、詳しい内容は以下の各条によります。</p>
+  </div>
+
+  <h3 id="ja-purpose">第1条（目的）</h3>
+  <p>この規約は、開発者が提供するアプリ「カヤチェス - めざせチェス2000」（韓国語名：<span lang="ko">카야 체스 - 체스 2000 고수 되기</span>）と、アプリ内で販売するカヤコインの利用条件、および開発者と利用者の権利と義務を定めます。</p>
+
+  <h3 id="ja-service">第2条（サービスと提供者）</h3>
+  <ol>
+    <li>本アプリは、チェスのコーチ「カヤ」と対局し、対局のあとはカヤと一緒に勝負所を振り返って練習する、一人用のチェスアプリです。本アプリが目標とするレーティング2000と、本アプリが表示する利用者の推定レーティングは、Lichessのレーティングを基準にしています。カヤの手と分析は、オープンソースのチェスエンジンStockfishをもとに、利用者の端末の中で計算します（<a href="#ja-opensource">第2条の2</a>）。本アプリは、Stockfishの開発者やLichessと提携したり、その保証を受けたりしたアプリではありません。</li>
+    <li>本アプリは会員登録やログインなしで使えます。対局、分析、カヤコインの使用はインターネットなしででき、本アプリがインターネットを使うのは、新しいバージョンの確認、カヤコインの購入、米国で州法に従ってストアに年齢層を尋ねるときだけです。</li>
+    <li>本アプリは開発者が作り、App StoreとGoogle Playを通じて提供・販売します。販売者の情報と連絡先は<a href="#ja-seller">第17条</a>にあります。</li>
+  </ol>
+
+  <h3 id="ja-opensource">第2条の2（オープンソースソフトウェアとソースコード）</h3>
+  <ol>
+    <li>本アプリには、チェスエンジンStockfishをはじめとするオープンソースソフトウェアが含まれています。StockfishはGNU一般公衆利用許諾書第3版（GNU General Public License version 3、以下「GPL-3.0」）のもとで利用が許諾されたソフトウェアであり、開発者は、Stockfishを含む本アプリのプログラムをGPL-3.0のもとで配布します。本アプリに含まれるその他のオープンソースソフトウェアは、それぞれのライセンスに従います。</li>
+    <li>本アプリに含まれるオープンソースソフトウェアの一覧と各ライセンスの全文は、本アプリの設定 › 情報 › オープンソースライセンスで確認できます。</li>
+    <li>開発者は、ストアで配布する本アプリのバージョンごとに、そのバージョンをビルドするのに必要なソースコードのすべて（開発者がStockfishに加えた変更と、ビルドに使うスクリプトを含みます）を、GitHubのリポジトリ<a href="https://github.com/hobby-pf/chess">github.com/hobby-pf/chess</a>で無償で公開します。利用者は、GPL-3.0が定める条件に従って、本アプリのプログラムを複製し、改変し、配布することができます。</li>
+    <li>Stockfishをはじめ本アプリに含まれるオープンソースソフトウェアは、その著作権者が各ライセンスに従って一切の保証なしに提供するものであり、その著作権者はそのソフトウェアについて責任を負いません（GPL-3.0第15条・第16条など）。この項は、開発者がこの規約に従って利用者に対して負う責任（<a href="#ja-liability">第14条</a>）と、法律が利用者に保障する権利を減らすものではありません。</li>
+    <li>カヤのイラストと声、本アプリとカヤの名前とロゴは、GPL-3.0その他のオープンソースライセンスによって利用を許諾するものではありません（<a href="#ja-conduct">第12条</a>）。</li>
+    <li>この規約は、利用者がオープンソースライセンスによって受けた権利を制限しません。オープンソースソフトウェアについては、この規約とそのライセンスの内容が異なる場合、そのライセンスに従います。</li>
+  </ol>
+
+  <h3 id="ja-definitions">第3条（用語）</h3>
+  <p>この規約で使う言葉の意味は次のとおりです。</p>
+  <ol>
+    <li>「本アプリ」：iPhone・iPadおよびAndroid向けの「カヤチェス - めざせチェス2000」とそのアップデート</li>
+    <li>「開発者」：本アプリを作り、販売する者（<a href="#ja-seller">第17条</a>）</li>
+    <li>「利用者」：本アプリをダウンロードして使う人</li>
+    <li>「ストア」：AppleのApp StoreとGoogleのGoogle Play</li>
+    <li>「カヤコイン」または「コイン」：本アプリ内で詳しい分析、局面の評価、カヤの服に使う有料のデジタルコンテンツ</li>
+    <li>「パック」：ストアで一度に購入するカヤコインの単位（消耗型のアプリ内課金アイテム）</li>
+    <li>「詳しい分析」：対局のあと、勝負所ごとに、なぜそうなったのか、カヤならどう指すかとその理由、もう一度解いてみる問題を見せる機能</li>
+    <li>「局面の評価」：対局中の利用者の手番に、いまの局面でどちらがどれだけ有利かを示す、カヤの推定</li>
+    <li>「履歴」：本アプリの設定 › カヤコインに表示される、コインの購入・使用・返金の記録</li>
+    <li>「カヤの服」：カヤのクローゼットでコインで購入し、本アプリ内のカヤに着せるデジタルコンテンツ</li>
+  </ol>
+
+  <h3 id="ja-effect">第4条（規約の掲示と効力）</h3>
+  <ol>
+    <li>開発者は、この規約をこのウェブサイトに掲示し、本アプリの設定 › 情報とコインショップでも見られるようにします。利用者は、いつでもこのページで規約を読み、保存し、印刷できます。</li>
+    <li>この規約は、利用者が本アプリを使うとき、またはカヤコインを購入するときに適用されます。</li>
+    <li>本アプリのダウンロードとカヤコインの支払いには、ストアの規約（iPhone・iPadではAppleの標準使用許諾契約を含む）もあわせて適用されます。この規約は利用者と開発者の間に適用され、AppleとGoogleはこの規約の当事者ではありません。Appleの標準使用許諾契約とこの規約の内容が異なる場合、利用者と開発者の間ではこの規約に従い、開発者は同契約の責任の制限、保証の否認、準拠法および管轄に関する条項を利用者に対して主張しません。また、開発者は、ストアの規約にある複製、改変、配布などの制限を理由に、利用者が<a href="#ja-opensource">第2条の2</a>によりオープンソースライセンスで受けた権利を制限しません。</li>
+    <li>個人情報の取り扱いは、<a href="privacy.html#ja">プライバシーポリシー</a>によります。</li>
+    <li>この規約に定めのない事項は、韓国の電子商取引等における消費者保護に関する法律（以下「電子商取引法」）、約款の規制に関する法律、コンテンツ産業振興法などの関係法令と一般的な商慣習によります。</li>
+  </ol>
+
+  <h3 id="ja-free">第5条（無料で使えるもの）</h3>
+  <ol>
+    <li>対局は無料です。</li>
+    <li>どの対局でも、対局が終わったら、次のものをいつでも無料で見られます：勝率グラフ（対局のあいだに利用者の勝率がどう変わったか）、勝負所がどこだったか（何手目で勝率をどれだけ落としたか）、勝負所の場面の表示、全手順の再生。</li>
+    <li>最初の3局では、詳しい分析と局面の評価も無料です。これは両方の機能を先に試せる無料体験で、申し込みは必要ありません。</li>
+  </ol>
+
+  <h3 id="ja-coins">第6条（カヤコイン）</h3>
+  <ol>
+    <li>カヤコインはストアでパックを購入することでのみ得られ、本アプリが報酬や贈り物としてコインを渡すことはありません。韓国のストアでのパックと価格（付加価値税込み）は下のとおりです。韓国以外のストアでは、そのストアがその国に定めた価格で販売し、価格はコインショップに表示されます。
+      <div class="table">
+        <table>
+          <thead><tr><th scope="col">価格</th><th scope="col">カヤコイン</th></tr></thead>
+          <tbody>
+            <tr><td>500ウォン</td><td>50</td></tr>
+            <tr><td>1,000ウォン</td><td>110</td></tr>
+            <tr><td>5,000ウォン</td><td>600</td></tr>
+            <tr><td>10,000ウォン</td><td>1,500</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </li>
+    <li>コインは次のものに使います。
+      <ul>
+        <li>詳しい分析：対局1局につき50コインです。一度開いた対局の詳しい分析は、インターネットなしでいつでも見直せます。</li>
+        <li>局面の評価：対局中1回につき10コインです。1局でコインを払う局面の評価は3回までで、その対局でのそれ以降の局面の評価は無料です。一度見た局面は、無料で見たものも含め、どの対局でももう一度無料で見られます。</li>
+        <li>カヤの服：服ごとに決められたコインで購入します（季節の服は1着400コイン、四季セットは1,100コインなど。価格はカヤのクローゼットに表示されます）。購入する前にクローゼットで無料で試着でき、購入した服はその端末でずっと着られます。</li>
+      </ul>
+    </li>
+    <li>本アプリは、コインを使う前に、何をするのか、コインがいくつ必要か、使う前と後の残高を表示し、利用者が確認したときにだけコインを使います。局面の評価のコインは結果が画面に表示されたときに差し引かれ、それより前に手を指したり、対局を離れたり、計算が止まったりした場合は差し引かれません。</li>
+    <li>コインに有効期限はなく、長く使わなくても消えません。サブスクリプションや自動で繰り返される支払いはありません。</li>
+    <li>コインは先に購入したパックのものから使います。履歴では、パックごとに「未使用」「一部使用」（残りのコイン数）「使用済み」を確認できます。</li>
+    <li>コインは本アプリの中でのみ使え、現金に換えたり他人に売ったりすることはできません。この規約と法律が定める場合には返金します。</li>
+    <li>対局を削除すると、その対局の詳しい分析も削除され、その分析に使ったコインは戻りません。本アプリは削除の前にそのことをお知らせします。</li>
+  </ol>
+
+  <h3 id="ja-storage">第7条（コインの保存と端末の変更）</h3>
+  <ol>
+    <li>コインと履歴、購入したカヤの服は利用者の端末に保存されます。開発者はサーバーを持たないため、利用者のコインを別に保管したり、元に戻したりすることはできません。</li>
+    <li><strong>パックは消耗型のアイテムのため、ストアは復元しません。本アプリを削除したり、端末を替えたり初期化したりすると、バックアップがない限り、端末内のコインと履歴も失われることがあります。</strong></li>
+    <li>バックアップファイル（設定 › データ › バックアップと復元）には、対局とともにコインと履歴が含まれ、新しい端末でこのファイルから復元するとコインが移ります。バックアップファイルは利用者が作成して保管します。</li>
+    <li>iPhone・iPadでは、同じ端末に本アプリを再インストールすると、キーチェーンに残った写しからコインが戻ることがあります。端末のバックアップ（iPhone・iPadはiCloudバックアップ、AndroidはGoogleのバックアップ）にも本アプリのデータが含まれることがあり、再インストールしたときや新しい端末に移したときにコインが戻ることがあります。どちらもOSの動作によるものなので、必ずそうなるとは約束しません。</li>
+    <li>本アプリの不具合によってコインや履歴が失われた場合は、開発者が<a href="#ja-liability">第14条</a>に従って責任を負います。</li>
+  </ol>
+
+  <h3 id="ja-purchase">第8条（購入と支払い）</h3>
+  <ol>
+    <li>コインは、本アプリのコインショップでストアの決済により購入します。決済はAppleとGoogleが処理し、開発者がカード番号などの決済情報を受け取ることはありません。</li>
+    <li>支払う金額は、ストアの決済画面に表示される金額です。購入は、ストアが決済の完了を知らせた時点で成立し、そのときにコインが入ります。保護者の承認を待っている支払いや保留中の支払いは、決済が完了してからコインが入ります。</li>
+    <li>決済が完了したのにコインが入っていない場合は、インターネットにつないだまま本アプリを開き直すと、本アプリが完了していない決済を探してコインを入れます。それでも入らない場合は、開発者にお知らせください。</li>
+    <li>購入履歴と領収書は、各ストアのアカウントで確認できます。</li>
+  </ol>
+
+  <h3 id="ja-withdrawal">第9条（申込みの撤回）</h3>
+  <ol>
+    <li>利用者は、パックを購入した日から7日以内であれば、そのパックのうち使っていないコインについて申込みを撤回できます。購入した日は数えないため、たとえば11月1日に購入したパックは11月8日まで撤回できます。まったく使っていないパックは全部を、一部を使ったパックは使っていないコインの分を撤回できます。電子商取引法第17条第1項がこれより長い期間を定める場合は、その期間によります。</li>
+    <li>返金額は「返金を受けるコインの数 × そのパックに実際に支払った金額 ÷ そのパックのコイン数」で計算し、計算した金額の1ウォン（ほかの通貨では、その通貨の最小単位）未満は切り上げます。たとえば、1,000ウォンで購入した110コインのうち50コインを使った場合は、残りの60コインの分として546ウォンを返金します（60 × 1,000 ÷ 110 = 545.45…ウォン、1ウォン未満を切り上げ）。第5項ただし書きまたは第6項により使ったコインを撤回するときも、そのコインを支払ったパックを基準に同じ方法で計算します。</li>
+    <li>申請は、次のいずれかの方法で行います。本アプリの「申込みの撤回を申請」は、設定 › カヤコインの履歴でその購入を選ぶと表示され、購入した日の翌日から数えて7日目が終わるまで表示されます（履歴に期限が表示されます）。
+      <ul>
+        <li><strong>Android</strong>：「申込みの撤回を申請」をタップすると、本アプリがそのパックの使っていないコインを先に回収し、申請内容（Google Playの注文番号、回収したコイン、返金額、確認コード）を表示します。本アプリにはサーバーがなく、申請が開発者に自動では届かないため、この内容を「メールで送る」で開発者のメールアドレス（<a href="#ja-seller">第17条</a>）までお送りください。開発者はGoogle Playを通じて、支払いに使った方法で返金します。その支払い方法がGoogle Playの一部返金に対応していない場合は、開発者が直接（銀行振込など）返金します。</li>
+        <li><strong>iPhone・iPad</strong>：「申込みの撤回を申請」では、2つの方法から選びます。「App Storeに申請」を選ぶと、Appleの返金リクエストの画面が開きます（<a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>からも申請できます）。この場合、返金するかどうかはAppleが決め、Appleは購入単位で全額を返金するため、一部を使ったパックでは残高が0未満になることがあります（<a href="#ja-refunds">第10条</a>）。「販売者に申請」を選ぶと、Androidと同じく本アプリが使っていないコインを先に回収して申請内容を表示し、この内容をメールで送ると、開発者が直接（銀行振込など）返金します。開発者は返金の前に、Appleが同じ購入をすでに返金していないかを確認します。</li>
+        <li><strong>メール</strong>：どの端末からでも、開発者のメールアドレスに申請できます。注文番号（App Storeの領収書にある注文番号、またはGoogle Playの注文番号）、購入日、パックをお書きください。カード番号などの決済情報は送らないでください。開発者は確認に必要なものをご案内し、確認したうえで上記のとおり返金します。「申込みの撤回を申請」が表示されなくなったあとも、第1項の期間内であればメールで申請できます。</li>
+      </ul>
+    </li>
+    <li>第3項により開発者に対して行う申請は、メールを送った日に行ったものとします。ただし、本アプリで第1項の期間内に申請した場合は、その期間が過ぎてからメールを送っても期間内に申請したものとし、期間内にApp Storeに申請したもののAppleが返金しなかった場合も同じとします。開発者は、メールを送った日から3営業日以内に返金します。</li>
+    <li><strong>詳しい分析、局面の評価、カヤの服にすでに使ったコインは、申込みを撤回できません。</strong>コインを使うとそのデジタルコンテンツの提供が始まり、開発者は最初の3局で両方の機能を無料で先に試せるようにし、カヤの服は購入する前にクローゼットで無料で試着できるようにし、使ったコインは撤回できないことをこの規約で（韓国のストアではコインショップでも）事前にお知らせしているためです（電子商取引法第17条第2項第5号、同条第6項および同法施行令第21条の2）。ただし、韓国のストア（パックの価格がウォンのApp StoreまたはGoogle Play）で購入したパックは、購入したときにコインショップにこの案内が表示されていなかった場合、そのパックで使ったコインも、第1項の期間内であれば申込みを撤回できます。</li>
+    <li>前項にかかわらず、コインで受けた機能が本アプリで表示・広告された内容と異なる場合、または契約の内容と異なって提供された場合は、その機能を受けた日から3か月以内、その事実を知った日または知ることができた日から30日以内に、使ったコインについても申込みを撤回できます（電子商取引法第17条第3項）。</li>
+    <li>開発者が返金を遅らせた場合は、電子商取引法が定める遅延賠償金を加えて支払います。</li>
+  </ol>
+
+  <h3 id="ja-refunds">第10条（返金と0未満の残高）</h3>
+  <ol>
+    <li>本アプリは、次のとおりコインを回収します。Appleが購入を返金した場合はその購入のコインをすべて、本アプリで申込みの撤回を申請した場合（<a href="#ja-withdrawal">第9条</a>）はそのパックの使っていないコインを、本アプリで未成年者の購入の取消しを申請した場合（<a href="#ja-minors">第11条</a>）はその購入のコインをすべて回収します。<strong>購入のコインをすべて回収する場合に、その間にそのコインを使っていたときは、残高が0未満になることがあります。</strong></li>
+    <li>本アプリにはサーバーがないため、Google Playが直接処理した返金を本アプリが知ることはできません。Androidで申込みの撤回や未成年者の購入の取消しをするときは、本アプリからの申請をお使いください（<a href="#ja-withdrawal">第9条</a>、<a href="#ja-minors">第11条</a>）。</li>
+    <li>コインですでに開いた詳しい分析、すでに見た局面の評価の記録、購入したカヤの服は、返金のあとも残ります。</li>
+    <li>残高が0未満の間は、新たにコインを使うことだけができなくなります。対局、無料の機能、すでに開いた分析はそのまま使えます。新しく購入したコインは不足分に先に充てられ、本アプリはコインショップと履歴でそのことをお知らせします。</li>
+  </ol>
+
+  <h3 id="ja-minors">第11条（未成年者の購入）</h3>
+  <ol>
+    <li>未成年者が法定代理人（親など）の同意なくコインを購入した場合は、未成年者本人または法定代理人がその購入を取り消すことができます。この取消しは、<a href="#ja-withdrawal">第9条</a>の7日を過ぎてもできます。</li>
+    <li>取消しは、設定 › カヤコインの購入の詳細にある「未成年者の購入の取消し」から開発者に申請するか（本アプリがその購入のコインをすべて回収して申請内容を表示しますので、開発者のメールアドレスにお送りください）、開発者へのメールまたはストアの返金リクエストで申請します。開発者は、確認にどうしても必要な資料だけを求めます：購入の内容、未成年者の生年月日がわかる書類の写し、法定代理人が申請する場合は関係がわかる書類（家族関係証明書、戸籍謄本など）の写し。写しにある身分証明の番号（マイナンバーなど。韓国の住民登録番号は後ろの7桁）は見えないようにしてお送りください。開発者は確認が終わりしだい写しを削除します。取り消されると支払った金額の全額が返金され、その購入のコインは<a href="#ja-refunds">第10条</a>に従って回収します。</li>
+    <li>保護者は、Appleの「承認と購入のリクエスト」やGoogle Playの購入の承認機能で、お子さまが購入する前に保護者の承認を受けるよう設定できます。</li>
+  </ol>
+
+  <h3 id="ja-conduct">第12条（禁止事項）</h3>
+  <ol>
+    <li>利用者は、次の行為をしてはなりません。
+      <ul>
+        <li>コイン、履歴、対局の分析が開いているかどうか、バックアップファイルを書き換えたり、作り出したりすること</li>
+        <li>偽の決済情報や領収書を本アプリに読み込ませるなど、支払っていないのに支払ったように見せかけること</li>
+        <li>1つのバックアップファイルや端末の移行によって、同じコインを複数の端末で重ねて使うこと</li>
+        <li>他人の決済手段やストアのアカウントを許可なく使うこと</li>
+        <li>カヤのイラストと声、本アプリとカヤの名前とロゴを、開発者の許可なく複製して配布したり販売したりすること、および改変したアプリを開発者が配布するアプリであるかのように提供すること</li>
+      </ul>
+    </li>
+    <li>本アプリが確認できないコインの記録（書き換えられたバックアップファイルの記録、改変されたアプリや端末で生じた記録など）は、本アプリが受け付けず、または復元しないことがあります。その場合も対局の記録は復元します。書き換えていないバックアップなのにコインが復元されなかった場合は、開発者にお知らせください。開発者が確認し、本アプリの不具合が原因であれば、<a href="#ja-liability">第14条</a>に従って責任を負います。</li>
+    <li>この条は、利用者が<a href="#ja-opensource">第2条の2</a>によりGPL-3.0などのオープンソースライセンスで受けた権利（本アプリのプログラムを複製し、改変する権利、改変したアプリを作って使い、または配布する権利など）を制限しません。</li>
+  </ol>
+
+  <h3 id="ja-changes">第13条（サービスの提供と変更）</h3>
+  <ol>
+    <li>本アプリは利用者の端末の中で動き、対局と分析の速さや深さは端末の性能によって異なることがあります。本アプリを使える端末とOSのバージョンは、ストアのアプリのページに表示されます。</li>
+    <li>カヤの分析と局面の評価はチェスエンジンの計算による推定であり、推定レーティングは本アプリでの対局をもとに見積もった値です。いずれも上達や特定の結果（Lichessのレーティング2000など）を保証するものではありません。推定レーティングは、Lichessその他の団体の公式なレーティングではありません。</li>
+    <li>開発者は、アップデートによって本アプリの機能を修正・追加・変更することがあります。アップデートのあとも、コインと履歴、コインで開いた詳しい分析はそのまま残ります。</li>
+    <li>コインで使う機能に必要なコイン数を上げるなど、利用者に不利な変更は、適用日の30日前から<a href="#ja-amendments">第15条</a>第2項の方法でお知らせし、その端末には第15条第3項の期間が終わったあとに適用します。その変更に同意しない場合は、使っていないコインの返金を求めることができます（第8項）。</li>
+    <li>記録が壊れたり決済が誤ったりする問題など、どうしても必要な場合は、古いバージョンをアップデートしてから使うよう求めることがあります。アップデートしても、対局の記録とコインはそのまま残ります。ただし、その端末で受け取れるアップデートがない場合（たとえば新しいバージョンがその端末のOSに対応していない場合）は利用を止めず、それでも止める必要があるときは、使っていないコインを返金します（第8項）。</li>
+    <li>ストアのメンテナンスや障害、インターネット接続の問題でコインを購入できない間も、対局、手持ちのコイン、開いた分析は使えます。</li>
+    <li>開発者が本アプリの販売を終了する場合は、終了日の30日前までに、このウェブサイトとストアのアプリの説明でお知らせします。販売が終了しても、すでにインストールされた本アプリとそのコイン、開いた分析は、その端末で引き続き使えます。販売終了の時点で使っていないコインがある場合は、販売終了日から1年以内にその分の返金を求めることができます（第8項）。</li>
+    <li>第4項、第5項、第7項および<a href="#ja-amendments">第15条</a>第4項による返金は、設定 › カヤコインで申請します。本アプリは使っていないコインを先に回収し、パックごとに<a href="#ja-withdrawal">第9条</a>第2項の方法で計算した返金額と確認コードを含む申請内容を表示します。この内容を開発者のメールアドレスに送ると、開発者はメールを送った日から3営業日以内に、Google Playを通じて、または直接（銀行振込など）返金します。</li>
+  </ol>
+
+  <h3 id="ja-liability">第14条（責任）</h3>
+  <ol>
+    <li>開発者は、故意または過失によって利用者に損害を与えた場合、法律に従って賠償します。</li>
+    <li>次の場合は、開発者に故意または過失がない限り、責任を負いません。
+      <ul>
+        <li>天災地変またはこれに準じる不可抗力で本アプリを使えない場合</li>
+        <li>利用者がバックアップなしに本アプリを削除したり、端末を紛失・初期化したりして、端末内の対局とコインが失われた場合</li>
+        <li>利用者が<a href="#ja-conduct">第12条</a>に違反して生じた損害</li>
+        <li>利用者がソースコードから自らビルドしたり改変したりしたアプリ、または開発者以外の者が配布したアプリを使って生じた損害</li>
+        <li>AppleやGoogleが処理する決済や返金で生じた問題。この場合も、法律が定める申込みの撤回と返金についての開発者の責任は変わりません。</li>
+      </ul>
+    </li>
+    <li>この規約のどの内容も、法律が利用者に保障する権利を減らすものではありません。</li>
+  </ol>
+
+  <h3 id="ja-amendments">第15条（規約の変更）</h3>
+  <ol>
+    <li>開発者は、関係法令に反しない範囲でこの規約を変更することがあります。</li>
+    <li>規約を変更するときは、変更後の規約、適用日、変更の理由を、適用日の7日前からこのウェブサイトでお知らせします。利用者に不利な内容や重要な内容を変更するときは、30日前からお知らせします。本アプリでは、変更後の規約を含むアップデートをインストールしたあとに、変更内容を別に表示します。</li>
+    <li><strong>本アプリで変更内容を示す際に、定めた期間内に拒否しなければ同意したものとみなす旨をはっきりと別に伝えたにもかかわらず、利用者がその期間内に拒否せず、そのあとも本アプリを使い続けた場合は、変更後の規約に同意したものとみなします。この期間は、本アプリがその端末で変更内容を初めて示した日から7日（利用者に不利な変更や重要な変更は30日）で、適用日より前に終わることはありません。</strong>この期間が終わるまで、その端末には変更前の規約を適用します。</li>
+    <li>変更後の規約に同意しない場合は、その期間内に開発者のメールアドレスに拒否する旨を伝えるか、本アプリの利用をやめることができます。変更の内容が利用者に不利な場合は、使っていないコインの返金を求めることができます（<a href="#ja-changes">第13条</a>第8項）。</li>
+    <li>以前の規約は、このウェブサイトのGitHubリポジトリ（<a href="https://github.com/hobby-pf/kaya-chess/commits/main/terms.html">hobby-pf/kaya-chess</a>）の履歴で確認できます。</li>
+  </ol>
+
+  <h3 id="ja-disputes">第16条（紛争の解決、準拠法と管轄）</h3>
+  <ol>
+    <li>開発者は、利用者からのお問い合わせや苦情をメールで受け付けて遅滞なく対応し、時間がかかる場合はその理由と対応の予定をお知らせします。</li>
+    <li>利用者は、韓国の1372消費者相談センター（韓国内の電話から1372、<a href="https://www.1372.go.kr">www.1372.go.kr</a>）やコンテンツ紛争調停委員会（<a href="https://www.kcdrc.kr">www.kcdrc.kr</a>）に、相談や紛争の調停を申し立てることができます。</li>
+    <li>この規約と本アプリの利用には、大韓民国の法律が適用されます。ただし、利用者がお住まいの国の法律が保障する消費者保護は、そのまま適用されます。</li>
+    <li>開発者と利用者の間の訴訟は、訴えを起こすときの利用者の住所を、住所がない場合は居所を管轄する地方法院の専属管轄とします。利用者の住所や居所が明らかでない場合、または国外にある場合は、民事訴訟法などの関係法令に従って管轄裁判所を定めます。</li>
+  </ol>
+
+  <h3 id="ja-seller">第17条（販売者の情報と連絡先）</h3>
+  <ul>
+    <li>販売者：本アプリの開発者（App StoreとGoogle Playのアプリのページに開発者として表示されている名前）</li>
+    <li>メール：<a href="mailto:fine0305@gmail.com">fine0305@gmail.com</a></li>
+    <li>ウェブサイト：<a href="index.html#ja">hobby-pf.github.io/kaya-chess</a></li>
+  </ul>
+  <p>本アプリの使い方、カヤコイン、申込みの撤回と返金、個人情報に関するお問い合わせは、すべてこのメールアドレスで受け付けます（<a href="index.html#ja">ヘルプとお問い合わせ</a>）。</p>
+
+  <h3 id="ja-tokusho">特定商取引法に基づく表記</h3>
+  <ul>
+    <li>販売業者：<span lang="ko">에이치제이소프트</span>（大韓民国の個人事業者）。代表者の氏名、所在地、電話番号は、請求があった場合には遅滞なく電子メールでお知らせします。</li>
+    <li>連絡先：<a href="mailto:fine0305@gmail.com">fine0305@gmail.com</a></li>
+    <li>販売価格：コインショップの各パックに表示される価格（税込）</li>
+    <li>商品代金以外に必要な料金：インターネット接続の通信料</li>
+    <li>支払方法：App Store（Appleアカウント）またはGoogle Playの決済</li>
+    <li>支払時期：購入手続きの完了時（各ストアの定めによります）</li>
+    <li>引渡時期：決済の完了後ただちに、本アプリにカヤコインが入ります</li>
+    <li>申込みの撤回：<a href="#ja-withdrawal">第9条</a>のとおり、購入日から7日以内の使っていないコインは撤回できます。詳しい分析、局面の評価、カヤの服に使ったコインは撤回できません。ただし、コインで受けた機能が表示・広告された内容や契約の内容と異なる場合は、第9条第6項のとおり、使ったコインも撤回できます。未成年者の購入の取消しは<a href="#ja-minors">第11条</a>、販売の終了や不利な変更などによる返金は<a href="#ja-changes">第13条</a>のとおりです。</li>
+    <li>動作環境：iOS 17以降のiPhone・iPad、Android 7.0以降（64ビット）</li>
+    <li>販売数量：1回の購入につき1パック</li>
+  </ul>
+
+  <h3 id="ja-addenda">附則</h3>
+  <p>この規約は2026年11月10日から施行します。</p>
+  <p>この規約は韓国語、英語、日本語、中国語（簡体字・繁体字）で提供し、内容に違いがある場合は韓国語によります。</p>
+  <p class="meta">変更履歴：2026年11月10日、初版を施行しました。</p>
+
+  <p class="top"><a href="#top">ページの先頭へ</a></p>
+</section>
+
+<section class="lang" id="zh-hans" lang="zh-Hans" aria-labelledby="zh-hans-title">
+  <h2 id="zh-hans-title">使用条款</h2>
+  <p class="meta">生效日期：2026年11月10日</p>
+  <p class="note">本条款译自韩文原文。如内容有出入，以韩文原文为准。</p>
+
+  <div class="summary">
+    <h3>要点</h3>
+    <ul>
+      <li>下棋免费。每一局结束后，胜率图、转折点、局面查看和全局回放随时免费；前三局的详细分析和局面评估也免费。</li>
+      <li>应用内购买只有卡雅币包，没有订阅或自动付款。详细分析每局50卡雅币，局面评估每次10卡雅币（每局最多付费3次）。卡雅的服装也用卡雅币购买。</li>
+      <li>卡雅币没有有效期。卡雅币保存在本设备上，应用商店不会恢复，因此更换设备时请用备份文件转移。</li>
+      <li>自购买之日起7天内，可以就未使用的卡雅币撤回购买。已用于详细分析、局面评估或卡雅的服装的卡雅币不能撤回，因为前三局可以先免费试用这两项功能，服装也可以在购买前先在卡雅的衣橱里免费试穿。</li>
+      <li>计算卡雅着法和分析的国际象棋引擎 Stockfish 是依据 GPL-3.0 授权的开源软件，开发者会针对通过应用商店分发的每个版本，在 GitHub 公开本应用的源代码（<a href="#zh-hans-opensource">第2条之2</a>）。</li>
+      <li>销售者信息和联系方式见<a href="#zh-hans-seller">第17条</a>。</li>
+    </ul>
+    <p class="note">本要点仅供参考，具体内容以下列各条为准。</p>
+  </div>
+
+  <h3 id="zh-hans-purpose">第1条（目的）</h3>
+  <p>本条款规定开发者提供的应用“卡雅国际象棋 - 成为2000分高手”（韩文名：<span lang="ko">카야 체스 - 체스 2000 고수 되기</span>）及在应用内销售的卡雅币的使用条件，以及开发者与用户的权利和义务。</p>
+
+  <h3 id="zh-hans-service">第2条（服务与提供者）</h3>
+  <ol>
+    <li>本应用是一款单人国际象棋应用：您和国际象棋教练“卡雅”对局，对局结束后和卡雅一起复盘转折点并进行练习。本应用所说的2000分目标和本应用显示的您的估算等级分，都以 Lichess 的等级分为基准。卡雅的着法和分析基于开源国际象棋引擎 Stockfish，在您的设备上计算（<a href="#zh-hans-opensource">第2条之2</a>）。本应用与 Stockfish 的开发者及 Lichess 没有合作关系，也未获得其认可。</li>
+    <li>本应用无需注册或登录。下棋、分析和使用卡雅币都不需要联网；本应用只在检查新版本、购买卡雅币，以及在美国依州法向应用商店询问年龄段时联网。</li>
+    <li>本应用由开发者开发，并通过 App Store 和 Google Play 提供和销售。销售者信息和联系方式见<a href="#zh-hans-seller">第17条</a>。</li>
+  </ol>
+
+  <h3 id="zh-hans-opensource">第2条之2（开源软件与源代码）</h3>
+  <ol>
+    <li>本应用包含国际象棋引擎 Stockfish 等开源软件。Stockfish 是依据 GNU 通用公共许可证第3版（GNU General Public License version 3，以下简称“GPL-3.0”）授权的软件，开发者依据 GPL-3.0 分发包含 Stockfish 的本应用的程序。本应用所含的其他开源软件遵循各自的许可证。</li>
+    <li>本应用所含开源软件的列表和各许可证的全文，可以在本应用的“设置 › 关于 › 开源许可”中查看。</li>
+    <li>对于通过应用商店分发的本应用的每个版本，开发者都会在 GitHub 仓库 <a href="https://github.com/hobby-pf/chess">github.com/hobby-pf/chess</a> 免费公开构建该版本所需的全部源代码（包括开发者对 Stockfish 所作的修改和构建所用的脚本）。用户可以按照 GPL-3.0 规定的条件复制、修改和分发本应用的程序。</li>
+    <li>Stockfish 等本应用所含的开源软件，由其著作权人依据各自的许可证不附带任何担保地提供，其著作权人对该软件不承担责任（GPL-3.0 第15条、第16条等）。本款不减少开发者依本条款对用户承担的责任（<a href="#zh-hans-liability">第14条</a>），也不减少法律赋予用户的权利。</li>
+    <li>卡雅的插画和语音，以及本应用和卡雅的名称与标志，不依据 GPL-3.0 或其他开源许可证授权使用（<a href="#zh-hans-conduct">第12条</a>）。</li>
+    <li>本条款不限制用户依据开源许可证享有的权利。就开源软件而言，本条款与其许可证不一致的，以该许可证为准。</li>
+  </ol>
+
+  <h3 id="zh-hans-definitions">第3条（用语）</h3>
+  <p>本条款中下列用语的含义如下：</p>
+  <ol>
+    <li>“本应用”：适用于 iPhone、iPad 和 Android 的“卡雅国际象棋 - 成为2000分高手”及其更新</li>
+    <li>“开发者”：开发并销售本应用的人（<a href="#zh-hans-seller">第17条</a>）</li>
+    <li>“用户”：下载并使用本应用的人</li>
+    <li>“应用商店”：Apple 的 App Store 和 Google 的 Google Play</li>
+    <li>“卡雅币”或“币”：在本应用内用于详细分析、局面评估和卡雅的服装的付费数字内容</li>
+    <li>“币包”：在应用商店一次购买的卡雅币单位（消耗型应用内购买项目）</li>
+    <li>“详细分析”：对局结束后，针对每个转折点说明为什么会这样，展示卡雅会怎么走及其理由，并提供再做一次的练习题的功能</li>
+    <li>“局面评估”：对局中轮到用户走棋时，显示当前局面哪一方占优、优势多大的卡雅的估算</li>
+    <li>“记录”：在本应用的“设置 › 卡雅币”中显示的卡雅币购买、使用和退款记录</li>
+    <li>“卡雅的服装”：在卡雅的衣橱中用卡雅币购买、给本应用内的卡雅穿上的数字内容</li>
+  </ol>
+
+  <h3 id="zh-hans-effect">第4条（条款的公布与效力）</h3>
+  <ol>
+    <li>开发者在本网站公布本条款，并使用户可以在本应用的“设置 › 关于”和卡雅币商店中查看。用户可以随时在本页面阅读、保存或打印本条款。</li>
+    <li>用户使用本应用或购买卡雅币时，适用本条款。</li>
+    <li>下载本应用和支付卡雅币，同时适用应用商店的条款（在 iPhone 和 iPad 上包括 Apple 的标准许可协议）。本条款适用于用户与开发者之间，Apple 和 Google 不是本条款的当事方。Apple 的标准许可协议与本条款不一致的，在用户与开发者之间以本条款为准，开发者不会对用户主张该协议中有关责任限制、免除担保、准据法和管辖的条款。此外，开发者不会援引应用商店条款中关于复制、修改、分发等的限制，来限制用户依<a href="#zh-hans-opensource">第2条之2</a>根据开源许可证享有的权利。</li>
+    <li>个人信息的处理适用<a href="privacy.html#zh-hans">隐私政策</a>。</li>
+    <li>本条款未规定的事项，适用韩国《电子商务等消费者保护法》（以下简称“电子商务法”）、《条款规制法》、《内容产业振兴法》等相关法律以及一般商业惯例。</li>
+  </ol>
+
+  <h3 id="zh-hans-free">第5条（免费内容）</h3>
+  <ol>
+    <li>下棋免费。</li>
+    <li>每一局结束后，以下内容随时免费：胜率图（对局中您的胜率如何变化）、转折点在哪里（第几步、胜率损失了多少）、转折点的局面查看、全局回放。</li>
+    <li>前三局的详细分析和局面评估也免费。这是让您先试用这两项功能的免费体验，无需申请。</li>
+  </ol>
+
+  <h3 id="zh-hans-coins">第6条（卡雅币）</h3>
+  <ol>
+    <li>卡雅币只能通过在应用商店购买币包获得，本应用不会以奖励或赠送的方式发放卡雅币。韩国应用商店的币包和价格（含增值税）如下。韩国以外的应用商店按该商店为该国家或地区设定的价格销售，价格显示在卡雅币商店中。
+      <div class="table">
+        <table>
+          <thead><tr><th scope="col">价格</th><th scope="col">卡雅币</th></tr></thead>
+          <tbody>
+            <tr><td>500韩元</td><td>50</td></tr>
+            <tr><td>1,000韩元</td><td>110</td></tr>
+            <tr><td>5,000韩元</td><td>600</td></tr>
+            <tr><td>10,000韩元</td><td>1,500</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </li>
+    <li>卡雅币可用于以下各项：
+      <ul>
+        <li>详细分析：每局50卡雅币。开启后，该局的详细分析无需联网即可随时再次查看。</li>
+        <li>局面评估：对局中每次10卡雅币。一局中需要付费的局面评估最多3次，该局此后的局面评估免费。已经看过的局面（包括免费查看的）在任何对局中再次查看都免费。</li>
+        <li>卡雅的服装：按每套服装设定的卡雅币购买（季节服装每套400卡雅币、四季套装1,100卡雅币等，价格显示在卡雅的衣橱中）。购买前可以先在衣橱里免费试穿，买下的服装可以在该设备上一直穿。</li>
+      </ul>
+    </li>
+    <li>使用卡雅币之前，本应用会显示这项操作的内容、需要多少卡雅币以及使用前后的余额，只有在用户确认后才会使用卡雅币。局面评估的卡雅币在结果显示在屏幕上时扣除；如果在此之前走棋、离开对局或计算停止，则不扣除。</li>
+    <li>卡雅币没有有效期，长期不用也不会消失。没有订阅或自动重复的付款。</li>
+    <li>卡雅币从最早购买的币包开始使用。在记录中，可以看到每个币包是“未使用”“部分使用”（剩余数量）还是“已用完”。</li>
+    <li>卡雅币只能在本应用内使用，不能兑换现金或出售给他人。在本条款和法律规定的情况下予以退款。</li>
+    <li>删除对局时，该局的详细分析也会一并删除，用于该分析的卡雅币不会退回。本应用会在删除前告知这一点。</li>
+  </ol>
+
+  <h3 id="zh-hans-storage">第7条（卡雅币的保存与更换设备）</h3>
+  <ol>
+    <li>卡雅币及其记录、买下的卡雅的服装保存在用户的设备上。开发者没有服务器，因此无法另行保存或找回用户的卡雅币。</li>
+    <li><strong>币包是消耗型项目，应用商店不会恢复。删除本应用、更换或重置设备时，如果没有备份，设备上的卡雅币和记录可能会丢失。</strong></li>
+    <li>备份文件（设置 › 数据 › 备份与恢复）中包含对局以及卡雅币和记录；在新设备上用该文件恢复，即可转移卡雅币。备份文件由用户自行创建和保管。</li>
+    <li>在 iPhone 和 iPad 上，在同一台设备上重新安装本应用时，卡雅币可能会从钥匙串中保留的副本恢复。设备备份（iPhone 和 iPad 为 iCloud 云备份，Android 为 Google 备份）也可能包含本应用的数据，重新安装或转移到新设备时卡雅币可能会因此恢复。这两者都取决于操作系统的行为，因此开发者不保证一定如此。</li>
+    <li>如果因本应用的缺陷导致卡雅币或记录丢失，开发者依<a href="#zh-hans-liability">第14条</a>承担责任。</li>
+  </ol>
+
+  <h3 id="zh-hans-purchase">第8条（购买与付款）</h3>
+  <ol>
+    <li>卡雅币在本应用的卡雅币商店中通过应用商店的支付购买。付款由 Apple 和 Google 处理，开发者不会收到银行卡号等支付信息。</li>
+    <li>付款金额以应用商店付款页面上显示的金额为准。购买在应用商店通知付款完成时成立，卡雅币随即到账。等待家长批准的付款或待处理的付款，在付款完成后卡雅币才会到账。</li>
+    <li>如果付款已完成但卡雅币没有到账，请在联网状态下重新打开本应用，本应用会查找未完成的付款并补发卡雅币。如果仍未到账，请告知开发者。</li>
+    <li>购买记录和收据可以在各应用商店的账号中查看。</li>
+  </ol>
+
+  <h3 id="zh-hans-withdrawal">第9条（撤回购买）</h3>
+  <ol>
+    <li>用户自购买币包之日起7天内，可以就该币包中未使用的卡雅币撤回购买。购买当天不计入，例如11月1日购买的币包，可以撤回至11月8日。完全未使用的币包可以全部撤回，部分使用的币包可以撤回未使用的部分。电子商务法第17条第1款规定的期限比这更长的，适用该期限。</li>
+    <li>退款金额按“退还的卡雅币数量 × 该币包实际支付的金额 ÷ 该币包的卡雅币数量”计算，计算结果中不足1韩元（其他货币为该货币的最小单位）的部分向上取整。例如，以1,000韩元购买的110卡雅币中用了50卡雅币，剩下的60卡雅币退款546韩元（60 × 1,000 ÷ 110 = 545.45…韩元，不足1韩元的部分向上取整）。依第5款但书或第6款撤回已使用的卡雅币时，也以支付这些卡雅币的币包为准，按同样的方法计算。</li>
+    <li>可以用以下任一方式申请。本应用的“申请撤回购买”在“设置 › 卡雅币”的记录中选择该笔购买后显示，显示至购买次日起算第7天结束时（记录中会显示截止日期）。
+      <ul>
+        <li><strong>Android</strong>：点按“申请撤回购买”后，本应用会先收回该币包中未使用的卡雅币，并显示申请内容（Google Play 订单号、收回的卡雅币、退款金额、确认码）。本应用没有服务器，申请不会自动送达开发者，因此请用“通过邮件发送”把这些内容发送到开发者的电子邮件地址（<a href="#zh-hans-seller">第17条</a>）。开发者通过 Google Play 原路退款；如果该支付方式不支持 Google Play 的部分退款，由开发者直接退款（例如银行转账）。</li>
+        <li><strong>iPhone 和 iPad</strong>：在“申请撤回购买”中可以选择两种方式。选择“向 App Store 申请”，会打开 Apple 的退款申请页面（也可以在 <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a> 申请）。此时是否退款由 Apple 决定，且 Apple 按每笔购买整笔退款，因此部分使用的币包退款后余额可能会低于零（<a href="#zh-hans-refunds">第10条</a>）。选择“向销售者申请”，本应用会和 Android 一样先收回未使用的卡雅币并显示申请内容；把这些内容通过电子邮件发送后，由开发者直接退款（例如银行转账）。开发者在退款前会确认 Apple 是否已就同一笔购买退款。</li>
+        <li><strong>电子邮件</strong>：无论使用哪种设备，都可以发送电子邮件向开发者申请。请写明订单号（App Store 收据上的订单号或 Google Play 订单号）、购买日期和币包，并请不要发送银行卡号等支付信息。开发者会告知确认所需的内容，确认后按上述方式退款。即使“申请撤回购买”已不再显示，只要在第1款规定的期限内，仍可以通过电子邮件申请。</li>
+      </ul>
+    </li>
+    <li>依第3款向开发者提出的申请，以发送邮件之日为申请日。但在本应用中于第1款规定的期限内申请的，即使在期限届满后才发送邮件，也视为在期限内申请；在期限内向 App Store 申请但 Apple 未予退款的，亦同。开发者自用户发送邮件之日起3个工作日内退款。</li>
+    <li><strong>已用于详细分析、局面评估或卡雅的服装的卡雅币不能撤回。</strong>这是因为使用卡雅币即开始提供该数字内容，而开发者让用户在前三局先免费试用这两项功能，让用户在购买卡雅的服装前先在衣橱里免费试穿，并事先在本条款中，以及在韩国的应用商店购买时在卡雅币商店中，说明已使用的卡雅币不能撤回（电子商务法第17条第2款第5项、同条第6款及该法施行令第21条之2）。但是，在韩国的应用商店（币包价格以韩元计价的 App Store 或 Google Play）购买的币包，如果购买时卡雅币商店中没有显示这项说明，该币包中已使用的卡雅币也可以在第1款规定的期限内撤回。</li>
+    <li>尽管有第5款的规定，如果用卡雅币获得的功能与本应用标示或宣传的内容不同，或未按合同内容提供，用户可以在获得该功能之日起3个月内、知道或应当知道该事实之日起30日内，对已使用的卡雅币也撤回购买（电子商务法第17条第3款）。</li>
+    <li>开发者迟延退款的，另行支付电子商务法规定的迟延赔偿金。</li>
+  </ol>
+
+  <h3 id="zh-hans-refunds">第10条（退款与低于零的余额）</h3>
+  <ol>
+    <li>本应用按以下方式收回卡雅币：Apple 对某笔购买退款时，收回该笔购买的全部卡雅币；在本应用中申请撤回购买时（<a href="#zh-hans-withdrawal">第9条</a>），收回该币包中未使用的卡雅币；在本应用中申请撤销未成年人的购买时（<a href="#zh-hans-minors">第11条</a>），收回该笔购买的全部卡雅币。<strong>收回某笔购买的全部卡雅币时，如果在此期间已经使用了这些卡雅币，余额可能会低于零。</strong></li>
+    <li>本应用没有服务器，因此无法得知由 Google Play 直接处理的退款。在 Android 上撤回购买或撤销未成年人的购买时，请使用本应用中的申请（<a href="#zh-hans-withdrawal">第9条</a>、<a href="#zh-hans-minors">第11条</a>）。</li>
+    <li>已用卡雅币开启的详细分析、已查看的局面评估记录以及买下的卡雅的服装，在退款后仍会保留。</li>
+    <li>余额低于零期间，只是不能再使用卡雅币；下棋、免费功能和已开启的分析照常可用。之后购买的卡雅币会先补足差额，本应用会在卡雅币商店和记录中说明这一点。</li>
+  </ol>
+
+  <h3 id="zh-hans-minors">第11条（未成年人的购买）</h3>
+  <ol>
+    <li>未成年人未经法定代理人（父母等）同意购买卡雅币的，未成年人本人或其法定代理人可以撤销该笔购买。超过<a href="#zh-hans-withdrawal">第9条</a>规定的7天后，也可以撤销。</li>
+    <li>撤销可以在“设置 › 卡雅币”的购买详情中通过“撤销未成年人的购买”向开发者申请（本应用会收回该笔购买的全部卡雅币并显示申请内容，请将其发送到开发者的电子邮件地址），也可以发送电子邮件向开发者申请，或使用应用商店的退款申请。开发者只要求提供确认所必需的资料：购买内容、能证明未成年人出生日期的文件的副本，以及由法定代理人申请时能证明双方关系的文件（例如家庭关系证明书、出生证明）的副本。请遮盖副本上的身份证件号码（韩国居民登记号码请遮盖后7位）。确认完毕后，开发者会立即删除这些副本。撤销后，所付金额全额退还，该笔购买的卡雅币依<a href="#zh-hans-refunds">第10条</a>收回。</li>
+    <li>家长可以通过 Apple 的“购买前询问”或 Google Play 的购买批准功能，让孩子在购买前先获得家长的批准。</li>
+  </ol>
+
+  <h3 id="zh-hans-conduct">第12条（禁止事项）</h3>
+  <ol>
+    <li>用户不得有下列行为：
+      <ul>
+        <li>修改或伪造卡雅币、记录、对局的分析开启状态或备份文件</li>
+        <li>向本应用输入虚假的付款信息或收据等，在未付款的情况下假装已经付款</li>
+        <li>通过同一份备份文件或设备迁移，在多台设备上重复使用同一批卡雅币</li>
+        <li>未经许可使用他人的支付方式或应用商店账号</li>
+        <li>未经开发者许可，复制、传播或出售卡雅的插画和语音、本应用和卡雅的名称与标志，以及把修改后的应用当作开发者发布的应用提供给他人</li>
+      </ul>
+    </li>
+    <li>本应用无法验证的卡雅币记录（例如被修改的备份文件中的记录，或在被修改的应用或被篡改的设备上产生的记录），本应用可能不予接受或不予恢复。即使如此，对局记录仍会恢复。如果您没有修改过备份，卡雅币却没有恢复，请告知开发者。经开发者确认是本应用的缺陷所致的，开发者依<a href="#zh-hans-liability">第14条</a>承担责任。</li>
+    <li>本条不限制用户依<a href="#zh-hans-opensource">第2条之2</a>根据 GPL-3.0 等开源许可证享有的权利（复制、修改本应用的程序，以及制作、使用和分发修改版的权利等）。</li>
+  </ol>
+
+  <h3 id="zh-hans-changes">第13条（服务的提供与变更）</h3>
+  <ol>
+    <li>本应用在用户的设备上运行，对局和分析的速度与深度可能因设备性能而异。可以使用本应用的设备和操作系统版本，见应用商店中的应用页面。</li>
+    <li>卡雅的分析和局面评估是基于国际象棋引擎计算的估算，估算等级分是根据您在本应用中的对局估算的数值，都不保证棋力提高或任何特定结果（例如 Lichess 等级分2000分）。估算等级分不是 Lichess 或任何其他机构的官方等级分。</li>
+    <li>开发者可以通过更新修正、增加或变更本应用的功能。更新后，卡雅币及其记录、用卡雅币开启的详细分析仍会保留。</li>
+    <li>提高功能所需卡雅币数量等对用户不利的变更，开发者会自适用日的30天前起，按<a href="#zh-hans-amendments">第15条</a>第2款的方式通知，并在该设备上第15条第3款规定的期限届满后才适用。用户不同意该变更的，可以要求退还未使用的卡雅币（第8款）。</li>
+    <li>在确有必要的情况下，例如存在导致记录损坏或付款错误的问题，开发者可以要求将旧版本更新后再使用。更新后，对局记录和卡雅币照常保留。但是，如果该设备无法获得更新（例如新版本不支持该设备的操作系统），开发者不会限制其使用；如仍须限制，将退还未使用的卡雅币（第8款）。</li>
+    <li>因应用商店维护或故障、网络连接问题而无法购买卡雅币期间，仍可以下棋、使用已有的卡雅币和查看已开启的分析。</li>
+    <li>开发者如要停止销售本应用，会在停止日的30天前，在本网站和应用商店的应用说明中通知。停止销售后，已安装的本应用及其中的卡雅币和已开启的分析，仍可在该设备上继续使用。停止销售时仍有未使用的卡雅币的，可以在停止销售之日起1年内申请退还其价值（第8款）。</li>
+    <li>依第4款、第5款、第7款及<a href="#zh-hans-amendments">第15条</a>第4款的退款，在“设置 › 卡雅币”中申请。本应用会先收回未使用的卡雅币，并显示申请内容，其中包括按<a href="#zh-hans-withdrawal">第9条</a>第2款的方法逐个币包计算的退款金额和确认码。把这些内容发送到开发者的电子邮件地址后，开发者会自用户发送邮件之日起3个工作日内，通过 Google Play 或直接（例如银行转账）退款。</li>
+  </ol>
+
+  <h3 id="zh-hans-liability">第14条（责任）</h3>
+  <ol>
+    <li>开发者因故意或过失给用户造成损害的，依法赔偿。</li>
+    <li>在下列情况下，除非开发者有故意或过失，否则开发者不承担责任：
+      <ul>
+        <li>因自然灾害或类似的不可抗力导致无法使用本应用</li>
+        <li>用户在没有备份的情况下删除本应用、遗失或重置设备，导致设备上的对局和卡雅币丢失</li>
+        <li>用户违反<a href="#zh-hans-conduct">第12条</a>造成的损害</li>
+        <li>因使用用户依据源代码自行构建或修改的应用，或由开发者以外的人发布的应用而造成的损害</li>
+        <li>由 Apple 或 Google 处理的付款或退款中产生的问题。即使在这种情况下，法律规定的开发者在撤回购买和退款方面的责任不变。</li>
+      </ul>
+    </li>
+    <li>本条款的任何内容都不减少法律赋予用户的权利。</li>
+  </ol>
+
+  <h3 id="zh-hans-amendments">第15条（条款的变更）</h3>
+  <ol>
+    <li>开发者可以在不违反相关法律的范围内变更本条款。</li>
+    <li>变更条款时，开发者会自适用日的7天前起，在本网站公布变更后的条款、适用日期和变更理由；对用户不利或重要的变更，自30天前起公布。在本应用中，安装包含变更后条款的更新后，会另行显示变更内容。</li>
+    <li><strong>开发者在本应用中显示变更内容时，已明确另行告知“在规定期限内不拒绝即视为同意”，而用户在该期限内没有拒绝并在此后继续使用本应用的，视为同意变更后的条款。该期限为自本应用在该设备上首次显示变更内容之日起7天（对用户不利或重要的变更为30天），且不会早于适用日届满。</strong>在该期限届满前，该设备适用变更前的条款。</li>
+    <li>不同意变更后条款的，用户可以在该期限内发送电子邮件告知开发者拒绝，或停止使用本应用。变更内容对用户不利的，可以要求退还未使用的卡雅币（<a href="#zh-hans-changes">第13条</a>第8款）。</li>
+    <li>以前的条款可以在本网站的 GitHub 仓库（<a href="https://github.com/hobby-pf/kaya-chess/commits/main/terms.html">hobby-pf/kaya-chess</a>）的历史记录中查看。</li>
+  </ol>
+
+  <h3 id="zh-hans-disputes">第16条（争议解决、准据法与管辖）</h3>
+  <ol>
+    <li>开发者通过电子邮件受理用户的咨询和投诉，并及时处理；需要较长时间的，会告知原因和处理日程。</li>
+    <li>用户可以向韩国的1372消费者咨询中心（在韩国拨打1372，<a href="https://www.1372.go.kr">www.1372.go.kr</a>）或内容纠纷调解委员会（<a href="https://www.kcdrc.kr">www.kcdrc.kr</a>）申请咨询或纠纷调解。</li>
+    <li>本条款和本应用的使用适用大韩民国法律。但用户居住国家或地区的法律所保障的消费者保护照常适用。</li>
+    <li>开发者与用户之间的诉讼，由起诉时用户住所地的地方法院专属管辖，无住所的由居所地的地方法院专属管辖。用户的住所或居所不明确或在韩国境外的，依《民事诉讼法》等相关法律确定管辖法院。</li>
+  </ol>
+
+  <h3 id="zh-hans-seller">第17条（销售者信息与联系方式）</h3>
+  <ul>
+    <li>销售者：本应用的开发者（App Store 和 Google Play 应用页面上显示的开发者名称）</li>
+    <li>电子邮件：<a href="mailto:fine0305@gmail.com">fine0305@gmail.com</a></li>
+    <li>网站：<a href="index.html#zh-hans">hobby-pf.github.io/kaya-chess</a></li>
+  </ul>
+  <p>关于使用本应用、卡雅币、撤回购买和退款以及个人信息的咨询，都通过该电子邮件地址受理（<a href="index.html#zh-hans">帮助与支持</a>）。</p>
+
+  <h3 id="zh-hans-addenda">附则</h3>
+  <p>本条款自2026年11月10日起生效。</p>
+  <p>本条款以韩文、英文、日文、中文（简体、繁体）提供，如内容有出入，以韩文为准。</p>
+  <p class="meta">变更记录：2026年11月10日，首次发布。</p>
+
+  <p class="top"><a href="#top">返回顶部</a></p>
+</section>
+
+<section class="lang" id="zh-hant" lang="zh-Hant" aria-labelledby="zh-hant-title">
+  <h2 id="zh-hant-title">使用條款</h2>
+  <p class="meta">生效日期：2026年11月10日</p>
+  <p class="note">本條款譯自韓文原文。如內容有出入，以韓文原文為準。</p>
+
+  <div class="summary">
+    <h3>要點</h3>
+    <ul>
+      <li>下棋免費。每一局結束後，勝率圖、轉折點、局面檢視和全局重播隨時免費；前三局的詳細分析和局面評估也免費。</li>
+      <li>應用程式內購買只有卡雅幣包，沒有訂閱或自動付款。詳細分析每局50卡雅幣，局面評估每次10卡雅幣（每局最多付費3次）。卡雅的服裝也用卡雅幣購買。</li>
+      <li>卡雅幣沒有使用期限。卡雅幣儲存在本裝置上，應用程式商店不會回復，因此更換裝置時請用備份檔案轉移。</li>
+      <li>自購買之日起7天內，可以就未使用的卡雅幣撤回購買。已用於詳細分析、局面評估或卡雅的服裝的卡雅幣不能撤回，因為前三局可以先免費試用這兩項功能，服裝也可以在購買前先在卡雅的衣櫥裡免費試穿。</li>
+      <li>計算卡雅著法和分析的國際象棋引擎 Stockfish 是依 GPL-3.0 授權的開放原始碼軟體，開發者會針對透過應用程式商店散布的每個版本，在 GitHub 公開本應用程式的原始碼（<a href="#zh-hant-opensource">第2條之2</a>）。</li>
+      <li>銷售者資訊和聯絡方式見<a href="#zh-hant-seller">第17條</a>。</li>
+    </ul>
+    <p class="note">本要點僅供參考，具體內容以下列各條為準。</p>
+  </div>
+
+  <h3 id="zh-hant-purpose">第1條（目的）</h3>
+  <p>本條款規定開發者提供的應用程式「卡雅國際象棋 - 成為2000分高手」（韓文名稱：<span lang="ko">카야 체스 - 체스 2000 고수 되기</span>）及在應用程式內銷售的卡雅幣的使用條件，以及開發者與使用者的權利和義務。</p>
+
+  <h3 id="zh-hant-service">第2條（服務與提供者）</h3>
+  <ol>
+    <li>本應用程式是一款單人國際象棋應用程式：您和國際象棋教練「卡雅」對局，對局結束後和卡雅一起覆盤轉折點並進行練習。本應用程式所說的2000分目標和本應用程式顯示的您的估算等級分，都以 Lichess 的等級分為基準。卡雅的著法和分析以開放原始碼國際象棋引擎 Stockfish 為基礎，在您的裝置上計算（<a href="#zh-hant-opensource">第2條之2</a>）。本應用程式與 Stockfish 的開發者及 Lichess 沒有合作關係，也未獲得其認可。</li>
+    <li>本應用程式不需要註冊或登入。下棋、分析和使用卡雅幣都不需要連網；本應用程式只在檢查新版本、購買卡雅幣，以及在美國依州法向應用程式商店詢問年齡層時連網。</li>
+    <li>本應用程式由開發者開發，並透過 App Store 和 Google Play 提供和銷售。銷售者資訊和聯絡方式見<a href="#zh-hant-seller">第17條</a>。</li>
+  </ol>
+
+  <h3 id="zh-hant-opensource">第2條之2（開放原始碼軟體與原始碼）</h3>
+  <ol>
+    <li>本應用程式包含國際象棋引擎 Stockfish 等開放原始碼軟體。Stockfish 是依 GNU 通用公共授權條款第3版（GNU General Public License version 3，以下簡稱「GPL-3.0」）授權的軟體，開發者依 GPL-3.0 散布包含 Stockfish 的本應用程式的程式。本應用程式所含的其他開放原始碼軟體依各自的授權條款。</li>
+    <li>本應用程式所含開放原始碼軟體的清單和各授權條款的全文，可以在本應用程式的「設定 › 關於 › 開放原始碼授權」中查看。</li>
+    <li>對於透過應用程式商店散布的本應用程式的每個版本，開發者都會在 GitHub 儲存庫 <a href="https://github.com/hobby-pf/chess">github.com/hobby-pf/chess</a> 免費公開建置該版本所需的全部原始碼（包括開發者對 Stockfish 所作的修改和建置所用的指令碼）。使用者可以依 GPL-3.0 規定的條件重製、修改和散布本應用程式的程式。</li>
+    <li>Stockfish 等本應用程式所含的開放原始碼軟體，由其著作權人依各自的授權條款不附帶任何擔保地提供，其著作權人對該軟體不負責任（GPL-3.0 第15條、第16條等）。本項不減少開發者依本條款對使用者所負的責任（<a href="#zh-hant-liability">第14條</a>），也不減少法律賦予使用者的權利。</li>
+    <li>卡雅的插畫和語音，以及本應用程式和卡雅的名稱與標誌，不依 GPL-3.0 或其他開放原始碼授權條款授權使用（<a href="#zh-hant-conduct">第12條</a>）。</li>
+    <li>本條款不限制使用者依開放原始碼授權條款享有的權利。就開放原始碼軟體而言，本條款與其授權條款不一致的，以該授權條款為準。</li>
+  </ol>
+
+  <h3 id="zh-hant-definitions">第3條（用語）</h3>
+  <p>本條款中下列用語的含義如下：</p>
+  <ol>
+    <li>「本應用程式」：適用於 iPhone、iPad 和 Android 的「卡雅國際象棋 - 成為2000分高手」及其更新</li>
+    <li>「開發者」：開發並銷售本應用程式的人（<a href="#zh-hant-seller">第17條</a>）</li>
+    <li>「使用者」：下載並使用本應用程式的人</li>
+    <li>「應用程式商店」：Apple 的 App Store 和 Google 的 Google Play</li>
+    <li>「卡雅幣」或「幣」：在本應用程式內用於詳細分析、局面評估和卡雅的服裝的付費數位內容</li>
+    <li>「幣包」：在應用程式商店一次購買的卡雅幣單位（消耗性 App 內購買項目）</li>
+    <li>「詳細分析」：對局結束後，針對每個轉折點說明為什麼會這樣，展示卡雅會怎麼走及其理由，並提供再做一次的練習題的功能</li>
+    <li>「局面評估」：對局中輪到使用者走棋時，顯示目前局面哪一方占優、優勢多大的卡雅的估算</li>
+    <li>「紀錄」：在本應用程式的「設定 › 卡雅幣」中顯示的卡雅幣購買、使用和退款紀錄</li>
+    <li>「卡雅的服裝」：在卡雅的衣櫥中用卡雅幣購買、給本應用程式內的卡雅穿上的數位內容</li>
+  </ol>
+
+  <h3 id="zh-hant-effect">第4條（條款的公布與效力）</h3>
+  <ol>
+    <li>開發者在本網站公布本條款，並讓使用者可以在本應用程式的「設定 › 關於」和卡雅幣商店中查看。使用者可以隨時在本頁面閱讀、儲存或列印本條款。</li>
+    <li>使用者使用本應用程式或購買卡雅幣時，適用本條款。</li>
+    <li>下載本應用程式和支付卡雅幣，同時適用應用程式商店的條款（在 iPhone 和 iPad 上包括 Apple 的標準授權合約）。本條款適用於使用者與開發者之間，Apple 和 Google 不是本條款的當事人。Apple 的標準授權合約與本條款不一致的，在使用者與開發者之間以本條款為準，開發者不會對使用者主張該合約中有關責任限制、免除擔保、準據法和管轄的條款。此外，開發者不會援引應用程式商店條款中關於重製、修改、散布等的限制，來限制使用者依<a href="#zh-hant-opensource">第2條之2</a>根據開放原始碼授權條款享有的權利。</li>
+    <li>個人資料的處理適用<a href="privacy.html#zh-hant">隱私權政策</a>。</li>
+    <li>本條款未規定的事項，適用韓國《電子商務等消費者保護法》（以下簡稱「電子商務法」）、《條款規制法》、《內容產業振興法》等相關法律以及一般商業慣例。</li>
+  </ol>
+
+  <h3 id="zh-hant-free">第5條（免費內容）</h3>
+  <ol>
+    <li>下棋免費。</li>
+    <li>每一局結束後，以下內容隨時免費：勝率圖（對局中您的勝率如何變化）、轉折點在哪裡（第幾步、勝率損失了多少）、轉折點的局面檢視、全局重播。</li>
+    <li>前三局的詳細分析和局面評估也免費。這是讓您先試用這兩項功能的免費體驗，無需申請。</li>
+  </ol>
+
+  <h3 id="zh-hant-coins">第6條（卡雅幣）</h3>
+  <ol>
+    <li>卡雅幣只能透過在應用程式商店購買幣包取得，本應用程式不會以獎勵或贈送的方式發放卡雅幣。韓國應用程式商店的幣包和價格（含附加價值稅）如下。韓國以外的應用程式商店依該商店為該國家或地區設定的價格銷售，價格顯示在卡雅幣商店中。
+      <div class="table">
+        <table>
+          <thead><tr><th scope="col">價格</th><th scope="col">卡雅幣</th></tr></thead>
+          <tbody>
+            <tr><td>500韓元</td><td>50</td></tr>
+            <tr><td>1,000韓元</td><td>110</td></tr>
+            <tr><td>5,000韓元</td><td>600</td></tr>
+            <tr><td>10,000韓元</td><td>1,500</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </li>
+    <li>卡雅幣可用於以下各項：
+      <ul>
+        <li>詳細分析：每局50卡雅幣。開啟後，該局的詳細分析不需連網即可隨時再次查看。</li>
+        <li>局面評估：對局中每次10卡雅幣。一局中需要付費的局面評估最多3次，該局此後的局面評估免費。已經看過的局面（包括免費查看的）在任何對局中再次查看都免費。</li>
+        <li>卡雅的服裝：依每套服裝設定的卡雅幣購買（季節服裝每套400卡雅幣、四季套裝1,100卡雅幣等，價格顯示在卡雅的衣櫥中）。購買前可以先在衣櫥裡免費試穿，買下的服裝可以在該裝置上一直穿。</li>
+      </ul>
+    </li>
+    <li>使用卡雅幣之前，本應用程式會顯示這項操作的內容、需要多少卡雅幣以及使用前後的餘額，只有在使用者確認後才會使用卡雅幣。局面評估的卡雅幣在結果顯示在畫面上時扣除；如果在此之前走棋、離開對局或計算停止，則不扣除。</li>
+    <li>卡雅幣沒有使用期限，長期不用也不會消失。沒有訂閱或自動重複的付款。</li>
+    <li>卡雅幣從最早購買的幣包開始使用。在紀錄中，可以看到每個幣包是「未使用」「部分使用」（剩餘數量）還是「已用完」。</li>
+    <li>卡雅幣只能在本應用程式內使用，不能兌換現金或出售給他人。在本條款和法律規定的情況下予以退款。</li>
+    <li>刪除對局時，該局的詳細分析也會一併刪除，用於該分析的卡雅幣不會退回。本應用程式會在刪除前告知這一點。</li>
+  </ol>
+
+  <h3 id="zh-hant-storage">第7條（卡雅幣的儲存與更換裝置）</h3>
+  <ol>
+    <li>卡雅幣及其紀錄、買下的卡雅的服裝儲存在使用者的裝置上。開發者沒有伺服器，因此無法另行保存或找回使用者的卡雅幣。</li>
+    <li><strong>幣包是消耗性項目，應用程式商店不會回復。刪除本應用程式、更換或重設裝置時，如果沒有備份，裝置上的卡雅幣和紀錄可能會遺失。</strong></li>
+    <li>備份檔案（設定 › 資料 › 備份與還原）中包含對局以及卡雅幣和紀錄；在新裝置上用該檔案還原，即可轉移卡雅幣。備份檔案由使用者自行建立和保管。</li>
+    <li>在 iPhone 和 iPad 上，在同一台裝置上重新安裝本應用程式時，卡雅幣可能會從鑰匙圈中保留的副本回復。裝置備份（iPhone 和 iPad 為 iCloud 備份，Android 為 Google 備份）也可能包含本應用程式的資料，重新安裝或移轉到新裝置時卡雅幣可能會因此回復。這兩者都取決於作業系統的行為，因此開發者不保證一定如此。</li>
+    <li>如果因本應用程式的瑕疵導致卡雅幣或紀錄遺失，開發者依<a href="#zh-hant-liability">第14條</a>負責。</li>
+  </ol>
+
+  <h3 id="zh-hant-purchase">第8條（購買與付款）</h3>
+  <ol>
+    <li>卡雅幣在本應用程式的卡雅幣商店中透過應用程式商店的付款購買。付款由 Apple 和 Google 處理，開發者不會收到信用卡號碼等付款資訊。</li>
+    <li>付款金額以應用程式商店付款畫面上顯示的金額為準。購買在應用程式商店通知付款完成時成立，卡雅幣隨即入帳。等待家長核准的付款或待處理的付款，在付款完成後卡雅幣才會入帳。</li>
+    <li>如果付款已完成但卡雅幣沒有入帳，請在連網狀態下重新開啟本應用程式，本應用程式會尋找未完成的付款並補發卡雅幣。如果仍未入帳，請告知開發者。</li>
+    <li>購買紀錄和收據可以在各應用程式商店的帳號中查看。</li>
+  </ol>
+
+  <h3 id="zh-hant-withdrawal">第9條（撤回購買）</h3>
+  <ol>
+    <li>使用者自購買幣包之日起7天內，可以就該幣包中未使用的卡雅幣撤回購買。購買當天不計入，例如11月1日購買的幣包，可以撤回至11月8日。完全未使用的幣包可以全部撤回，部分使用的幣包可以撤回未使用的部分。電子商務法第17條第1項規定的期間比這更長的，適用該期間。</li>
+    <li>退款金額依「退還的卡雅幣數量 × 該幣包實際支付的金額 ÷ 該幣包的卡雅幣數量」計算，計算結果中不足1韓元（其他貨幣為該貨幣的最小單位）的部分無條件進位。例如，以1,000韓元購買的110卡雅幣中用了50卡雅幣，剩下的60卡雅幣退款546韓元（60 × 1,000 ÷ 110 = 545.45…韓元，不足1韓元的部分無條件進位）。依第5項但書或第6項撤回已使用的卡雅幣時，也以支付這些卡雅幣的幣包為準，依同樣的方法計算。</li>
+    <li>可以用以下任一方式申請。本應用程式的「申請撤回購買」在「設定 › 卡雅幣」的紀錄中選擇該筆購買後顯示，顯示至購買次日起算第7天結束時（紀錄中會顯示截止日期）。
+      <ul>
+        <li><strong>Android</strong>：點選「申請撤回購買」後，本應用程式會先收回該幣包中未使用的卡雅幣，並顯示申請內容（Google Play 訂單編號、收回的卡雅幣、退款金額、確認碼）。本應用程式沒有伺服器，申請不會自動送達開發者，因此請用「透過郵件寄送」把這些內容寄到開發者的電子郵件地址（<a href="#zh-hant-seller">第17條</a>）。開發者透過 Google Play 原路退款；如果該付款方式不支援 Google Play 的部分退款，由開發者直接退款（例如銀行轉帳）。</li>
+        <li><strong>iPhone 和 iPad</strong>：在「申請撤回購買」中可以選擇兩種方式。選擇「向 App Store 申請」，會開啟 Apple 的退款申請畫面（也可以在 <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a> 申請）。此時是否退款由 Apple 決定，且 Apple 按每筆購買整筆退款，因此部分使用的幣包退款後餘額可能會低於零（<a href="#zh-hant-refunds">第10條</a>）。選擇「向銷售者申請」，本應用程式會和 Android 一樣先收回未使用的卡雅幣並顯示申請內容；把這些內容透過電子郵件寄出後，由開發者直接退款（例如銀行轉帳）。開發者在退款前會確認 Apple 是否已就同一筆購買退款。</li>
+        <li><strong>電子郵件</strong>：無論使用哪種裝置，都可以寄送電子郵件向開發者申請。請寫明訂單編號（App Store 收據上的訂單編號或 Google Play 訂單編號）、購買日期和幣包，並請不要寄送信用卡號碼等付款資訊。開發者會告知確認所需的內容，確認後依上述方式退款。即使「申請撤回購買」已不再顯示，只要在第1項規定的期間內，仍可以透過電子郵件申請。</li>
+      </ul>
+    </li>
+    <li>依第3項向開發者提出的申請，以寄出郵件之日為申請日。但在本應用程式中於第1項規定的期間內申請的，即使在期間屆滿後才寄出郵件，也視為在期間內申請；在期間內向 App Store 申請但 Apple 未予退款的，亦同。開發者自使用者寄出郵件之日起3個營業日內退款。</li>
+    <li><strong>已用於詳細分析、局面評估或卡雅的服裝的卡雅幣不能撤回。</strong>這是因為使用卡雅幣即開始提供該數位內容，而開發者讓使用者在前三局先免費試用這兩項功能，讓使用者在購買卡雅的服裝前先在衣櫥裡免費試穿，並事先在本條款中，以及在韓國的應用程式商店購買時在卡雅幣商店中，說明已使用的卡雅幣不能撤回（電子商務法第17條第2項第5款、同條第6項及該法施行令第21條之2）。但是，在韓國的應用程式商店（幣包價格以韓元計價的 App Store 或 Google Play）購買的幣包，如果購買時卡雅幣商店中沒有顯示這項說明，該幣包中已使用的卡雅幣也可以在第1項規定的期間內撤回。</li>
+    <li>雖有第5項的規定，如果用卡雅幣取得的功能與本應用程式標示或廣告的內容不同，或未依契約內容提供，使用者可以在取得該功能之日起3個月內、知道或可得知該事實之日起30日內，對已使用的卡雅幣也撤回購買（電子商務法第17條第3項）。</li>
+    <li>開發者遲延退款的，另行支付電子商務法規定的遲延賠償金。</li>
+  </ol>
+
+  <h3 id="zh-hant-refunds">第10條（退款與低於零的餘額）</h3>
+  <ol>
+    <li>本應用程式依以下方式收回卡雅幣：Apple 對某筆購買退款時，收回該筆購買的全部卡雅幣；在本應用程式中申請撤回購買時（<a href="#zh-hant-withdrawal">第9條</a>），收回該幣包中未使用的卡雅幣；在本應用程式中申請撤銷未成年人的購買時（<a href="#zh-hant-minors">第11條</a>），收回該筆購買的全部卡雅幣。<strong>收回某筆購買的全部卡雅幣時，如果在此期間已經使用了這些卡雅幣，餘額可能會低於零。</strong></li>
+    <li>本應用程式沒有伺服器，因此無法得知由 Google Play 直接處理的退款。在 Android 上撤回購買或撤銷未成年人的購買時，請使用本應用程式中的申請（<a href="#zh-hant-withdrawal">第9條</a>、<a href="#zh-hant-minors">第11條</a>）。</li>
+    <li>已用卡雅幣開啟的詳細分析、已查看的局面評估紀錄以及買下的卡雅的服裝，在退款後仍會保留。</li>
+    <li>餘額低於零期間，只是不能再使用卡雅幣；下棋、免費功能和已開啟的分析照常可用。之後購買的卡雅幣會先補足差額，本應用程式會在卡雅幣商店和紀錄中說明這一點。</li>
+  </ol>
+
+  <h3 id="zh-hant-minors">第11條（未成年人的購買）</h3>
+  <ol>
+    <li>未成年人未經法定代理人（父母等）同意購買卡雅幣的，未成年人本人或其法定代理人可以撤銷該筆購買。超過<a href="#zh-hant-withdrawal">第9條</a>規定的7天後，也可以撤銷。</li>
+    <li>撤銷可以在「設定 › 卡雅幣」的購買詳情中透過「撤銷未成年人的購買」向開發者申請（本應用程式會收回該筆購買的全部卡雅幣並顯示申請內容，請將其寄到開發者的電子郵件地址），也可以寄送電子郵件向開發者申請，或使用應用程式商店的退款申請。開發者只要求提供確認所必需的資料：購買內容、能證明未成年人出生日期的文件的副本，以及由法定代理人申請時能證明雙方關係的文件（例如家庭關係證明書、戶籍謄本）的副本。請遮蓋副本上的身分證件號碼（韓國居民登錄號碼請遮蓋後7碼）。確認完畢後，開發者會立即刪除這些副本。撤銷後，所付金額全額退還，該筆購買的卡雅幣依<a href="#zh-hant-refunds">第10條</a>收回。</li>
+    <li>家長可以透過 Apple 的「購買前詢問」或 Google Play 的購買核准功能，讓孩子在購買前先取得家長的核准。</li>
+  </ol>
+
+  <h3 id="zh-hant-conduct">第12條（禁止事項）</h3>
+  <ol>
+    <li>使用者不得有下列行為：
+      <ul>
+        <li>修改或偽造卡雅幣、紀錄、對局的分析開啟狀態或備份檔案</li>
+        <li>向本應用程式輸入虛假的付款資訊或收據等，在未付款的情況下假裝已經付款</li>
+        <li>透過同一份備份檔案或裝置移轉，在多台裝置上重複使用同一批卡雅幣</li>
+        <li>未經許可使用他人的付款方式或應用程式商店帳號</li>
+        <li>未經開發者許可，重製、散布或出售卡雅的插畫和語音、本應用程式和卡雅的名稱與標誌，以及把修改後的應用程式當作開發者發布的應用程式提供給他人</li>
+      </ul>
+    </li>
+    <li>本應用程式無法驗證的卡雅幣紀錄（例如被修改的備份檔案中的紀錄，或在被修改的應用程式或被竄改的裝置上產生的紀錄），本應用程式可能不予接受或不予還原。即使如此，對局紀錄仍會還原。如果您沒有修改過備份，卡雅幣卻沒有還原，請告知開發者。經開發者確認是本應用程式的瑕疵所致的，開發者依<a href="#zh-hant-liability">第14條</a>負責。</li>
+    <li>本條不限制使用者依<a href="#zh-hant-opensource">第2條之2</a>根據 GPL-3.0 等開放原始碼授權條款享有的權利（重製、修改本應用程式的程式，以及製作、使用和散布修改版的權利等）。</li>
+  </ol>
+
+  <h3 id="zh-hant-changes">第13條（服務的提供與變更）</h3>
+  <ol>
+    <li>本應用程式在使用者的裝置上執行，對局和分析的速度與深度可能因裝置效能而異。可以使用本應用程式的裝置和作業系統版本，見應用程式商店中的應用程式頁面。</li>
+    <li>卡雅的分析和局面評估是以國際象棋引擎計算為基礎的估算，估算等級分是根據您在本應用程式中的對局估算的數值，都不保證棋力提升或任何特定結果（例如 Lichess 等級分2000分）。估算等級分不是 Lichess 或任何其他機構的官方等級分。</li>
+    <li>開發者可以透過更新修正、增加或變更本應用程式的功能。更新後，卡雅幣及其紀錄、用卡雅幣開啟的詳細分析仍會保留。</li>
+    <li>提高功能所需卡雅幣數量等對使用者不利的變更，開發者會自適用日的30天前起，依<a href="#zh-hant-amendments">第15條</a>第2項的方式通知，並在該裝置上第15條第3項規定的期間屆滿後才適用。使用者不同意該變更的，可以要求退還未使用的卡雅幣（第8項）。</li>
+    <li>在確有必要的情況下，例如存在導致紀錄損壞或付款錯誤的問題，開發者可以要求將舊版本更新後再使用。更新後，對局紀錄和卡雅幣照常保留。但是，如果該裝置無法取得更新（例如新版本不支援該裝置的作業系統），開發者不會限制其使用；如仍須限制，將退還未使用的卡雅幣（第8項）。</li>
+    <li>因應用程式商店維護或故障、網路連線問題而無法購買卡雅幣期間，仍可以下棋、使用已有的卡雅幣和查看已開啟的分析。</li>
+    <li>開發者如要停止銷售本應用程式，會在停止日的30天前，在本網站和應用程式商店的應用程式說明中通知。停止銷售後，已安裝的本應用程式及其中的卡雅幣和已開啟的分析，仍可在該裝置上繼續使用。停止銷售時仍有未使用的卡雅幣的，可以在停止銷售之日起1年內申請退還其價值（第8項）。</li>
+    <li>依第4項、第5項、第7項及<a href="#zh-hant-amendments">第15條</a>第4項的退款，在「設定 › 卡雅幣」中申請。本應用程式會先收回未使用的卡雅幣，並顯示申請內容，其中包括依<a href="#zh-hant-withdrawal">第9條</a>第2項的方法逐一幣包計算的退款金額和確認碼。把這些內容寄到開發者的電子郵件地址後，開發者會自使用者寄出郵件之日起3個營業日內，透過 Google Play 或直接（例如銀行轉帳）退款。</li>
+  </ol>
+
+  <h3 id="zh-hant-liability">第14條（責任）</h3>
+  <ol>
+    <li>開發者因故意或過失給使用者造成損害的，依法賠償。</li>
+    <li>在下列情況下，除非開發者有故意或過失，否則開發者不負責任：
+      <ul>
+        <li>因天災或類似的不可抗力導致無法使用本應用程式</li>
+        <li>使用者在沒有備份的情況下刪除本應用程式、遺失或重設裝置，導致裝置上的對局和卡雅幣遺失</li>
+        <li>使用者違反<a href="#zh-hant-conduct">第12條</a>造成的損害</li>
+        <li>因使用使用者依原始碼自行建置或修改的應用程式，或由開發者以外的人發布的應用程式而造成的損害</li>
+        <li>由 Apple 或 Google 處理的付款或退款中產生的問題。即使在這種情況下，法律規定的開發者在撤回購買和退款方面的責任不變。</li>
+      </ul>
+    </li>
+    <li>本條款的任何內容都不減少法律賦予使用者的權利。</li>
+  </ol>
+
+  <h3 id="zh-hant-amendments">第15條（條款的變更）</h3>
+  <ol>
+    <li>開發者可以在不違反相關法律的範圍內變更本條款。</li>
+    <li>變更條款時，開發者會自適用日的7天前起，在本網站公布變更後的條款、適用日期和變更理由；對使用者不利或重要的變更，自30天前起公布。在本應用程式中，安裝包含變更後條款的更新後，會另行顯示變更內容。</li>
+    <li><strong>開發者在本應用程式中顯示變更內容時，已明確另行告知「在規定期間內不拒絕即視為同意」，而使用者在該期間內沒有拒絕並在此後繼續使用本應用程式的，視為同意變更後的條款。該期間為自本應用程式在該裝置上首次顯示變更內容之日起7天（對使用者不利或重要的變更為30天），且不會早於適用日屆滿。</strong>在該期間屆滿前，該裝置適用變更前的條款。</li>
+    <li>不同意變更後條款的，使用者可以在該期間內寄送電子郵件告知開發者拒絕，或停止使用本應用程式。變更內容對使用者不利的，可以要求退還未使用的卡雅幣（<a href="#zh-hant-changes">第13條</a>第8項）。</li>
+    <li>先前的條款可在本網站的 GitHub 儲存庫（<a href="https://github.com/hobby-pf/kaya-chess/commits/main/terms.html">hobby-pf/kaya-chess</a>）的歷史紀錄中查看。</li>
+  </ol>
+
+  <h3 id="zh-hant-disputes">第16條（爭議解決、準據法與管轄）</h3>
+  <ol>
+    <li>開發者透過電子郵件受理使用者的詢問和申訴，並及時處理；需要較長時間的，會告知原因和處理時程。</li>
+    <li>使用者可以向韓國的1372消費者諮詢中心（在韓國撥打1372，<a href="https://www.1372.go.kr">www.1372.go.kr</a>）或內容糾紛調解委員會（<a href="https://www.kcdrc.kr">www.kcdrc.kr</a>）申請諮詢或糾紛調解。</li>
+    <li>本條款和本應用程式的使用適用大韓民國法律。但使用者居住國家或地區的法律所保障的消費者保護照常適用。</li>
+    <li>開發者與使用者之間的訴訟，由起訴時使用者住所地的地方法院專屬管轄，無住所的由居所地的地方法院專屬管轄。使用者的住所或居所不明確或在韓國境外的，依《民事訴訟法》等相關法律決定管轄法院。</li>
+  </ol>
+
+  <h3 id="zh-hant-seller">第17條（銷售者資訊與聯絡方式）</h3>
+  <ul>
+    <li>銷售者：本應用程式的開發者（App Store 和 Google Play 應用程式頁面上顯示的開發者名稱）</li>
+    <li>電子郵件：<a href="mailto:fine0305@gmail.com">fine0305@gmail.com</a></li>
+    <li>網站：<a href="index.html#zh-hant">hobby-pf.github.io/kaya-chess</a></li>
+  </ul>
+  <p>關於使用本應用程式、卡雅幣、撤回購買和退款以及個人資料的詢問，都透過該電子郵件地址受理（<a href="index.html#zh-hant">說明與支援</a>）。</p>
+
+  <h3 id="zh-hant-addenda">附則</h3>
+  <p>本條款自2026年11月10日起生效。</p>
+  <p>本條款以韓文、英文、日文、中文（簡體、繁體）提供，如內容有出入，以韓文為準。</p>
+  <p class="meta">變更紀錄：2026年11月10日，首次發布。</p>
+
+  <p class="top"><a href="#top">回到頂端</a></p>
+</section>
+
+</main>
+
+<footer class="wrap">
+  <p><a href="index.html">도움말과 문의</a> · <a href="index.html#en" lang="en">Help and support</a></p>
+  <p><a href="privacy.html">개인정보 처리방침</a> · <a href="privacy.html#en" lang="en">Privacy Policy</a></p>
+  <p>문의 · <span lang="en">Contact</span>: <a href="mailto:fine0305@gmail.com">fine0305@gmail.com</a></p>
+</footer>
+</body>
+</html>

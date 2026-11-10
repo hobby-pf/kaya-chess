@@ -1,0 +1,605 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F3EEE4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14110E" media="(prefers-color-scheme: dark)">
+<meta name="description" content="인터넷 없이 기기 안에서 카야와 체스를 두고 승부처를 함께 복기하는 앱 ‘카야 체스 - 체스 2000 고수 되기’의 도움말과 문의처예요. Help and support for Kaya Chess: Road to 2000, chess you play and review offline on your device.">
+<title>카야 체스 - 체스 2000 고수 되기 · 도움말과 문의</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='8%208%2096%2096'%3E%3Cstyle%3E.b%7Bfill:%231E1A15;stroke:%231E1A15;stroke-width:1.5%7D.w%7Bfill:%23FBF8F2;stroke:%23857A6B;stroke-width:1.5%7D.s%7Bfill:%23B23E25%7D.f%7Bfill:none;stroke:%23F3EEE4;stroke-width:1.5%7D@media%20(prefers-color-scheme:dark)%7B.b%7Bfill:%232A2622;stroke:%237A6F63;stroke-width:1.5%7D.w%7Bfill:%23EEE6D8;stroke:%23EEE6D8%7D.s%7Bfill:%23C24A30%7D.f%7Bstroke:%2314110E%7D%7D%3C/style%3E%3Crect%20class='b'%20x='16.75'%20y='72.75'%20width='22.5'%20height='22.5'%20rx='1.25'/%3E%3Crect%20class='w'%20x='44.75'%20y='44.75'%20width='22.5'%20height='22.5'%20rx='1.25'/%3E%3Crect%20class='s'%20x='70'%20y='14'%20width='28'%20height='28'%20rx='3'/%3E%3Crect%20class='f'%20x='74.75'%20y='18.75'%20width='18.5'%20height='18.5'%20rx='1'/%3E%3C/svg%3E">
+<style>
+  /* The app's own paper and ink colours, light and dark. */
+  :root {
+    color-scheme: light dark;
+    --canvas: #F3EEE4;
+    --surface: #FBF8F2;
+    --hairline: #DDD3C3;
+    --strong: #857A6B;
+    --ink: #1E1A15;
+    --ink-2: #554C42;
+    --ink-3: #6E6356;
+    --indigo: #2C4A7E;
+    --seal: #B23E25;
+    --black: #1E1A15;
+    --black-rim: #1E1A15;
+    --white: #FBF8F2;
+    --white-rim: #857A6B;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --canvas: #14110E;
+      --surface: #1D1915;
+      --hairline: #332C25;
+      --strong: #7A6F63;
+      --ink: #EEE6D8;
+      --ink-2: #BEB2A2;
+      --ink-3: #9A8F80;
+      --indigo: #A3BCEB;
+      --seal: #C24A30;
+      --black: #2A2622;
+      --black-rim: #7A6F63;
+      --white: #EEE6D8;
+      --white-rim: #EEE6D8;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+  body {
+    margin: 0;
+    background: var(--canvas);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Noto Sans CJK KR", sans-serif;
+    font-size: 1.0625rem;
+    line-height: 1.75;
+    overflow-wrap: break-word;
+  }
+  /* Korean breaks between words; Japanese and Chinese, which have no spaces, between characters. */
+  :lang(ko) { word-break: keep-all; }
+  :lang(ja), :lang(zh) { word-break: normal; }
+  :lang(ja) { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", Meiryo, "Noto Sans JP", "Noto Sans CJK JP", sans-serif; }
+  :lang(zh-Hans) { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", sans-serif; }
+  :lang(zh-Hant) { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", "Noto Sans CJK TC", sans-serif; }
+  .wrap { max-width: 42rem; margin: 0 auto; padding-inline: 1.25rem; }
+  .skip {
+    position: absolute; left: 1rem; top: -6rem; z-index: 1;
+    padding: .5rem 1rem; border-radius: .5rem;
+    background: var(--ink); color: var(--canvas);
+  }
+  .skip:focus { top: 1rem; }
+  header.site { padding-block: 2.5rem 1.75rem; border-bottom: 1px solid var(--hairline); }
+  .brand { display: flex; align-items: center; gap: 1rem; }
+  .emblem { flex: none; width: 4rem; height: 4rem; }
+  .emblem .b { fill: var(--black); stroke: var(--black-rim); stroke-width: 1.5; }
+  .emblem .w { fill: var(--white); stroke: var(--white-rim); stroke-width: 1.5; }
+  .emblem .s { fill: var(--seal); }
+  .emblem .f { fill: none; stroke: var(--canvas); stroke-width: 1.5; }
+  h1 {
+    margin: 0;
+    font-family: "Gowun Batang", "Noto Serif KR", "Noto Serif CJK KR", AppleMyungjo, "Nanum Myeongjo", Batang, serif;
+    font-size: 1.75rem; line-height: 1.3; font-weight: 700;
+  }
+  /* Each name stays whole; lines break between names. */
+  .names {
+    display: flex; flex-wrap: wrap; column-gap: .5rem;
+    margin: 1rem 0 0; padding: 0; list-style: none; color: var(--ink-2); font-size: .9375rem; line-height: 1.6;
+  }
+  .names li { margin: 0; }
+  .names li:not(:last-child)::after { content: "·"; margin-left: .5rem; color: var(--ink-3); }
+  nav.langs ul { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.25rem 0 0; padding: 0; list-style: none; }
+  nav.langs a {
+    display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 1rem;
+    border: 1px solid var(--strong); border-radius: 999px;
+    background: var(--surface); color: var(--ink); text-decoration: none; font-size: .9375rem;
+  }
+  nav.langs a:hover { border-color: var(--ink); }
+  main { padding-bottom: 2.5rem; }
+  section.lang { padding-top: 2.5rem; scroll-margin-top: 1rem; }
+  section.lang + section.lang { margin-top: 2.5rem; border-top: 1px solid var(--hairline); }
+  h2 { margin: 0 0 1.25rem; font-size: 1.5rem; line-height: 1.35; }
+  h3 { margin: 2rem 0 .5rem; font-size: 1.125rem; line-height: 1.45; }
+  h3[id] { scroll-margin-top: 1rem; }
+  p, ul, ol { margin: 0 0 1rem; }
+  ul { padding-left: 1.25em; }
+  ol { padding-left: 1.5em; }
+  li { margin-bottom: .5rem; }
+  li > ul, li > .table { margin: .5rem 0 0; }
+  li::marker { color: var(--ink-3); }
+  a { color: var(--indigo); text-decoration-thickness: 1px; text-underline-offset: .2em; }
+  a:focus-visible { outline: 3px solid var(--indigo); outline-offset: 2px; border-radius: 4px; }
+  .note, .meta { color: var(--ink-2); font-size: .9375rem; }
+  .summary {
+    margin: 1.5rem 0 2rem; padding: 1rem 1.25rem .25rem;
+    background: var(--surface); border: 1px solid var(--hairline); border-left: 3px solid var(--indigo); border-radius: 12px;
+  }
+  .summary h3 { margin-top: 0; }
+  /* Prices and coins: the figures line up, and on a narrow screen the table scrolls, not the page. */
+  .table { margin: 0 0 1rem; overflow-x: auto; }
+  table { border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  th, td { padding: .375rem 0 .375rem 2.5rem; border-bottom: 1px solid var(--hairline); text-align: right; white-space: nowrap; }
+  th:first-child, td:first-child { padding-left: 0; }
+  th { border-bottom-color: var(--strong); color: var(--ink-2); font-size: .9375rem; font-weight: 600; }
+  .top { margin-top: 1.75rem; font-size: .9375rem; }
+  footer { padding-block: 1.5rem 3rem; border-top: 1px solid var(--hairline); color: var(--ink-2); font-size: .9375rem; }
+  footer p { margin: 0 0 .25rem; }
+  @media print {
+    .skip, nav.langs, .top { display: none; }
+    section.lang { break-before: page; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header class="site" id="top">
+  <div class="wrap">
+    <div class="brand">
+      <svg class="emblem" viewBox="8 8 96 96" aria-hidden="true" focusable="false">
+        <rect class="b" x="16.75" y="72.75" width="22.5" height="22.5" rx="1.25"/>
+        <rect class="w" x="44.75" y="44.75" width="22.5" height="22.5" rx="1.25"/>
+        <rect class="s" x="70" y="14" width="28" height="28" rx="3"/>
+        <rect class="f" x="74.75" y="18.75" width="18.5" height="18.5" rx="1"/>
+      </svg>
+      <h1>카야 체스 - 체스 2000 고수 되기</h1>
+    </div>
+    <ul class="names" aria-label="다른 언어의 앱 이름">
+      <li lang="en">Kaya Chess: Road to 2000</li>
+      <li lang="ja">カヤチェス - めざせチェス2000</li>
+      <li lang="zh-Hans">卡雅国际象棋 - 成为2000分高手</li>
+      <li lang="zh-Hant">卡雅國際象棋 - 成為2000分高手</li>
+    </ul>
+    <nav class="langs" aria-label="언어 · Language">
+      <ul>
+        <li><a href="#ko" hreflang="ko">한국어</a></li>
+        <li><a href="#en" hreflang="en" lang="en">English</a></li>
+        <li><a href="#ja" hreflang="ja" lang="ja">日本語</a></li>
+        <li><a href="#zh-hans" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li>
+        <li><a href="#zh-hant" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+
+<section class="lang" id="ko" lang="ko" aria-labelledby="ko-title">
+  <h2 id="ko-title">도움말과 문의</h2>
+
+  <h3>어떤 앱인가요</h3>
+  <p>인터넷 없이 이 기기 안에서 카야와 체스를 두고, 대국이 끝나면 카야와 함께 승부처를 복기하는 앱이에요. Lichess 레이팅 2000을 목표로 체스를 공부하는 분을 위해 만들었어요.</p>
+  <ul>
+    <li>대국이 끝나면 카야가 판이 갈린 승부처를 골라, 몇 수째에서 승률을 얼마나 잃었는지 짚어 줘요. 내가 수를 고민하는 동안 미리 분석해 두어서(설정의 ‘대국 중 미리 분석’), 대국이 끝나면 승부처를 더 빨리 볼 수 있어요.</li>
+    <li><strong>자세한 분석</strong>(카야코인, 처음 세 판은 무료)에서는 승부처마다 질문과 힌트로 한 걸음씩 함께 답을 찾고, 카야라면 그 자리에서 어떤 수를 두었을지와 그 이유를 봐요. ‘바로 답 보기’로 언제든 답으로 건너뛸 수 있어요.</li>
+    <li>자세한 분석을 연 대국의 승부처는 연습 문제가 돼요. 성장 탭에서는 전의 나와 견주고, 내 대국으로 가늠한 추정 레이팅과 2000까지 남은 길을 봐요.</li>
+  </ul>
+  <p>카야에게는 레벨이 없어요. 언제나 온 힘으로 두고, 대국을 시작할 때 고르는 전략에 따라 오프닝과 두는 스타일만 달라져요. 카야는 오픈소스 체스 엔진 Stockfish로 두고 분석해요. Stockfish 개발자는 이 앱과 관계가 없고, 이 앱을 보증하지 않아요. 앱의 소스 코드와 오픈소스 라이선스는 <a href="terms.html#ko-opensource">이용약관 제2조의2</a>에 안내되어 있어요. 레이팅은 Lichess의 척도로 나타내요. 추정 레이팅은 이 앱이 내 대국으로 가늠한 값이라 Lichess에서 받는 레이팅과 다를 수 있고, Lichess도 이 앱과 관계가 없어요. 카야의 목소리는 AI 음성 합성으로 만들었어요.</p>
+
+  <h3>카야의 전략</h3>
+  <p>대국을 시작할 때 백이나 흑을 고르고, 이번 판에 카야가 쓸 전략 카드나 오프닝을 골라요. 무엇을 골라도 카야의 실력은 같아요. 실전형부터 엔드게임형까지는 최선과 거의 다름없는 수들 가운데 어느 수를 둘지만 정해요. 오프닝을 직접 고르면, 그 오프닝의 수가 엔진이 가장 좋다고 꼽는 수가 아니어도 카야는 그 오프닝대로 둬요. 일부러 건전하지 않은 수를 두는 것은 함정 트레이닝뿐이에요.</p>
+  <ul>
+    <li><strong>실전형</strong>(기본): 내 레이팅대 사람들이 실제로 많이 두는 오프닝으로 둬요. 실전에서 만날 오프닝과 국면에 익숙해져요.</li>
+    <li><strong>정석형</strong>: 이탈리안 게임이나 퀸스 갬빗 디클라인드처럼 오래 검증된 오프닝으로 둬요. 오프닝의 원칙과 기본 계획을 익혀요.</li>
+    <li><strong>공격형</strong>: 시실리안 디펜스나 킹스 인디언 디펜스처럼 날카로운 오프닝으로 킹을 노려요. 공격을 받을 때의 수비와 수읽기를 익혀요.</li>
+    <li><strong>갬빗형</strong>: 에번스 갬빗처럼 폰을 내주고 빠른 전개와 주도권을 얻는, 검증된 갬빗으로 둬요. 갬빗을 받을지 거절할지, 언제 폰을 돌려줄지를 익혀요.</li>
+    <li><strong>철벽형</strong>: 카로칸 디펜스나 슬라브 디펜스처럼 단단한 구조를 쌓고 기다려요. 조용한 국면에서 계획을 세우는 법을 익혀요.</li>
+    <li><strong>엔드게임형</strong>: 기물을 바꾸며 엔드게임으로 가려 해요. 유리한 엔드게임을 이기는 법과 불리한 엔드게임을 버티는 법을 익혀요.</li>
+    <li><strong>오프닝 지정</strong>: 런던 시스템이나 카로칸 디펜스처럼 카야가 둘 오프닝을 직접 골라, 그 오프닝을 상대하는 연습을 해요.</li>
+    <li><strong>함정 트레이닝</strong>: 카야가 일부러 건전하지 않은 함정 오프닝을 둬요. 함정에 걸리지 않고 받아치는 법을 익히는 모드라서, 건전하지 않은 수라고 분명히 표시하고, 복기에서는 언제나 함정을 받아치는 수를 보여 줘요. 함정 수순이 끝나면 카야는 다시 온 힘으로 둬요.</li>
+  </ul>
+
+  <h3>인터넷 없이 써요</h3>
+  <p>대국과 ‘내 차례 평가 보기’, 복기, 연습이 모두 기기 안에서 돌아가서 인터넷이 없어도 돼요. 체스 엔진과 그 신경망, 카야의 오프닝 북과 목소리가 앱 안에 들어 있어서 설치한 뒤 따로 내려받을 것이 없고, 계정도 필요 없어요. 카야코인을 쓰는 것도 인터넷 없이 돼요. 인터넷은 스토어로 결제할 때(코인 상점의 가격과 구매, 끝나지 않은 결제 찾기), 새 버전을 확인할 때, 그리고 미국에서 주 법에 따라 스토어에 연령대를 물을 때만 써요.</p>
+
+  <h3 id="ko-free">무료로 보는 것</h3>
+  <p>대국은 무료예요. 대국이 끝나면 내 승률 그래프와 승부처(몇 수째에서 승률을 얼마나 잃었는지), 승부처의 장면, 전체 수순을 언제나 무료로 볼 수 있어요. 성장 탭의 추정 레이팅도 무료예요.</p>
+  <p>처음 세 판은 자세한 분석과 ‘내 차례 평가 보기’까지 무료예요.</p>
+
+  <h3 id="ko-coins">카야코인</h3>
+  <p>자세한 분석과 ‘내 차례 평가 보기’는 카야코인으로 봐요. 앱 안의 구매는 카야코인 묶음뿐이고, 구독이나 자동 결제는 없어요.</p>
+  <ul>
+    <li><strong>자세한 분석</strong>(한 판에 50코인): 승부처마다 왜 그렇게 됐는지, 카야라면 둘 수와 그 이유, 그 뒤의 수순, 다시 풀어 볼 문제를 보여 줘요. 한 번 열면 언제든 다시 볼 수 있어요.</li>
+    <li><strong>내 차례 평가 보기</strong>(한 번에 10코인): 대국 중 내 차례에, 지금 국면이 어느 쪽에 얼마나 유리한지를 카야의 평가로 보여 줘요. 어디에 둘지는 알려 주지 않아요. 한 대국에서 코인을 내는 건 3번까지이고, 그 뒤의 평가와 이미 본 국면은 무료예요.</li>
+  </ul>
+  <p>카야 옷도 카야코인으로 사요(계절 옷 한 벌 400코인, 사계절 묶음 1,100코인 등, 값은 카야 옷장에 나와요). 사기 전에 카야 옷장에서 무료로 입어 볼 수 있어요.</p>
+  <p>한국 스토어의 카야코인 묶음이에요(부가가치세 포함). 다른 나라에서는 스토어가 정한 가격이 코인 상점에 나와요.</p>
+  <div class="table">
+    <table>
+      <thead><tr><th scope="col">가격</th><th scope="col">카야코인</th></tr></thead>
+      <tbody>
+        <tr><td>500원</td><td>50</td></tr>
+        <tr><td>1,000원</td><td>110</td></tr>
+        <tr><td>5,000원</td><td>600</td></tr>
+        <tr><td>10,000원</td><td>1,500</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>코인은 유효기간이 없어요. 코인을 쓰기 전에는 늘 무엇을 하는지와 드는 코인, 쓰기 전과 뒤의 잔액을 보여 주고, 확인해야만 써요.</p>
+
+  <h3 id="ko-backup">코인 보관과 기기 변경</h3>
+  <ul>
+    <li>카야코인과 그 내역은 이 기기에 저장돼요. 코인 묶음은 소모성 상품이라 App Store와 Google Play가 복원하지 않아요. 그래서 앱에 ‘구매 복원’ 버튼이 없어요.</li>
+    <li>앱을 지우거나 기기를 바꾸기 전에 앱 설정의 ‘데이터’에서 백업 파일을 만들어 두세요(백업·복원). 백업 파일에 대국과 코인이 함께 들어가고, 새 기기에서 그 파일로 복원하면 돼요.</li>
+    <li>iPhone·iPad는 같은 기기에 다시 설치하면 코인이 돌아오기도 해요. 기기 백업(iPhone·iPad는 iCloud 백업, Android는 Google 백업)에도 앱의 데이터가 들어갈 수 있어서, 다시 설치하거나 새 기기로 옮길 때 코인이 돌아오기도 해요. 늘 그렇지는 않으니 백업 파일이 가장 확실해요.</li>
+    <li>결제가 끝났는데 코인이 들어오지 않았다면, 인터넷에 연결한 채 앱을 다시 열어 주세요. 앱은 열 때마다 끝나지 않은 결제를 찾아 코인을 넣어요. 보호자의 승인을 기다리는 결제는 승인된 뒤에 들어와요.</li>
+  </ul>
+
+  <h3 id="ko-withdrawal">청약철회와 환불</h3>
+  <ul>
+    <li><strong>7일 안의 청약철회</strong>: 산 날부터 7일 안에는 그 묶음에서 쓰지 않은 코인을 청약철회할 수 있어요. 산 날은 세지 않아서, 11월 1일에 샀다면 11월 8일까지예요. 일부를 쓴 묶음은 남은 코인만큼 돌려받아요(그 묶음에 낸 금액 × 남은 코인 수 ÷ 그 묶음의 코인 수, 1원 미만은 올림). 자세한 분석, ‘내 차례 평가 보기’, 카야 옷에 쓴 코인은 청약철회가 안 돼요. 처음 세 판에서 두 기능을 무료로 먼저 써 볼 수 있고, 옷은 사기 전에 입어 볼 수 있어서예요.</li>
+    <li><strong>Android</strong>: 앱 설정의 ‘카야코인’에서 내역의 그 구매를 누르고 ‘청약철회 신청’을 눌러요. 앱이 쓰지 않은 코인을 거둬들이고 신청 내용(주문 번호, 거둬들인 코인, 환불 금액, 확인 코드)을 보여 주면, ‘메일로 보내기’로 그대로 <a href="mailto:fine0305@gmail.com">fine0305@gmail.com</a>에 보내 주세요. 메일을 보낸 날부터 3영업일 안에 Google Play로 환불해 드려요. 결제 수단이 Google Play의 부분 환불을 지원하지 않으면 계좌 이체 등으로 직접 환불해 드려요.</li>
+    <li><strong>iPhone·iPad</strong>: 같은 곳의 ‘청약철회 신청’에서 둘 중 하나를 골라요. ‘App Store에 요청’은 Apple의 환불 요청 화면을 열어요(<a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>에서도 돼요). 환불은 Apple이 정하고 구매 전체를 환불하므로, 일부를 쓴 묶음이면 잔액이 0보다 적어질 수 있어요. ‘판매자에게 신청’은 Android처럼 쓰지 않은 코인만 거둬들이고 신청 내용을 보여 줘요. 메일로 보내 주시면 메일을 보낸 날부터 3영업일 안에 계좌 이체 등으로 직접 환불해 드려요.</li>
+    <li><strong>이메일</strong>: 어느 기기든 메일로도 신청할 수 있어요. 주문 번호, 산 날, 묶음을 적어 주세요. 앱에서 7일 안에 신청했다면 메일은 그 뒤에 보내도 돼요.</li>
+    <li><strong>환불된 구매</strong>: App Store에서 환불되면 그 구매의 코인이 빠지고, 그 사이 코인을 썼다면 잔액이 0보다 적어질 수 있어요. 코인으로 이미 연 대국은 그대로예요. 잔액이 0보다 적으면 새로 코인을 쓰는 것만 막히고, 새로 산 코인이 모자란 만큼을 먼저 채워요. Google Play가 직접 해 준 환불은 앱이 알 수 없으니, Android에서는 앱의 신청을 써 주세요.</li>
+    <li><strong>미성년자의 구매</strong>: 미성년자가 법정대리인의 동의 없이 한 구매는 본인이나 법정대리인이 취소할 수 있어요(7일이 지나도 돼요). 구매 내역의 ‘미성년자 결제 취소’, 메일, 스토어의 환불 요청으로 신청해요. 보호자는 Apple의 ‘구입 요청’이나 Google Play의 구매 승인으로 자녀의 구매를 미리 승인하게 할 수 있어요.</li>
+  </ul>
+  <p>자세한 조건은 <a href="terms.html#ko-withdrawal">이용약관</a> 제9조부터 제11조까지에 있어요.</p>
+
+  <h3>업데이트</h3>
+  <p>앱은 열 때, 앱으로 돌아올 때, 켜 둔 동안에는 6시간마다 새 버전이 나왔는지 확인하고, 새 버전이 나오면 알려 드려요. 확인할 때는 이 사이트의 버전 정보 파일 하나를 읽을 뿐, 기기나 대국에 관한 정보는 보내지 않아요. 쓰고 있는 버전이 너무 오래되었으면 업데이트한 뒤에 이어서 둘 수 있어요. ‘업데이트하기’를 누르면 App Store(시험 배포 중에는 TestFlight)나 Google Play가 열려요. 업데이트해도 대국 기록과 카야코인은 그대로 남아요.</p>
+  <p>스토어가 열리지 않으면 스토어 앱에서 ‘카야 체스 - 체스 2000 고수 되기’를 찾아 업데이트해 주세요.</p>
+
+  <h3>개인정보</h3>
+  <p>앱에는 계정이 없고, 앱은 개인정보를 모으지 않아요. 대국 기록과 분석, 카야코인은 기기 안에 저장되고, 광고·분석 도구·추적 기능도 없어요. 인터넷은 새 버전 확인과 스토어 결제, 그리고 미국에서 주 법이 요구하는 연령대 확인에만 써요(앱은 그 답을 읽거나 저장하지 않아요). Android에서는 결제에 쓰는 Google Play 결제 라이브러리가 자신의 사용 기록을 Google에 보내요(개인정보 처리방침 4번). 메일로 문의하거나 청약철회를 신청하면 개발자가 그 메일을 받아요(개인정보 처리방침 6번). 자세한 내용은 <a href="privacy.html#ko">개인정보 처리방침</a>에, 구매와 이용 조건은 <a href="terms.html#ko">이용약관</a>에 있어요.</p>
+
+  <h3>문의</h3>
+  <p>궁금한 점, 오류, 구매 문제는 <a href="mailto:fine0305@gmail.com">fine0305@gmail.com</a>으로 보내 주세요. 기기 기종, 앱 버전(앱 설정의 ‘정보’에 나와요), 어떤 상황이었는지 함께 적어 주시면 원인을 찾는 데 도움이 돼요.</p>
+  <p class="note">결제 문의에는 스토어 영수증의 주문 번호를 적어 주세요. 카드 번호 같은 결제 정보는 보내지 마세요. 판매자 정보는 <a href="terms.html#ko-seller">이용약관 제17조</a>에 있어요.</p>
+
+  <p class="top"><a href="#top">맨 위로</a></p>
+</section>
+
+<section class="lang" id="en" lang="en" aria-labelledby="en-title">
+  <h2 id="en-title">Help and support</h2>
+
+  <h3>What the app is</h3>
+  <p>Kaya Chess: Road to 2000 lets you play chess against Kaya on your device with no internet connection, then go over the game’s turning points with her. It is for players working toward a Lichess rating of 2000.</p>
+  <ul>
+    <li>When a game ends, Kaya picks out its turning points and shows which move each was and how much of your winning chances it cost. She analyzes the game while you think (Analyze during the game, in the app’s settings), so the turning points come sooner once it ends.</li>
+    <li>The <strong>detailed analysis</strong> (Kaya Coins, free in your first three games) takes each turning point step by step, with a question and hints before the answer, and shows the move Kaya would have played there and why. You can skip to the answer at any time.</li>
+    <li>Turning points from games with the detailed analysis open become practice problems. The Progress tab measures you against your past self and shows your estimated rating, worked out from your games, and the way left to 2000.</li>
+  </ul>
+  <p>Kaya has no levels: she always plays her best, and the strategy you choose when a game starts changes only her openings and her style of play. She plays and analyzes with Stockfish, the open-source chess engine. The Stockfish developers are not involved with this app and do not endorse it. Where to find the app’s source code and its open-source licenses is set out in <a href="terms.html#en-opensource">Article 2-2 of the Terms of Use</a>. Ratings are given on the Lichess scale. Your estimated rating is the app’s estimate from your games, so it may differ from a rating you get on Lichess, and Lichess is not involved with this app either. Kaya’s voice was made with AI speech synthesis.</p>
+
+  <h3>Kaya’s strategy</h3>
+  <p>When a game starts, you choose White or Black, and a strategy card or an opening for Kaya to play that game. Whatever you choose, she plays just as strongly. From Practical to Endgame, the strategy only decides which of the moves practically as good as the best she plays. If you choose an opening, she follows it even where its moves are not the engine’s first choice. Only trap training has her play unsound moves on purpose.</p>
+  <ul>
+    <li><strong>Practical</strong> (the default): the openings players at your rating actually play most, so you get used to the openings and positions you will meet in real games.</li>
+    <li><strong>Classical</strong>: long-tested openings such as the Italian Game and the Queen’s Gambit Declined. You learn opening principles and the basic plans.</li>
+    <li><strong>Attacking</strong>: sharp openings such as the Sicilian Defense and the King’s Indian Defense, going for your king. You learn to defend under attack and to calculate.</li>
+    <li><strong>Gambit</strong>: well-tested gambits such as the Evans Gambit, giving up a pawn for quick development and the initiative. You learn when to accept or decline a gambit, and when to give the pawn back.</li>
+    <li><strong>Solid</strong>: firm structures such as the Caro-Kann Defense and the Slav Defense, and a patient wait. You learn to make plans in quiet positions.</li>
+    <li><strong>Endgame</strong>: trades pieces and heads for the endgame. You learn to win the endgames that favor you and to hold the ones that do not.</li>
+    <li><strong>Choose an opening</strong>: pick the opening Kaya plays, such as the London System or the Caro-Kann Defense, and practice meeting it.</li>
+    <li><strong>Trap training</strong>: Kaya plays unsound trap openings on purpose. The mode is for learning to avoid the traps and punish them, so it marks the moves clearly as unsound, and the review always shows how to refute the trap. Once the trap line is over, she plays her best again.</li>
+  </ul>
+
+  <h3>Works offline</h3>
+  <p>Games, the evaluation on your turn, reviews and practice all run on your device, so you need no internet connection and no account. The chess engine and its neural network, Kaya’s opening books and her voice come inside the app, so there is nothing more to download after installing, and spending Kaya Coins works offline too. The app goes online only to reach the store for payments (prices and purchases in the coin shop, and finding unfinished payments), to check for a new version and, in the US, to ask the store for your age range as state law requires.</p>
+
+  <h3 id="en-free">What is free</h3>
+  <p>Playing is free. After every game, your win-chance graph, the turning points (the move, and how much of your winning chances was lost), the scene of each turning point and the replay of the whole game are always free. So is your estimated rating in the Progress tab.</p>
+  <p>Your first three games include the detailed analysis and the evaluation on your turn for free.</p>
+
+  <h3 id="en-coins">Kaya Coins</h3>
+  <p>The detailed analysis and the evaluation on your turn are paid for with Kaya Coins. The only purchases in the app are packs of Kaya Coins; there are no subscriptions or automatic payments.</p>
+  <ul>
+    <li><strong>Detailed analysis</strong> (50 coins a game): for each turning point, why it happened, the move Kaya would have played and why, the moves that follow, and a problem to try again. Once opened, you can view it again at any time.</li>
+    <li><strong>Evaluation on your turn</strong> (10 coins each): during a game, on your turn, Kaya’s evaluation of the position: which side is better, and by how much. It never shows where to move. You pay coins for at most 3 in a game; any after that, and positions you have already seen, are free.</li>
+  </ul>
+  <p>Kaya’s outfits are bought with Kaya Coins too (400 coins for one season’s outfit, 1,100 coins for the Four seasons set, and so on; the prices are in Kaya’s wardrobe). You can try them on for free in Kaya’s wardrobe before you buy.</p>
+  <p>These are the Kaya Coin packs in the Korean store (VAT included). Elsewhere, the coin shop shows the price your store sets.</p>
+  <div class="table">
+    <table>
+      <thead><tr><th scope="col">Price</th><th scope="col">Kaya Coins</th></tr></thead>
+      <tbody>
+        <tr><td>₩500</td><td>50</td></tr>
+        <tr><td>₩1,000</td><td>110</td></tr>
+        <tr><td>₩5,000</td><td>600</td></tr>
+        <tr><td>₩10,000</td><td>1,500</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Coins never expire. Before any coins are spent, the app always shows what the spend does, how many coins it takes and your balance before and after, and spends nothing until you confirm.</p>
+
+  <h3 id="en-backup">Keeping your coins, and changing devices</h3>
+  <ul>
+    <li>Kaya Coins and their history are stored on this device. Coin packs are consumables, which the App Store and Google Play do not restore, so the app has no Restore Purchases button.</li>
+    <li>Before you delete the app or change devices, make a backup file under Data in the app’s settings (Backup and restore). It holds your games and coins together; restore it on the new device.</li>
+    <li>On iPhone and iPad, reinstalling on the same device may bring the coins back. Device backups (iCloud Backup on iPhone and iPad, Google backup on Android) may include the app’s data too, so a reinstall or a new device may get the coins back that way. Neither is certain, so a backup file is the sure way.</li>
+    <li>If a payment went through but the coins did not arrive, open the app again while online: each time it opens, the app looks for unfinished payments and adds their coins. A payment waiting for a parent’s approval arrives once it is approved.</li>
+  </ul>
+
+  <h3 id="en-withdrawal">Withdrawal and refunds</h3>
+  <ul>
+    <li><strong>Withdrawal within 7 days</strong>: within 7 days of buying a pack, you can cancel the purchase of the coins of that pack you have not used and get their value back. The day of purchase is not counted: a pack bought on November 1 can be withdrawn until November 8. For a partly used pack, you get back the value of the coins left (the amount paid for the pack × the coins left ÷ the coins in the pack, rounded up to the next ₩1 or the smallest unit of your currency). Coins spent on the detailed analysis, the evaluation on your turn or Kaya’s outfits cannot be withdrawn, because the first three games let you try both features for free first and you can try outfits on before you buy them.</li>
+    <li><strong>Android</strong>: in the app’s settings, open Kaya Coins, tap the purchase in the history and then Request withdrawal. The app takes back the unused coins and shows the request (the order number, the coins taken back, the refund amount and a check code); send it as it is with Send by email to <a href="mailto:fine0305@gmail.com">fine0305@gmail.com</a>. The refund is made through Google Play within 3 business days of the day you send the email. If your payment method does not support partial refunds on Google Play, you are refunded directly, by bank transfer for example.</li>
+    <li><strong>iPhone and iPad</strong>: Request withdrawal in the same place offers two choices. Ask the App Store opens Apple’s refund request (or go to <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>). Apple decides and refunds whole purchases, so for a partly used pack your balance can go below zero. Ask the seller works as on Android: only the unused coins are taken back, and the app shows the request. Email it, and you are refunded directly, by bank transfer for example, within 3 business days of the day you send it.</li>
+    <li><strong>Email</strong>: from any device, you can also ask by email, with the order number, the date of purchase and the pack. If you asked in the app within the 7 days, the email can follow later.</li>
+    <li><strong>Refunded purchases</strong>: when the App Store refunds a purchase, its coins are taken back, and if you spent them in the meantime, your balance can go below zero. Games you have already opened with coins stay open. Below zero, only new spending is blocked, and the coins you buy next pay off the shortfall first. The app cannot learn of refunds Google Play gives directly, so on Android please use the app’s requests.</li>
+    <li><strong>Purchases by minors</strong>: a purchase a minor made without a legal guardian’s consent can be cancelled by the minor or the guardian, even after the 7 days. Ask with Cancel a minor’s purchase in the purchase’s details, by email, or with the store’s refund request. Parents can approve purchases first with Apple’s Ask to Buy or Google Play’s purchase approvals.</li>
+  </ul>
+  <p>The full conditions are in Articles 9 to 11 of the <a href="terms.html#en-withdrawal">Terms of Use</a>.</p>
+
+  <h3>Updates</h3>
+  <p>The app checks for a new version when you open it, when you return to it and every 6 hours while it stays open, and lets you know when one is out. A check only reads one version file from this site and sends nothing about your device or your games. If your version is too old, you can play on after updating. Tap Update to open the App Store (TestFlight during testing) or Google Play. Your games and Kaya Coins stay as they are.</p>
+  <p>If the store does not open, find “Kaya Chess: Road to 2000” in the store app and update it there.</p>
+
+  <h3>Privacy</h3>
+  <p>There is no account, and the app collects no personal data. Your games, analyses and Kaya Coins stay on your device, and there are no ads, analytics or tracking. The app goes online only to check for a new version, for purchases and, in the US, for the age-range check state law requires (the app neither reads nor keeps the answer). On Android, the Google Play Billing Library the app uses for payments sends Google its own usage logs (privacy policy, section 4). If you email a question or a withdrawal request, the developer receives that email (privacy policy, section 6). See the <a href="privacy.html#en">privacy policy</a> for details, and the <a href="terms.html#en">Terms of Use</a> for the conditions of purchase and use.</p>
+
+  <h3>Contact</h3>
+  <p>For questions, problems or purchases, write to <a href="mailto:fine0305@gmail.com">fine0305@gmail.com</a>. It helps to include your device model, the app version (under About in the app’s settings) and what happened.</p>
+  <p class="note">For a payment, please add the order number from the store’s receipt. Please do not send card numbers or other payment details. The seller’s details are in <a href="terms.html#en-seller">Article 17 of the Terms of Use</a>.</p>
+
+  <p class="top"><a href="#top">Back to top</a></p>
+</section>
+
+<section class="lang" id="ja" lang="ja" aria-labelledby="ja-title">
+  <h2 id="ja-title">ヘルプとお問い合わせ</h2>
+
+  <h3>どんなアプリですか</h3>
+  <p>「カヤチェス - めざせチェス2000」は、ネットにつながなくても端末の中でカヤとチェスを指し、対局が終わったらカヤと一緒に勝負所を振り返れるアプリです。Lichessレーティング2000をめざしてチェスを学ぶ方のために作りました。</p>
+  <ul>
+    <li>対局が終わると、カヤが勝負所を選び、何手目で勝率をどれだけ落としたかを示します。手を考えている間に先回りして分析しておくので（設定の「対局中に先に分析」）、対局のあと勝負所をより早く確認できます。</li>
+    <li><strong>詳しい分析</strong>（カヤコイン、最初の3局は無料）では、勝負所ごとに問いかけとヒントで一歩ずつ答えを探し、カヤならそこでどう指したかとその理由を示します。答えはいつでも見られます。</li>
+    <li>詳しい分析を開いた対局の勝負所は練習問題になります。「成長」タブでは以前の自分と比べ、ご自身の対局から見積もった推定レーティングと、2000までの道のりを確かめられます。</li>
+  </ul>
+  <p>カヤにレベルはなく、いつも全力で指します。対局を始めるときに選ぶ戦略で変わるのは、オープニングと指し方のスタイルだけです。カヤはオープンソースのチェスエンジンStockfishで指し、分析します。Stockfishの開発者はこのアプリに関わっておらず、このアプリを推奨していません。本アプリのソースコードとオープンソースライセンスについては、<a href="terms.html#ja-opensource">利用規約第2条の2</a>をご覧ください。レーティングはLichessの尺度で表します。推定レーティングはこのアプリがご自身の対局から見積もった値なので、Lichessでのレーティングとは異なることがあります。Lichessもこのアプリには関わっていません。カヤの声はAI音声合成で作りました。</p>
+
+  <h3>カヤの戦略</h3>
+  <p>対局を始めるときに白か黒を選び、その対局でカヤが使う戦略カードかオープニングを選びます。何を選んでもカヤの強さは同じです。実戦型からエンドゲーム型までが決めるのは、最善とほとんど変わらない手のうちどれを指すかだけです。オープニングを指定した場合は、その手がエンジンの最善手でなくても、カヤは指定されたオープニングどおりに指します。わざと不健全な手を指すのはトラップ練習だけです。</p>
+  <ul>
+    <li><strong>実戦型</strong>（標準）：ご自身のレーティング帯の人たちが実際によく指すオープニングで指します。実戦で出会うオープニングと局面に慣れられます。</li>
+    <li><strong>定跡型</strong>：イタリアン・ゲームやクイーンズ・ギャンビット・ディクラインドのように、長く検証されてきたオープニングで指します。オープニングの原則と基本的な計画を学べます。</li>
+    <li><strong>攻撃型</strong>：シシリアン・ディフェンスやキングズ・インディアン・ディフェンスのような鋭いオープニングで、キングを狙ってきます。攻撃をしのぐ守りと読みを学べます。</li>
+    <li><strong>ギャンビット型</strong>：エヴァンズ・ギャンビットのように、ポーンを差し出して素早い展開と主導権を得る、検証済みのギャンビットで指します。ギャンビットを受けるか断るか、いつポーンを返すかを学べます。</li>
+    <li><strong>鉄壁型</strong>：カロ・カン・ディフェンスやスラヴ・ディフェンスのように堅い形を築いて待ちます。静かな局面で計画を立てる力を学べます。</li>
+    <li><strong>エンドゲーム型</strong>：駒を交換してエンドゲームに持ち込もうとします。有利なエンドゲームを勝ち切る技術と、不利なエンドゲームを守り切る技術を学べます。</li>
+    <li><strong>オープニング指定</strong>：ロンドン・システムやカロ・カン・ディフェンスのように、カヤが指すオープニングを自分で選び、その対策を練習できます。</li>
+    <li><strong>トラップ練習</strong>：カヤがわざと不健全な罠のオープニングを指します。罠にかからず、逆にとがめる方法を学ぶモードなので、不健全な手であることをはっきり表示し、振り返りでは必ず罠のとがめ方を示します。罠の手順が終わると、カヤはまた全力で指します。</li>
+  </ul>
+
+  <h3>オフラインで使えます</h3>
+  <p>対局、局面の評価、振り返り、練習はすべて端末の中で動くので、インターネットもアカウントも必要ありません。チェスエンジンとそのニューラルネットワーク、カヤのオープニングブックと声はアプリに入っていて、インストール後に追加でダウンロードするものはありません。カヤコインを使うのもインターネットなしでできます。インターネットを使うのは、ストアで決済するとき（コインショップの価格表示と購入、完了していない決済の確認）、新しいバージョンを確認するとき、米国で州法に従ってストアに年齢層を尋ねるときだけです。</p>
+
+  <h3 id="ja-free">無料で見られるもの</h3>
+  <p>対局は無料です。対局のあとの自分の勝率グラフと勝負所（何手目で勝率をどれだけ落としたか）、勝負所の場面、全手順は、いつでも無料で見られます。「成長」タブの推定レーティングも無料です。</p>
+  <p>最初の3局は、詳しい分析と局面の評価まで無料です。</p>
+
+  <h3 id="ja-coins">カヤコイン</h3>
+  <p>詳しい分析と局面の評価はカヤコインで見られます。アプリ内の購入はカヤコインのパックだけで、サブスクリプションや自動の支払いはありません。</p>
+  <ul>
+    <li><strong>詳しい分析</strong>（1局50コイン）：勝負所ごとに、なぜそうなったのか、カヤならどう指したかとその理由、続く手順、もう一度解いてみる問題を見せます。一度開けば、いつでも見直せます。</li>
+    <li><strong>局面の評価</strong>（1回10コイン）：対局中の自分の手番に、いまの局面がどちらにどれだけ有利かを、カヤの評価で示します。どこに指すかは示しません。1局でコインを払うのは3回までで、それ以降の評価と、すでに見た局面は無料です。</li>
+  </ul>
+  <p>カヤの服もカヤコインで購入します（季節の服は1着400コイン、四季セットは1,100コインなど。価格はカヤのクローゼットに表示されます）。購入する前に、カヤのクローゼットで無料で試着できます。</p>
+  <p>韓国のストアでのカヤコインのパックです（付加価値税込み）。ほかの国では、ストアが定めた価格がコインショップに表示されます。</p>
+  <div class="table">
+    <table>
+      <thead><tr><th scope="col">価格</th><th scope="col">カヤコイン</th></tr></thead>
+      <tbody>
+        <tr><td>500ウォン</td><td>50</td></tr>
+        <tr><td>1,000ウォン</td><td>110</td></tr>
+        <tr><td>5,000ウォン</td><td>600</td></tr>
+        <tr><td>10,000ウォン</td><td>1,500</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>コインに有効期限はありません。コインを使う前には必ず、何をするのか、必要なコイン、使う前と後の残高を表示し、確認したときにだけ使います。</p>
+
+  <h3 id="ja-backup">コインの保存と端末の変更</h3>
+  <ul>
+    <li>カヤコインと履歴はこの端末に保存されます。コインのパックは消耗型のアイテムのため、App StoreとGoogle Playは復元しません。そのため、アプリに「購入を復元」ボタンはありません。</li>
+    <li>アプリを削除する前や端末を替える前に、アプリの設定の「データ」でバックアップファイルを作っておいてください（バックアップと復元）。バックアップファイルには対局とコインが一緒に入り、新しい端末でそのファイルから復元できます。</li>
+    <li>iPhone・iPadでは、同じ端末に再インストールするとコインが戻ることがあります。端末のバックアップ（iPhone・iPadはiCloudバックアップ、AndroidはGoogleのバックアップ）にもアプリのデータが含まれることがあり、再インストールしたときや新しい端末に移したときにコインが戻ることもあります。いつもそうなるとは限らないので、バックアップファイルがいちばん確実です。</li>
+    <li>決済が完了したのにコインが入っていない場合は、インターネットにつないだままアプリを開き直してください。アプリは開くたびに完了していない決済を探してコインを入れます。保護者の承認を待っている支払いは、承認されたあとに入ります。</li>
+  </ul>
+
+  <h3 id="ja-withdrawal">申込みの撤回と返金</h3>
+  <ul>
+    <li><strong>7日以内の申込みの撤回</strong>：購入した日から7日以内なら、そのパックのうち使っていないコインについて申込みを撤回できます。購入した日は数えないので、11月1日に購入した場合は11月8日までです。一部を使ったパックは、残りのコインの分が返金されます（そのパックに支払った金額 × 残りのコイン数 ÷ そのパックのコイン数、1ウォン未満は切り上げ）。詳しい分析、局面の評価、カヤの服に使ったコインは、最初の3局で両方の機能を無料で先に試せ、服は購入する前に試着できるため、撤回できません。</li>
+    <li><strong>Android</strong>：アプリの設定の「カヤコイン」で履歴のその購入をタップし、「申込みの撤回を申請」をタップします。アプリが使っていないコインを回収し、申請内容（注文番号、回収したコイン、返金額、確認コード）を表示したら、「メールで送る」でそのまま<a href="mailto:fine0305@gmail.com">fine0305@gmail.com</a>までお送りください。メールを送った日から3営業日以内に、Google Playで返金します。お支払い方法がGoogle Playの一部返金に対応していない場合は、銀行振込などで直接返金します。</li>
+    <li><strong>iPhone・iPad</strong>：同じ場所の「申込みの撤回を申請」で、2つの方法から選びます。「App Storeに申請」はAppleの返金リクエストの画面を開きます（<a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>からもできます）。返金はAppleが決め、購入単位で全額を返金するため、一部を使ったパックでは残高が0未満になることがあります。「販売者に申請」は、Androidと同じく使っていないコインだけを回収して申請内容を表示します。メールでお送りいただければ、メールを送った日から3営業日以内に、銀行振込などで直接返金します。</li>
+    <li><strong>メール</strong>：どの端末からでも、メールで申請できます。注文番号、購入日、パックをお書きください。アプリで7日以内に申請していれば、メールはそのあとに送っても大丈夫です。</li>
+    <li><strong>返金された購入</strong>：App Storeで返金されると、その購入のコインは差し引かれ、その間にコインを使っていた場合は残高が0未満になることがあります。コインですでに開いた対局はそのままです。残高が0未満のときは新たにコインを使うことだけができなくなり、新しく購入したコインが不足分に先に充てられます。Google Playが直接行った返金はアプリにはわからないため、Androidではアプリからの申請をお使いください。</li>
+    <li><strong>未成年者の購入</strong>：未成年者が法定代理人の同意なく行った購入は、本人または法定代理人が取り消せます（7日を過ぎてもできます）。購入の詳細の「未成年者の購入の取消し」、メール、ストアの返金リクエストで申請できます。保護者の方は、Appleの「承認と購入のリクエスト」やGoogle Playの購入の承認で、お子さまの購入を事前に承認するよう設定できます。</li>
+  </ul>
+  <p>詳しい条件は<a href="terms.html#ja-withdrawal">利用規約</a>の第9条から第11条にあります。</p>
+
+  <h3>アップデート</h3>
+  <p>アプリは、開いたとき、アプリに戻ったとき、起動している間は6時間ごとに新しいバージョンが出ているか確認し、出ていればお知らせします。確認のときは、このサイトにあるバージョン情報のファイルを1つ読むだけで、端末や対局についての情報は送りません。お使いのバージョンが古すぎる場合は、アップデートしてから続けて指せます。「アップデートする」をタップすると、App Store（テスト配信中はTestFlight）またはGoogle Playが開きます。アップデートしても、対局記録とカヤコインはそのまま残ります。</p>
+  <p>ストアが開かない場合は、ストアアプリで「カヤチェス - めざせチェス2000」を探してアップデートしてください。</p>
+
+  <h3>プライバシー</h3>
+  <p>本アプリにはアカウントがなく、本アプリが個人情報を収集することはありません。対局記録と分析、カヤコインは端末の中に保存され、広告、分析ツール、トラッキングもありません。インターネットは新しいバージョンの確認と購入、米国で州法が求める年齢層の確認にだけ使います（本アプリはその答えを読んだり保存したりしません）。Androidでは、決済に使うGoogle Playの課金ライブラリが自らの利用の記録をGoogleに送ります（プライバシーポリシーの4）。メールでお問い合わせや申込みの撤回をされた場合は、開発者がそのメールを受け取ります（プライバシーポリシーの6）。詳しくは<a href="privacy.html#ja">プライバシーポリシー</a>を、購入と利用の条件は<a href="terms.html#ja">利用規約</a>をご覧ください。</p>
+
+  <h3>お問い合わせ</h3>
+  <p>ご質問、不具合、購入については<a href="mailto:fine0305@gmail.com">fine0305@gmail.com</a>までお送りください。端末の機種、アプリのバージョン（アプリの設定の「情報」に表示されます）、どのような状況だったかを書いていただけると、原因を探す助けになります。</p>
+  <p class="note">決済については、ストアの領収書にある注文番号もお書きください。カード番号などの決済情報は送らないでください。販売者の情報は<a href="terms.html#ja-seller">利用規約の第17条</a>にあります。</p>
+
+  <p class="top"><a href="#top">ページの先頭へ</a></p>
+</section>
+
+<section class="lang" id="zh-hans" lang="zh-Hans" aria-labelledby="zh-hans-title">
+  <h2 id="zh-hans-title">帮助与支持</h2>
+
+  <h3>这是什么应用</h3>
+  <p>“卡雅国际象棋 - 成为2000分高手”无需联网，就能在您的设备上和卡雅下国际象棋，对局结束后再和卡雅一起复盘这局棋的转折点。本应用为以 Lichess 等级分2000分为目标学习国际象棋的棋友打造。</p>
+  <ul>
+    <li>对局结束后，卡雅会挑出这局棋的转折点，指出是第几步、胜率损失了多少。在您思考时，她会提前分析棋局（设置中的“对局中预先分析”），所以对局结束后能更快看到转折点。</li>
+    <li>在<strong>详细分析</strong>（卡雅币，前三局免费）中，每个转折点都先用提问和提示一步步引导您自己找答案，再告诉您卡雅在那里会怎么走以及原因。答案随时都能直接看。</li>
+    <li>开启了详细分析的对局，转折点会变成练习题。在“成长”页面，您可以和以前的自己比较，查看根据您的对局估算的等级分，以及距离2000分还有多远。</li>
+  </ul>
+  <p>卡雅没有难度等级，每一局都全力以赴；开局时选择的策略只会改变她的开局和下棋风格。卡雅使用开源国际象棋引擎 Stockfish 下棋和分析。Stockfish 的开发者与本应用无关，也不为本应用背书。本应用的源代码和开源许可信息见<a href="terms.html#zh-hans-opensource">使用条款第2条之2</a>。等级分采用 Lichess 的标准。估算等级分是本应用根据您的对局估算的数值，可能与您在 Lichess 上的等级分不同；Lichess 也与本应用无关。卡雅的声音是用AI语音合成制作的。</p>
+
+  <h3>卡雅的策略</h3>
+  <p>开始对局时，您可以选择执白或执黑，再为卡雅选择这一局使用的策略卡或开局。无论选择什么，卡雅的棋力都一样：从实战型到残局型，策略只决定她在与最佳着法几乎同样好的几步棋中走哪一步；如果您指定开局，即使这个开局的着法不是引擎的首选，卡雅也会按这个开局下；只有陷阱训练会让她故意走有漏洞的棋。</p>
+  <ul>
+    <li><strong>实战型</strong>（默认）：按与您等级分相近的棋手实际最常下的开局来下，让您熟悉实战中会遇到的开局和局面。</li>
+    <li><strong>经典型</strong>：下意大利开局、后翼弃兵拒绝变例这类久经考验的开局，帮助您掌握开局原则和基本计划。</li>
+    <li><strong>进攻型</strong>：选择西西里防御、古印度防御这类尖锐的开局，直取您的王，帮助您学会在进攻面前防守和计算。</li>
+    <li><strong>弃兵型</strong>：下埃文斯弃兵这类经过检验的弃兵开局，弃掉一兵换取快速出子和主动权，帮助您学会判断接受还是拒绝弃兵，以及何时把兵还回去。</li>
+    <li><strong>稳健型</strong>：下卡罗-康防御、斯拉夫防御这类坚固的结构，耐心等待，帮助您学会在平稳的局面中制定计划。</li>
+    <li><strong>残局型</strong>：通过兑换棋子把棋局引向残局，帮助您学会赢下占优的残局，也守住不利的残局。</li>
+    <li><strong>指定开局</strong>：亲自选择卡雅要下的开局，例如伦敦体系或卡罗-康防御，练习如何应对。</li>
+    <li><strong>陷阱训练</strong>：卡雅会故意下带陷阱、但有漏洞的开局。这是学习识破陷阱并加以反击的模式，因此会明确标示这些着法有漏洞，复盘时也一定会展示如何反击。陷阱走完后，卡雅会重新全力以赴。</li>
+  </ul>
+
+  <h3>无需联网</h3>
+  <p>对局、局面评估、复盘和练习都在您的设备上运行，不需要联网，也不需要账号。国际象棋引擎及其神经网络、卡雅的开局库和语音都内置在应用中，安装后不需要另外下载；使用卡雅币同样无需联网。只有在通过应用商店付款（卡雅币商店的价格显示和购买、查找未完成的付款）、检查新版本，以及在美国依州法向应用商店询问年龄段时才会联网。</p>
+
+  <h3 id="zh-hans-free">免费内容</h3>
+  <p>下棋免费。每局结束后您的胜率图和转折点（第几步、胜率损失了多少）、转折点的局面和全局回放，随时都可以免费查看。“成长”页面的估算等级分也免费。</p>
+  <p>前三局的详细分析和局面评估都免费。</p>
+
+  <h3 id="zh-hans-coins">卡雅币</h3>
+  <p>详细分析和局面评估使用卡雅币。应用内购买只有卡雅币包，没有订阅或自动付款。</p>
+  <ul>
+    <li><strong>详细分析</strong>（每局50卡雅币）：针对每个转折点，说明为什么会这样，展示卡雅会怎么走及其原因、之后的变化，并提供再做一次的练习题。开启后随时可以再次查看。</li>
+    <li><strong>局面评估</strong>（每次10卡雅币）：对局中轮到您走棋时，显示卡雅对当前局面的评估：哪一方占优、优势有多大。不会告诉您该怎么走。一局中需要付费的最多3次，此后的局面评估和已经看过的局面都免费。</li>
+  </ul>
+  <p>卡雅的服装也用卡雅币购买（季节服装每套400卡雅币、四季套装1,100卡雅币等，价格显示在卡雅的衣橱中）。购买前可以先在卡雅的衣橱里免费试穿。</p>
+  <p>以下是韩国应用商店的卡雅币包（含增值税）。在其他国家或地区，卡雅币商店会显示应用商店设定的价格。</p>
+  <div class="table">
+    <table>
+      <thead><tr><th scope="col">价格</th><th scope="col">卡雅币</th></tr></thead>
+      <tbody>
+        <tr><td>500韩元</td><td>50</td></tr>
+        <tr><td>1,000韩元</td><td>110</td></tr>
+        <tr><td>5,000韩元</td><td>600</td></tr>
+        <tr><td>10,000韩元</td><td>1,500</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>卡雅币没有有效期。使用卡雅币之前，应用总会显示这项操作的内容、需要的卡雅币以及使用前后的余额，只有在您确认后才会使用。</p>
+
+  <h3 id="zh-hans-backup">卡雅币的保存与更换设备</h3>
+  <ul>
+    <li>卡雅币及其记录保存在这台设备上。卡雅币包是消耗型项目，App Store 和 Google Play 不会恢复，因此应用中没有“恢复购买”按钮。</li>
+    <li>删除应用或更换设备之前，请先在应用设置的“数据”中创建备份文件（备份与恢复）。备份文件中同时包含对局和卡雅币，在新设备上用该文件恢复即可。</li>
+    <li>在 iPhone 和 iPad 上，在同一台设备上重新安装时卡雅币有时会恢复。设备备份（iPhone 和 iPad 为 iCloud 云备份，Android 为 Google 备份）也可能包含应用的数据，重新安装或换用新设备时卡雅币也可能因此恢复。但并非总是如此，备份文件最可靠。</li>
+    <li>如果付款已完成但卡雅币没有到账，请在联网状态下重新打开应用。应用每次打开时都会查找未完成的付款并补发卡雅币。等待家长批准的付款，会在批准后到账。</li>
+  </ul>
+
+  <h3 id="zh-hans-withdrawal">撤回购买与退款</h3>
+  <ul>
+    <li><strong>7天内撤回购买</strong>：自购买之日起7天内，可以就该币包中未使用的卡雅币撤回购买。购买当天不计入，例如11月1日购买的，可以撤回至11月8日。部分使用的币包，按剩余部分退款（该币包所付金额 × 剩余卡雅币数量 ÷ 该币包的卡雅币数量，不足1韩元的部分向上取整）。已用于详细分析、局面评估或卡雅的服装的卡雅币不能撤回，因为前三局可以先免费试用这两项功能，服装也可以在购买前先试穿。</li>
+    <li><strong>Android</strong>：在应用设置的“卡雅币”中，点按记录里的该笔购买，再点按“申请撤回购买”。应用收回未使用的卡雅币并显示申请内容（订单号、收回的卡雅币、退款金额、确认码）后，请用“通过邮件发送”原样发送到 <a href="mailto:fine0305@gmail.com">fine0305@gmail.com</a>。我们会在您发送邮件之日起3个工作日内通过 Google Play 退款。如果您的支付方式不支持 Google Play 的部分退款，我们会通过银行转账等方式直接退款。</li>
+    <li><strong>iPhone 和 iPad</strong>：在同一位置点按“申请撤回购买”，可以选择两种方式。“向 App Store 申请”会打开 Apple 的退款申请页面（也可以在 <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a> 申请）。是否退款由 Apple 决定，且 Apple 按每笔购买整笔退款，因此部分使用的币包退款后余额可能会低于零。“向销售者申请”和 Android 一样，只收回未使用的卡雅币并显示申请内容。通过邮件发送后，我们会在您发送邮件之日起3个工作日内通过银行转账等方式直接退款。</li>
+    <li><strong>电子邮件</strong>：无论使用哪种设备，都可以通过电子邮件申请。请写明订单号、购买日期和币包。如果已在应用中于7天内申请，之后再发送邮件也可以。</li>
+    <li><strong>已退款的购买</strong>：App Store 退款后，该笔购买的卡雅币会被扣除；如果在此期间已经使用，余额可能会低于零。已用卡雅币开启的对局会保留。余额低于零时，只是不能再使用卡雅币，之后购买的卡雅币会先补足差额。应用无法得知由 Google Play 直接处理的退款，因此在 Android 上请使用应用中的申请。</li>
+    <li><strong>未成年人的购买</strong>：未成年人未经法定代理人同意进行的购买，本人或法定代理人可以撤销（超过7天也可以）。可以通过购买详情中的“撤销未成年人的购买”、电子邮件或应用商店的退款申请提出。家长可以通过 Apple 的“购买前询问”或 Google Play 的购买批准功能，让孩子的购买先经过批准。</li>
+  </ul>
+  <p>具体条件见<a href="terms.html#zh-hans-withdrawal">使用条款</a>第9条至第11条。</p>
+
+  <h3>更新</h3>
+  <p>您打开或返回应用时，以及应用开启期间每6小时，应用会检查是否有新版本，有新版本时会提示您。检查时只会读取本网站上的一个版本信息文件，不会发送关于您的设备或对局的任何信息。如果您使用的版本太旧，需要更新后才能继续下棋。点按“立即更新”会打开 App Store（测试期间为 TestFlight）或 Google Play。更新后，对局记录和卡雅币都会保留。</p>
+  <p>如果无法打开应用商店，请在应用商店中搜索“卡雅国际象棋 - 成为2000分高手”并更新。</p>
+
+  <h3>隐私</h3>
+  <p>本应用无需账号，也不收集个人信息。对局记录、分析和卡雅币保存在您的设备上，没有广告、分析工具或跟踪。只有在检查新版本、购买，以及在美国依州法确认年龄段时才会联网（本应用不读取也不保存该回答）。在 Android 上，用于付款的 Google Play 结算库会把它自己的使用记录发送给 Google（见隐私政策第4条）。如果您通过电子邮件咨询或申请撤回购买，开发者会收到该邮件（见隐私政策第6条）。详情请参阅<a href="privacy.html#zh-hans">隐私政策</a>，购买和使用条件请参阅<a href="terms.html#zh-hans">使用条款</a>。</p>
+
+  <h3>联系我们</h3>
+  <p>如有疑问、遇到问题或有购买方面的问题，请发送邮件至 <a href="mailto:fine0305@gmail.com">fine0305@gmail.com</a>。请写明设备型号、应用版本（可在应用设置的“关于”中查看）以及当时的情况，这有助于我们查找原因。</p>
+  <p class="note">如是付款问题，请附上应用商店收据中的订单号。请不要发送银行卡号等支付信息。销售者信息见<a href="terms.html#zh-hans-seller">使用条款第17条</a>。</p>
+
+  <p class="top"><a href="#top">返回顶部</a></p>
+</section>
+
+<section class="lang" id="zh-hant" lang="zh-Hant" aria-labelledby="zh-hant-title">
+  <h2 id="zh-hant-title">說明與支援</h2>
+
+  <h3>這是什麼應用程式</h3>
+  <p>「卡雅國際象棋 - 成為2000分高手」不需連網，就能在您的裝置上和卡雅下國際象棋，對局結束後再和卡雅一起覆盤這局棋的轉折點。本應用程式為以 Lichess 等級分2000分為目標學習國際象棋的棋友打造。</p>
+  <ul>
+    <li>對局結束後，卡雅會挑出這局棋的轉折點，指出是第幾步、勝率損失了多少。在您思考時，她會提前分析棋局（設定中的「對局中預先分析」），所以對局結束後能更快看到轉折點。</li>
+    <li>在<strong>詳細分析</strong>（卡雅幣，前三局免費）中，每個轉折點都先用提問和提示一步步引導您自己找答案，再告訴您卡雅在那裡會怎麼走以及原因。答案隨時都能直接看。</li>
+    <li>開啟了詳細分析的對局，轉折點會變成練習題。在「成長」頁面，您可以和以前的自己比較，查看根據您的對局估算的等級分，以及距離2000分還有多遠。</li>
+  </ul>
+  <p>卡雅沒有難度等級，每一局都全力以赴；開局時選擇的策略只會改變她的開局和下棋風格。卡雅使用開源國際象棋引擎 Stockfish 下棋和分析。Stockfish 的開發者與本應用程式無關，也不為本應用程式背書。本應用程式的原始碼和開放原始碼授權資訊見<a href="terms.html#zh-hant-opensource">使用條款第2條之2</a>。等級分採用 Lichess 的標準。估算等級分是本應用程式根據您的對局估算的數值，可能與您在 Lichess 上的等級分不同；Lichess 也與本應用程式無關。卡雅的聲音是用AI語音合成製作的。</p>
+
+  <h3>卡雅的策略</h3>
+  <p>開始對局時，您可以選擇執白或執黑，再為卡雅選擇這一局使用的策略卡或開局。無論選擇什麼，卡雅的棋力都一樣：從實戰型到殘局型，策略只決定她在與最佳著法幾乎一樣好的幾步棋中走哪一步；如果您指定開局，即使這個開局的著法不是引擎的首選，卡雅也會照這個開局下；只有陷阱訓練會讓她故意走有漏洞的棋。</p>
+  <ul>
+    <li><strong>實戰型</strong>（預設）：依照與您等級分相近的棋手實際最常下的開局來下，讓您熟悉實戰中會遇到的開局和局面。</li>
+    <li><strong>經典型</strong>：下義大利開局、后翼棄兵拒絕變例這類久經考驗的開局，幫助您掌握開局原則和基本計畫。</li>
+    <li><strong>進攻型</strong>：選擇西西里防禦、古印度防禦這類尖銳的開局，直取您的王，幫助您學會在進攻面前防守和計算。</li>
+    <li><strong>棄兵型</strong>：下埃文斯棄兵這類經過檢驗的棄兵開局，棄掉一兵換取快速出子和主動權，幫助您學會判斷接受還是拒絕棄兵，以及何時把兵還回去。</li>
+    <li><strong>穩健型</strong>：下卡羅-康防禦、斯拉夫防禦這類堅固的結構，耐心等待，幫助您學會在平穩的局面中擬定計畫。</li>
+    <li><strong>殘局型</strong>：透過兌換棋子把棋局引向殘局，幫助您學會贏下佔優的殘局，也守住不利的殘局。</li>
+    <li><strong>指定開局</strong>：親自選擇卡雅要下的開局，例如倫敦體系或卡羅-康防禦，練習如何應對。</li>
+    <li><strong>陷阱訓練</strong>：卡雅會故意下帶陷阱、但有漏洞的開局。這是學習識破陷阱並加以反擊的模式，因此會明確標示這些著法有漏洞，覆盤時也一定會展示如何反擊。陷阱走完後，卡雅會重新全力以赴。</li>
+  </ul>
+
+  <h3>不需連網</h3>
+  <p>對局、局面評估、覆盤和練習都在您的裝置上執行，不需要連網，也不需要帳號。國際象棋引擎及其神經網路、卡雅的開局庫和語音都內建在應用程式中，安裝後不需要另外下載；使用卡雅幣同樣不需連網。只有在透過應用程式商店付款（卡雅幣商店的價格顯示和購買、尋找未完成的付款）、檢查新版本，以及在美國依州法向應用程式商店詢問年齡層時才會連網。</p>
+
+  <h3 id="zh-hant-free">免費內容</h3>
+  <p>下棋免費。每局結束後您的勝率圖和轉折點（第幾步、勝率損失了多少）、轉折點的局面和全局重播，隨時都能免費查看。「成長」頁面的估算等級分也免費。</p>
+  <p>前三局的詳細分析和局面評估都免費。</p>
+
+  <h3 id="zh-hant-coins">卡雅幣</h3>
+  <p>詳細分析和局面評估使用卡雅幣。應用程式內購買只有卡雅幣包，沒有訂閱或自動付款。</p>
+  <ul>
+    <li><strong>詳細分析</strong>（每局50卡雅幣）：針對每個轉折點，說明為什麼會這樣，展示卡雅會怎麼走及其原因、之後的變化，並提供再做一次的練習題。開啟後隨時可以再次查看。</li>
+    <li><strong>局面評估</strong>（每次10卡雅幣）：對局中輪到您走棋時，顯示卡雅對目前局面的評估：哪一方佔優、優勢有多大。不會告訴您該怎麼走。一局中需要付費的最多3次，此後的局面評估和已經看過的局面都免費。</li>
+  </ul>
+  <p>卡雅的服裝也用卡雅幣購買（季節服裝每套400卡雅幣、四季套裝1,100卡雅幣等，價格顯示在卡雅的衣櫥中）。購買前可以先在卡雅的衣櫥裡免費試穿。</p>
+  <p>以下是韓國應用程式商店的卡雅幣包（含附加價值稅）。在其他國家或地區，卡雅幣商店會顯示應用程式商店設定的價格。</p>
+  <div class="table">
+    <table>
+      <thead><tr><th scope="col">價格</th><th scope="col">卡雅幣</th></tr></thead>
+      <tbody>
+        <tr><td>500韓元</td><td>50</td></tr>
+        <tr><td>1,000韓元</td><td>110</td></tr>
+        <tr><td>5,000韓元</td><td>600</td></tr>
+        <tr><td>10,000韓元</td><td>1,500</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>卡雅幣沒有使用期限。使用卡雅幣之前，應用程式一定會顯示這項操作的內容、需要的卡雅幣以及使用前後的餘額，只有在您確認後才會使用。</p>
+
+  <h3 id="zh-hant-backup">卡雅幣的儲存與更換裝置</h3>
+  <ul>
+    <li>卡雅幣及其紀錄儲存在這台裝置上。卡雅幣包是消耗性項目，App Store 和 Google Play 不會回復，因此應用程式中沒有「回復購買項目」按鈕。</li>
+    <li>刪除應用程式或更換裝置之前，請先在應用程式設定的「資料」中建立備份檔案（備份與還原）。備份檔案中同時包含對局和卡雅幣，在新裝置上用該檔案還原即可。</li>
+    <li>在 iPhone 和 iPad 上，在同一台裝置上重新安裝時卡雅幣有時會回復。裝置備份（iPhone 和 iPad 為 iCloud 備份，Android 為 Google 備份）也可能包含應用程式的資料，重新安裝或換用新裝置時卡雅幣也可能因此回復。但並非總是如此，備份檔案最可靠。</li>
+    <li>如果付款已完成但卡雅幣沒有入帳，請在連網狀態下重新開啟應用程式。應用程式每次開啟時都會尋找未完成的付款並補發卡雅幣。等待家長核准的付款，會在核准後入帳。</li>
+  </ul>
+
+  <h3 id="zh-hant-withdrawal">撤回購買與退款</h3>
+  <ul>
+    <li><strong>7天內撤回購買</strong>：自購買之日起7天內，可以就該幣包中未使用的卡雅幣撤回購買。購買當天不計入，例如11月1日購買的，可以撤回至11月8日。部分使用的幣包，依剩餘部分退款（該幣包所付金額 × 剩餘卡雅幣數量 ÷ 該幣包的卡雅幣數量，不足1韓元的部分無條件進位）。已用於詳細分析、局面評估或卡雅的服裝的卡雅幣不能撤回，因為前三局可以先免費試用這兩項功能，服裝也可以在購買前先試穿。</li>
+    <li><strong>Android</strong>：在應用程式設定的「卡雅幣」中，點選紀錄裡的該筆購買，再點選「申請撤回購買」。應用程式收回未使用的卡雅幣並顯示申請內容（訂單編號、收回的卡雅幣、退款金額、確認碼）後，請用「透過郵件寄送」原樣寄到 <a href="mailto:fine0305@gmail.com">fine0305@gmail.com</a>。我們會在您寄出郵件之日起3個營業日內透過 Google Play 退款。如果您的付款方式不支援 Google Play 的部分退款，我們會透過銀行轉帳等方式直接退款。</li>
+    <li><strong>iPhone 和 iPad</strong>：在同一位置點選「申請撤回購買」，可以選擇兩種方式。「向 App Store 申請」會開啟 Apple 的退款申請畫面（也可以在 <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a> 申請）。是否退款由 Apple 決定，且 Apple 按每筆購買整筆退款，因此部分使用的幣包退款後餘額可能會低於零。「向銷售者申請」和 Android 一樣，只收回未使用的卡雅幣並顯示申請內容。透過郵件寄出後，我們會在您寄出郵件之日起3個營業日內透過銀行轉帳等方式直接退款。</li>
+    <li><strong>電子郵件</strong>：無論使用哪種裝置，都可以透過電子郵件申請。請寫明訂單編號、購買日期和幣包。如果已在應用程式中於7天內申請，之後再寄出郵件也可以。</li>
+    <li><strong>已退款的購買</strong>：App Store 退款後，該筆購買的卡雅幣會被扣除；如果在此期間已經使用，餘額可能會低於零。已用卡雅幣開啟的對局會保留。餘額低於零時，只是不能再使用卡雅幣，之後購買的卡雅幣會先補足差額。應用程式無法得知由 Google Play 直接處理的退款，因此在 Android 上請使用應用程式中的申請。</li>
+    <li><strong>未成年人的購買</strong>：未成年人未經法定代理人同意進行的購買，本人或法定代理人可以撤銷（超過7天也可以）。可以透過購買詳情中的「撤銷未成年人的購買」、電子郵件或應用程式商店的退款申請提出。家長可以透過 Apple 的「購買前詢問」或 Google Play 的購買核准功能，讓孩子的購買先經過核准。</li>
+  </ul>
+  <p>具體條件見<a href="terms.html#zh-hant-withdrawal">使用條款</a>第9條至第11條。</p>
+
+  <h3>更新</h3>
+  <p>您開啟或返回應用程式時，以及應用程式開啟期間每6小時，應用程式會檢查是否有新版本，有新版本時會提示您。檢查時只會讀取本網站上的一個版本資訊檔案，不會傳送關於您的裝置或對局的任何資訊。如果您使用的版本太舊，需要更新後才能繼續下棋。點選「立即更新」會開啟 App Store（測試期間為 TestFlight）或 Google Play。更新後，對局紀錄和卡雅幣都會保留。</p>
+  <p>如果無法開啟應用程式商店，請在商店中搜尋「卡雅國際象棋 - 成為2000分高手」並更新。</p>
+
+  <h3>隱私</h3>
+  <p>本應用程式不需要帳號，也不蒐集個人資料。對局紀錄、分析和卡雅幣儲存在您的裝置上，沒有廣告、分析工具或追蹤。只有在檢查新版本、購買，以及在美國依州法確認年齡層時才會連網（本應用程式不讀取也不儲存該回答）。在 Android 上，用於付款的 Google Play 帳款服務程式庫會將它自己的使用紀錄傳送給 Google（見隱私權政策第4條）。如果您透過電子郵件詢問或申請撤回購買，開發者會收到該郵件（見隱私權政策第6條）。詳情請參閱<a href="privacy.html#zh-hant">隱私權政策</a>，購買和使用條件請參閱<a href="terms.html#zh-hant">使用條款</a>。</p>
+
+  <h3>聯絡我們</h3>
+  <p>如有疑問、遇到問題或有購買方面的問題，請寄信至 <a href="mailto:fine0305@gmail.com">fine0305@gmail.com</a>。請寫明裝置型號、應用程式版本（可在應用程式設定的「關於」中查看）以及當時的情況，這有助於我們找出原因。</p>
+  <p class="note">如是付款問題，請附上應用程式商店收據中的訂單編號。請不要寄送信用卡號碼等付款資訊。銷售者資訊見<a href="terms.html#zh-hant-seller">使用條款第17條</a>。</p>
+
+  <p class="top"><a href="#top">回到頂端</a></p>
+</section>
+
+</main>
+
+<footer class="wrap">
+  <p><a href="terms.html">이용약관</a> · <a href="terms.html#en" lang="en">Terms of Use</a></p>
+  <p><a href="privacy.html">개인정보 처리방침</a> · <a href="privacy.html#en" lang="en">Privacy Policy</a></p>
+  <p>문의 · <span lang="en">Contact</span>: <a href="mailto:fine0305@gmail.com">fine0305@gmail.com</a></p>
+</footer>
+</body>
+</html>
