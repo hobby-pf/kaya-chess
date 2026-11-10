@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "readme": [
+    "앱은 열 때와 돌아올 때, 켜 둔 동안에는 6시간마다 이 파일을 읽어요. 빌드 번호가 자기 플랫폼(android, ios)의 minimumBuild보다 낮으면 업데이트 화면이 먼저 나와요. 0이면 아무 빌드도 막지 않아요.",
+    "minimumBuild는 새 빌드를 그 플랫폼의 모든 사용자가 받을 수 있게 된 뒤에만 올리세요. Google Play에서 단계적 출시 중이면 100%가 된 뒤예요. 먼저 올리면 그보다 낮은 빌드는 업데이트도 못 하고 앱도 못 써요.",
+    "빌드 번호는 스토어마다 따로 세어서, 같은 버전이라도 두 플랫폼이 다를 수 있어요. 각 플랫폼의 minimumBuild에는 그 스토어에서 확인한 번호를 넣고, 다른 플랫폼의 번호를 옮겨 쓰지 마세요. 그 플랫폼에 없는 높은 번호를 넣으면 가장 새 빌드까지 막혀요. android는 Play Console의 버전 코드나 앱 저장소(hobby-pf/chess) Actions의 Release 실행 요약, ios는 TestFlight 빌드 목록이나 Release iOS 실행 요약에 나와요. 900000 이상은 CI 시험용 빌드라 minimumBuild에 넣을 수 없어요.",
+    "minimumBuild를 올릴 때는 버전 이름도 올린 빌드여야 하고, latestVersion을 그 이름으로 바꿔요. 이름이 같으면 업데이트 화면에 새 버전이 나오지 않아요.",
+    "latestVersion은 앱의 업데이트 화면과 안내에 보이는 새 버전이에요(예: 1.1.0). 새 버전이 스토어에 보인 뒤에 바꾸세요.",
+    "막은 것을 풀려면 이 파일을 지우지 말고 minimumBuild를 낮추세요. 앱은 읽지 못한 파일은 무시하고 마지막으로 읽은 내용을 따라요.",
+    "updateUrl과 fallbackUrl에는 이 앱을 가리키는 스토어 주소(Google Play의 앱 페이지와 테스트 페이지, TestFlight 앱과 사이트·초대 링크, App Store의 앱 페이지)만 쓸 수 있어요. 출시 전이라 테스트로 보내요. Google Play에 출시하면 android.updateUrl을 https://play.google.com/store/apps/details?id=com.kayachess.app 로, App Store에 출시하면 ios.updateUrl을 https://apps.apple.com/app/id6832832349 로 바꾸고 fallbackUrl은 지우세요.",
+    "고친 뒤에는 python3 -I tools/check_version_manifest.py 로 검사하세요. Pages도 같은 검사를 하고, 통과하지 못한 파일은 게시하지 않아요.",
+    "자세한 절차: README.md"
+  ],
+  "android": {
+    "minimumBuild": 0,
+    "latestVersion": "1.0.0",
+    "updateUrl": "https://play.google.com/apps/testing/com.kayachess.app"
+  },
+  "ios": {
+    "minimumBuild": 0,
+    "latestVersion": "1.0.0",
+    "updateUrl": "itms-beta://beta.itunes.apple.com/v1/app/6832832349",
+    "fallbackUrl": "https://testflight.apple.com/"
+  }
+}

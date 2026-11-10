@@ -1,0 +1,3 @@
+# Python caches from running the tools, and the folder Pages gathers the site into.
+__pycache__/
+_site/
