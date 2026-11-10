@@ -33,7 +33,11 @@ jobs:
       # The app ships Stockfish under the GPL-3.0, and terms.html (Article 2-2) promises the app's complete source at
       # github.com/hobby-pf/chess. While that repository is private, missing, or without a LICENSE file GitHub reads as
       # the GPL-3.0, the promise would be false, so nothing is published. The API answers 404 for a private repository.
+      # Off until the first build reaches testers (owner, 2026-11-10): the site went up before the app's repository,
+      # because the stores need the privacy policy now, and the terms promise the source only for versions the
+      # stores distribute, of which there is none yet. Remove this 'if' once hobby-pf/chess is public.
       - name: Check that the app's source is public
+        if: ${{ false }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
