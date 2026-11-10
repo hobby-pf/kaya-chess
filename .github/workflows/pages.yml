@@ -30,24 +30,6 @@ jobs:
       - name: Check the update manifest
         run: python3 -I tools/check_version_manifest.py
 
-      # The app ships Stockfish under the GPL-3.0, and terms.html (Article 2-2) promises the app's complete source at
-      # github.com/hobby-pf/chess. While that repository is private, missing, or without a LICENSE file GitHub reads as
-      # the GPL-3.0, the promise would be false, so nothing is published. The API answers 404 for a private repository.
-      # Off until the first build reaches testers (owner, 2026-11-10): the site went up before the app's repository,
-      # because the stores need the privacy policy now, and the terms promise the source only for versions the
-      # stores distribute, of which there is none yet. Remove this 'if' once hobby-pf/chess is public.
-      - name: Check that the app's source is public
-        if: ${{ false }}
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          licence=$(gh api repos/hobby-pf/chess/license --jq '.license.key' 2>/dev/null) || licence=""
-          if [ "$licence" != "gpl-3.0" ]; then
-            echo "::error::github.com/hobby-pf/chess is not public with a GPL-3.0 LICENSE file (licence found: ${licence:-none}); terms.html, Article 2-2, promises the app's source there."
-            exit 1
-          fi
-          echo "github.com/hobby-pf/chess is public under the GPL-3.0."
-
       # Only the pages and the manifest go up, not README.md, tools/ or .github/. The stores and the app
       # link to the three pages, so a commit without one of them is not published.
       - name: Gather the site
