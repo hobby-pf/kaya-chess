@@ -30,8 +30,8 @@
 ### 앱이 하는 일
 
 - 앱은 열 때, 앱으로 돌아올 때, 켜 둔 동안에는 6시간마다 `version.json`을 읽습니다. 주소 하나에 GET 한 번이며, 쿼리·쿠키·User-Agent 없이 보내고 기기나 대국에 관한 정보는 보내지 않습니다. 4초 안에 답이 없으면 그만둡니다. 앱은 이 답을 기다리지 않고 바로 뜹니다.
-- 빌드 번호가 자기 플랫폼(`android`, `ios`)의 `minimumBuild`보다 낮으면 앱을 쓰기 전에 업데이트 화면(‘새 버전이 나왔어요’)이 나옵니다. ‘업데이트하기’는 Android에서 Google Play의 업데이트 화면을 먼저 띄우고, 띄우지 못하면 `updateUrl`을 엽니다. iPhone에서는 `updateUrl`을 엽니다. 어느 쪽이든 `updateUrl`이 열리지 않으면 `fallbackUrl`을 엽니다.
-- 막히지 않은 빌드도 `latestVersion`이 지금 버전보다 높으면 새 버전 안내가 나오고, ‘나중에’를 누르면 그 버전의 안내는 다시 나오지 않습니다.
+- 빌드 번호가 자기 플랫폼(`android`, `ios`)의 `minimumBuild`보다 낮거나, 버전 이름이 그 플랫폼의 `latestVersion`보다 낮으면 앱을 쓰기 전에 업데이트 화면(‘새 버전이 나왔어요’)이 나옵니다. 앱을 열 때만이 아니라 켜 둔 동안이나 돌아올 때 읽은 내용으로도 바로 나옵니다. ‘업데이트하기’는 Android에서 Google Play의 업데이트 화면을 먼저 띄우고, 띄우지 못하면 `updateUrl`을 엽니다. iPhone에서는 `updateUrl`을 엽니다. 어느 쪽이든 `updateUrl`이 열리지 않으면 `fallbackUrl`을 엽니다.
+- 새 버전 안내와 ‘나중에’는 없습니다(2026-11-14부터). `latestVersion`을 올리는 것이 곧 그보다 낮은 버전을 모두 막는 것입니다.
 - 인터넷이 없거나 파일을 읽지 못하면 막지 않습니다. 다만 앱은 마지막으로 읽은 규칙을 기기에 저장해 두고 따르므로, 한 번 막힌 앱은 오프라인에서도 막혀 있고, 파일을 지우거나 깨뜨려도 풀리지 않습니다.
 - 업데이트 화면의 문구는 앱이 다섯 언어로 갖고 있어서 이 파일에는 문구를 넣지 않습니다.
 
@@ -39,8 +39,8 @@
 |---|---|
 | `schema` | 1. 바꾸지 않습니다. |
 | `readme` | 이 파일을 고치는 사람을 위한 메모. 앱은 읽지 않습니다. |
-| `minimumBuild` | 이보다 낮은 빌드를 막습니다. 0이면 아무것도 막지 않습니다. `android`, `ios`에 따로 있고, 0부터 899999까지 쓸 수 있습니다. |
-| `latestVersion` | 앱의 업데이트 화면과 안내에 보이는 새 버전(예: `1.1.0`). |
+| `minimumBuild` | 이보다 낮은 빌드를 막습니다. 0이면 번호로는 아무것도 막지 않습니다(`latestVersion`은 따로 막습니다). `android`, `ios`에 따로 있고, 0부터 899999까지 쓸 수 있습니다. |
+| `latestVersion` | 새 버전(예: `1.1.0`). 버전 이름이 이보다 낮은 빌드는 빌드 번호와 상관없이 막히고, 업데이트 화면에 이 버전이 보입니다. |
 | `updateUrl` | ‘업데이트하기’가 여는 이 앱의 스토어 주소. |
 | `fallbackUrl` | `updateUrl`이 열리지 않을 때 여는 주소(넣지 않아도 됩니다). 지금은 TestFlight 앱이 없는 iPhone에서 `https://testflight.apple.com/`을 엽니다. |
 
@@ -48,37 +48,38 @@
 
 | | Android | iPhone |
 |---|---|---|
-| `minimumBuild` | 0 (아무것도 막지 않음) | 0 (아무것도 막지 않음) |
-| `latestVersion` | `1.0.0` | `1.0.0` |
+| `minimumBuild` | 0 (번호로는 막지 않음) | 0 (번호로는 막지 않음) |
+| `latestVersion` | `0.5.0` | `0.5.0` |
 | `updateUrl` | Google Play의 테스트 페이지 `https://play.google.com/apps/testing/com.kayachess.app` | TestFlight 앱 `itms-beta://beta.itunes.apple.com/v1/app/6832832349` |
 | `fallbackUrl` | 없음 | TestFlight 사이트 `https://testflight.apple.com/` |
 
-`1.0.0`은 앱의 `pubspec.yaml`에 있는 버전 이름(`1.0.0+1`)이라, 지금 어느 빌드에도 새 버전 안내가 나오지 않습니다. 출시 전에는 테스터만 앱을 가지므로 두 플랫폼 모두 테스트로 보냅니다. 출시할 때 바꾸는 것은 아래 ‘스토어에 출시하면’에 있습니다.
+`0.5.0`은 앱의 첫 push의 버전 이름이라 지금 막히는 스토어 빌드는 없습니다. 버전 이름이 이보다 낮은 빌드는 업데이트해야 씁니다. 출시 전에는 테스터만 앱을 가지므로 두 플랫폼 모두 테스트로 보냅니다. 출시할 때 바꾸는 것은 아래 ‘스토어에 출시하면’에 있습니다.
 
 ### 빌드 번호
 
-- 스토어에 올리는 빌드는 앱 저장소의 두 워크플로가 `1000 + 실행 번호 × 100 + 시도 횟수`로 정합니다(`tool/release/build_number.sh`, 예: 실행 #1의 첫 시도는 1101, #2는 1201). Google Play는 Release(`release.yml`), TestFlight는 Release iOS(`release-ios.yml`)가 올리고, 두 워크플로는 실행 번호와 시도 횟수를 따로 셉니다. 그래서 같은 버전이라도 **두 스토어의 번호가 다를 수 있습니다.** 한쪽만 다시 돌리면 어긋납니다(예: Android 1201, iOS 1202).
+- 스토어에 올리는 빌드의 번호는 앱 저장소 `pubspec.yaml`의 `version:`에서 `+` 뒤의 숫자입니다. push할 때마다 버전 이름과 빌드 번호를 함께 손으로 올리므로(`tool/release/bump_version.sh`, 첫 push는 `0.5.0+2`), 두 스토어는 같은 빌드에 같은 번호를 씁니다. 다만 한쪽 스토어에만 낸 빌드의 번호는 다른 스토어에 없습니다.
 - **플랫폼마다 그 스토어의 번호를 넣습니다.** `android.minimumBuild`는 Play Console의 버전 코드나 Release 실행 요약의 ‘버전 1.1.0 (빌드 1201)’에서, `ios.minimumBuild`는 App Store Connect의 TestFlight 빌드 목록이나 Release iOS 실행 요약의 ‘iOS 1.1.0 (build 1201)’에서 확인합니다. 테스터 휴대폰의 ‘앱 버전 1.1.0 (1201)’에도 나옵니다.
 - 한 플랫폼의 번호를 다른 플랫폼에 옮겨 쓰지 않습니다. 그 플랫폼에 그만큼 높은 빌드가 없으면 가장 새 빌드까지 막혀, 사용자가 받을 빌드 없이 앱을 못 씁니다. 검사 도구는 범위 안의 번호가 맞는지 알 수 없습니다. 두 플랫폼의 `minimumBuild`가 같으면 각 스토어에서 다시 확인하라는 `note` 줄만 남깁니다.
 - 900000부터는 CI 시험용 빌드의 번호입니다. 검사 도구는 `minimumBuild`를 899999까지만 받으므로 시험용 빌드는 막히지 않고, 모든 스토어 빌드를 막아 버리는 실수도 막습니다.
-- 개발 PC에서 만든 release 빌드(`flutter build`, `flutter run --release`, 번호 1)도 번호가 `minimumBuild`보다 낮으면 막힙니다. 디버그·프로필 실행은 막히지 않습니다.
+- 개발 PC에서 만든 release 빌드(`flutter build`, `flutter run --release`, 번호 1)도 번호가 `minimumBuild`보다 낮거나 버전 이름이 `latestVersion`보다 낮으면 막힙니다. 디버그·프로필 실행은 막히지 않습니다.
 
-### `minimumBuild`를 올리는 때
+### `minimumBuild`와 `latestVersion`을 올리는 때
 
 다음을 모두 만족할 때만 올립니다.
 
 1. **그 플랫폼의 모든 사용자가 새 빌드를 받을 수 있을 때.** 먼저 올리면 그보다 낮은 빌드는 업데이트도 못 하고 앱도 못 씁니다.
    - Google Play: 그 트랙(출시 전에는 테스트 트랙, 출시 뒤에는 프로덕션)의 검토가 끝나 사용자에게 제공되고 있어야 합니다. 단계적 출시 중이면 100%가 된 뒤에 올립니다. 단계적 출시에서 빠진 사용자는 업데이트를 받을 수 없습니다.
    - iPhone: 출시 전에는 TestFlight의 테스터 그룹이 새 빌드를 설치할 수 있어야 합니다(외부 테스트는 베타 심사 승인 뒤). 출시 뒤에는 App Store에 새 버전이 보여야 합니다. App Store의 단계적 출시는 자동 업데이트만 늦추고, 사용자는 언제든 직접 업데이트할 수 있습니다.
-   - 운영체제: 새 빌드가 최소 OS 버전(iOS 버전, Android `minSdk`)을 올렸다면, 그보다 낮은 OS의 기기는 새 빌드를 받을 수 없습니다. 그런 기기가 남아 있는 동안에는 `minimumBuild`를 그 빌드로 올리지 않습니다. 이용약관 제13조(`#ko-changes`) 제5항은 받을 수 있는 업데이트가 없는 기기를 막지 않는다고 약속하고, 그래도 막으면 그 기기의 쓰지 않은 코인을 환불해야 합니다.
-2. **새 빌드가 버전 이름도 올렸을 때.** 이름이 같으면 업데이트 화면에 새 버전이 나오지 않고, 막히지 않은 빌드에는 새 버전 안내가 나오지 않습니다. `latestVersion`도 그 이름으로 바꿉니다.
-3. **꼭 막아야 할 이유가 있을 때.** 옛 빌드에서 기록이 망가지거나 결제가 잘못되는 문제처럼요. 새 버전마다 올릴 필요는 없습니다. 이 앱은 인터넷 없이 쓰는 앱이라(카야의 체스 엔진도 기기 안에서 돕니다), 막힌 사용자가 인터넷이 없는 곳에 있으면 업데이트할 때까지 대국을 둘 수 없습니다.
+   - 기기에서 확인: 콘솔이 100%나 ‘출시됨’을 보여 줘도 기기의 스토어 페이지와 Google Play의 앱 내 업데이트에는 몇 시간 늦게 나올 수 있습니다. 모두가 쓰는 계정(출시 뒤에는 테스터가 아닌 계정, 출시 전에는 테스터 계정)의 휴대폰에서 스토어가 새 버전을 ‘업데이트’로 보여 준 뒤에 올립니다.
+   - 운영체제: 새 빌드가 최소 OS 버전(iOS 버전, Android `minSdk`)을 올렸다면, 그보다 낮은 OS의 기기는 새 빌드를 받을 수 없습니다. 그런 기기가 남아 있는 동안에는 `minimumBuild`를 그 빌드로, `latestVersion`을 그 버전으로 올리지 않습니다. 이용약관 제13조(`#ko-changes`) 제5항은 받을 수 있는 업데이트가 없는 기기를 막지 않는다고 약속하고, 그래도 막으면 그 기기의 쓰지 않은 코인을 환불해야 합니다.
+2. **새 빌드가 버전 이름도 올렸을 때.** 이름이 같으면 `latestVersion`으로는 막지 못하고, `minimumBuild`로 막아도 업데이트 화면에 새 버전이 나오지 않습니다.
+3. **꼭 막아야 할 이유가 있을 때.** 옛 빌드에서 기록이 망가지거나 결제가 잘못되는 문제처럼요. `minimumBuild`는 새 버전마다 올릴 필요가 없습니다. `latestVersion`은 새 버전마다 올리며, 그때마다 옛 버전은 모두 막힙니다. 이 앱은 인터넷 없이 쓰는 앱이라(카야의 체스 엔진도 기기 안에서 돕니다), 막힌 사용자가 인터넷이 없는 곳에 있으면 업데이트할 때까지 대국을 둘 수 없습니다.
 
 한쪽 스토어에만 낸 빌드면 그 플랫폼만 바꿉니다.
 
 ### 올리는 법
 
-1. `version.json`에서 그 플랫폼의 `minimumBuild`를 그 스토어에서 확인한 새 빌드 번호로, `latestVersion`을 새 버전으로 바꿉니다. GitHub 웹에서 고쳐도 됩니다.
+1. `version.json`에서 그 플랫폼의 `latestVersion`을 새 버전으로 바꿉니다(번호로도 막을 때는 `minimumBuild`도 그 스토어에서 확인한 새 빌드 번호로). GitHub 웹에서 고쳐도 됩니다.
 2. 검사합니다: `python3 -I tools/check_version_manifest.py`. 통과하면 플랫폼마다 `ok   version.json: android holds back builds below 1201, new version 1.1.0` 같은 줄이 나옵니다. `FAIL` 줄이 나오면 고칩니다. 웹에서 고쳤다면 풀 리퀘스트로 올려 Pages의 검사가 통과하는지 본 뒤 합칩니다.
 3. `main`에 올립니다. Pages가 같은 검사를 하고, 통과할 때만 게시합니다.
 4. 게시를 확인합니다: `curl -s https://hobby-pf.github.io/kaya-chess/version.json` (최대 10분 캐시).
@@ -90,11 +91,11 @@
 | Android | Google Play의 앱 페이지 `https://play.google.com/store/apps/details?id=com.kayachess.app`(`&hl=ko` 같은 덧붙임은 됩니다), 테스트 페이지 `https://play.google.com/apps/testing/com.kayachess.app` |
 | iPhone | TestFlight 앱 `itms-beta://beta.itunes.apple.com/v1/app/6832832349`, TestFlight 사이트 `https://testflight.apple.com/`와 초대 링크 `https://testflight.apple.com/join/…`, App Store의 앱 페이지 `https://apps.apple.com/app/id6832832349`(나라나 앱 이름이 든 `…/kr/app/…/id6832832349`도 됩니다) |
 
-다른 앱을 가리키는 주소(바둑 앱의 `com.kayabaduk.baduk1dan`, `6830087955` 포함), 검색이나 첫 화면 같은 스토어의 다른 페이지, `market://`·`itms-apps://` 주소, `.`이나 글자를 `%`로 바꿔 쓴 경로는 통과하지 않습니다. 앱은 이 파일이 바뀌어도 다른 앱으로 보내지 않도록 같은 주소만 받습니다. 다만 범위 안에서 번호를 잘못 넣은 것은 잡지 못하니, `minimumBuild`가 그 플랫폼에서 실제로 낸 빌드의 번호인지 직접 확인합니다.
+다른 앱을 가리키는 주소(바둑 앱의 `com.kayabaduk.baduk1dan`, `6830087955` 포함), 검색이나 첫 화면 같은 스토어의 다른 페이지, `market://`·`itms-apps://` 주소, `.`이나 글자를 `%`로 바꿔 쓴 경로는 통과하지 않습니다. 앱은 이 파일이 바뀌어도 다른 앱으로 보내지 않도록 같은 주소만 받습니다. 다만 범위 안에서 번호나 버전을 잘못 넣은 것은 잡지 못하니, `minimumBuild`가 그 플랫폼에서 실제로 낸 빌드의 번호인지, `latestVersion`이 그 스토어가 모두에게 내놓은 버전 이름과 한 글자씩 같은지 직접 확인합니다(예: `0.5.10` 대신 `0.6.0`을 넣으면 그 플랫폼의 모든 사용자가 막힙니다).
 
 ### 되돌리는 법
 
-- 너무 일찍 올렸거나 번호를 잘못 넣었으면 `minimumBuild`를 이전 값이나 0으로 낮춰 같은 절차로 올립니다. `git revert`도 됩니다. 결과 파일이 검사를 통과하면 됩니다.
+- 너무 일찍 올렸거나 번호를 잘못 넣었으면 `minimumBuild`를 이전 값이나 0으로, `latestVersion`을 이전 버전으로 낮춰 같은 절차로 올립니다. `git revert`도 됩니다. 결과 파일이 검사를 통과하면 됩니다.
 - 막힌 앱은 다음에 규칙을 읽을 때 풀립니다. 업데이트 화면의 ‘다시 확인’을 누르면 바로 풀립니다(인터넷 필요).
 - 파일을 지우거나, 이름을 바꾸거나, 깨뜨려서 풀려고 하지 않습니다. 앱은 읽지 못한 파일을 무시하고 마지막으로 읽은 규칙을 따르므로 막힌 앱이 풀리지 않습니다.
 
@@ -102,7 +103,7 @@
 
 - Google Play에 출시하면(프로덕션) `android.updateUrl`을 앱 페이지 `https://play.google.com/store/apps/details?id=com.kayachess.app`로 바꿉니다.
 - App Store에 출시하면 `ios.updateUrl`을 `https://apps.apple.com/app/id6832832349`로 바꾸고 `fallbackUrl`을 지웁니다.
-- 주소를 바꾸기 전에는 그 플랫폼의 `latestVersion`과 `minimumBuild`를 올리지 않습니다. 올리면 스토어에서 받은 사용자의 ‘업데이트하기’가 테스터만 쓸 수 있는 테스트 페이지나 TestFlight로 갑니다.
+- 주소를 바꾸기 전에는 그 플랫폼의 `latestVersion`과 `minimumBuild`를 올리지 않습니다. 올리면 스토어에서 받은 사용자가 막히는데, ‘업데이트하기’는 테스터만 쓸 수 있는 테스트 페이지나 TestFlight로 가 업데이트할 길이 없습니다.
 - `readme`의 해당 줄도 함께 고칩니다.
 
 ## 검사 도구
